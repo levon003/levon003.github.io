@@ -32,7 +32,8 @@ export function render(canvas, seed, knobs, makeCanvas) {
 
   // ---- parameters ------------------------------------------------------------
   const gv = knob("groundV");
-  const ground = J([238, 236, 216], 2).map((v) => Math.min(255, v * gv));
+  let ground = J([238, 236, 216], 2).map((v) => Math.min(255, v * gv));
+  if (K.groundRGB) ground = K.groundRGB.slice(); // outside the knobs: an exact ground colour (the profile banner's gradient)
   const discY = knob("discY"), discR = knob("discR"), discDx = knob("discDx"), discAsp = knob("discAsp");
   const rimK = knob("rim"), hue = knob("hue");
   const burstUp = knob("burstUp"), burstW = knob("burstW"), burstH = knob("burstH");
@@ -281,6 +282,7 @@ export function render(canvas, seed, knobs, makeCanvas) {
   const tx = (x) => (W / 2 + (x - W / 2) * burstW) / W, ty = (y) => (foot - burstUp * H + (y - foot) * burstH) / H;
   const bx0 = tx(left), bx1 = tx(right), by0 = ty(top), by1 = ty(bot);
   return {
+    disc: { x: cx / W, y: cy / H, rx: rx / W, ry: ry / H },
     knobs: own,
     visible: {
       disc: ellipseVisible(cx / W, cy / H, rx / W, ry / H),

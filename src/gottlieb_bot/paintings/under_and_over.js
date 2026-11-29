@@ -21,7 +21,8 @@ export const KNOBS = [
     { key: "groundV", group: "ground", label: "Lightness of the ground", min: 0.35, max: 2.4, vmin: 0.96, vmax: 1.04 },
   ];
 
-// Draws a 1:2 portrait at canvas.width x canvas.height. knobs overrides any of KNOBS by key.
+// Draws a 1:2 portrait at canvas.width x canvas.height. knobs overrides any of KNOBS by key, and knobs.groundRGB, if
+// given, sets the ground colour outright.
 // Returns geometry (canvas fractions) and the share of each element inside the frame, for the framing guard.
 export function render(canvas, seed, knobs, makeCanvas) {
     const K = knobs || {};
@@ -55,7 +56,12 @@ export function render(canvas, seed, knobs, makeCanvas) {
     P.redDx = kv("sunDx", own.sunDx) * W; P.hAsp = kv("haloAsp", own.haloAsp); P.warmth = kv("warmth", own.warmth);
     const gk = kv("groundV", 1), bk = kv("blobV", 1), rag = kv("rag", 1);
     P.ground = P.ground.map((v) => v * gk); P.blob = P.blob.map((v) => v * bk);
-    const OLIVE = [72, 66, 56].map((v) => v * gk);
+    let OLIVE = [72, 66, 56].map((v) => v * gk);
+    if (K.groundRGB) { // outside the knobs: an exact ground colour (the profile banner's gradient); the olive strokes follow it
+      P.ground = K.groundRGB.slice();
+      const m = (P.ground[0] + P.ground[1] + P.ground[2]) / 3;
+      OLIVE = P.ground.map((v) => (v * 0.6 + m * 0.4) * 0.97);
+    }
 
     // ---- ground ------------------------------------------------------------
     const g0 = P.ground;

@@ -19,6 +19,7 @@ paintings/index.js           the rotation (add a Burst painting here)
 surprise.js                  "Surprise me" plus the framing guard
 post.js                      render the next variant and post it
 grid.js                      contact sheets for review
+profile_art.js               the account's avatar and banner (and uploading them)
 systemd/                     the service and timer
 ```
 

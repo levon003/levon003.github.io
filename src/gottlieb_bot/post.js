@@ -49,7 +49,7 @@ function saveState(dir, state) {
   renameSync(f + ".tmp", f);
 }
 
-function loadCredentials() {
+export function loadCredentials() {
   const envFile = process.env.GOTTLIEB_BOT_ENV || join(homedir(), ".config", "gottlieb-bot", "env");
   if (!process.env.BSKY_APP_PASSWORD && existsSync(envFile)) process.loadEnvFile(envFile);
   const identifier = process.env.BSKY_IDENTIFIER || process.env.BSKY_USERNAME, password = process.env.BSKY_APP_PASSWORD;
