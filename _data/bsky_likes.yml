@@ -1,3 +1,258 @@
+- post_uri: at://did:plc:iq6aw4tscf5n5oplggiyjfyl/app.bsky.feed.post/3n3e6grj3uc2e
+  thread_root_uri: at://did:plc:iq6aw4tscf5n5oplggiyjfyl/app.bsky.feed.post/3n3e6grj3uc2e
+  post_url: https://bsky.app/profile/did:plc:iq6aw4tscf5n5oplggiyjfyl/post/3n3e6grj3uc2e
+  post_date: '2026-11-28T07:26:47.772Z'
+  liked_at: '2026-11-29T02:27:50.845983+00:00'
+  author_handle: lastpositivist.bsky.social
+  author_did: did:plc:iq6aw4tscf5n5oplggiyjfyl
+  post_text: I'm still confused by this, I actually don't understand why anti AI people
+    don't like pangram. Is there any write up on this, or if you are anti AI can you
+    explain to me why pangram is bad too?
+  links:
+  - url: https://ideophone.org/monetizing-uninformation-a-prediction/
+    source: facet
+    card_title: null
+    card_description: null
+    citoid:
+      raw:
+        key: 3LNPRJ84
+        version: 0
+        itemType: blogPost
+        creators:
+        - firstName: Thomas Van Hoey
+          lastName: says
+          creatorType: author
+        tags: []
+        title: 'Monetizing uninformation: a prediction'
+        blogTitle: The Ideophone
+        date: '2022-12-08'
+        url: https://ideophone.org/monetizing-uninformation-a-prediction/
+        abstractNote: Over two years ago I wrote about the unstoppable tide of uninformation
+          that follows the rise of large language models.…
+        language: en-US
+        accessDate: '2026-11-29'
+        shortTitle: Monetizing uninformation
+      title: 'Monetizing uninformation: a prediction'
+      authors:
+      - last: says
+        first: Thomas Van Hoey
+      date: '2022-12-08'
+      item_type: blogPost
+      publisher: The Ideophone
+      abstract: Over two years ago I wrote about the unstoppable tide of uninformation
+        that follows the rise of large language models.…
+  all_post_uris:
+  - at://did:plc:iq6aw4tscf5n5oplggiyjfyl/app.bsky.feed.post/3n3e6grj3uc2e
+  - at://did:plc:tfyqeo3tprov5lejatxoi6lb/app.bsky.feed.post/3n3ehod4ths2w
+- post_uri: at://did:plc:565ebob5f6hw33hjdkxty6qj/app.bsky.feed.post/3n3fmebgzms2a
+  thread_root_uri: at://did:plc:565ebob5f6hw33hjdkxty6qj/app.bsky.feed.post/3n3fmebgzms2a
+  post_url: https://bsky.app/profile/did:plc:565ebob5f6hw33hjdkxty6qj/post/3n3fmebgzms2a
+  post_date: '2026-11-28T21:08:35.938Z'
+  liked_at: '2026-11-29T00:56:59.966909+00:00'
+  author_handle: tedunderwood.com
+  author_did: did:plc:565ebob5f6hw33hjdkxty6qj
+  post_text: 'I think the thing about Pangram is this simple: people who have a strong
+    moral opposition to A don’t want to be told “oh, it’s okay, here’s a patch that
+    reduces harm and makes it possible to coexist with A.” They believe the correct
+    position is “reject A root and branch.”'
+  links: []
+  all_post_uris:
+  - at://did:plc:565ebob5f6hw33hjdkxty6qj/app.bsky.feed.post/3n3fmebgzms2a
+- post_uri: at://did:plc:p572wxnsuoogcrhlfrlizlrb/app.bsky.feed.post/3n3frjmhxccop
+  thread_root_uri: at://did:plc:p572wxnsuoogcrhlfrlizlrb/app.bsky.feed.post/3n3frjmhxccop
+  post_url: https://bsky.app/profile/did:plc:p572wxnsuoogcrhlfrlizlrb/post/3n3frjmhxccop
+  post_date: '2026-11-28T22:41:02.658Z'
+  liked_at: '2026-11-28T23:56:47.985944+00:00'
+  author_handle: gracekind.net
+  author_did: did:plc:p572wxnsuoogcrhlfrlizlrb
+  post_text: They acknowledge that it was intentionally nerfed on AI research tasks.
+    Depending on the nature of that training, it could manifest as sabotage, it’s
+    hard to know without more insight into the training process.
+  links: []
+  all_post_uris:
+  - at://did:plc:p572wxnsuoogcrhlfrlizlrb/app.bsky.feed.post/3n3frjmhxccop
+- post_uri: at://did:plc:ec7wbb6cuwewc4ucwimzevf2/app.bsky.feed.post/3n3fcetwxbc2y
+  thread_root_uri: at://did:plc:h5scqqpggguw6wbqcnaqgyie/app.bsky.feed.post/3n3ezyp67e224
+  post_url: https://bsky.app/profile/did:plc:ec7wbb6cuwewc4ucwimzevf2/post/3n3fcetwxbc2y
+  post_date: '2026-11-28T18:09:57.914Z'
+  liked_at: '2026-11-28T20:41:42.781956+00:00'
+  author_handle: jnatc.im
+  author_did: did:plc:ec7wbb6cuwewc4ucwimzevf2
+  post_text: You’re not, but I am.
+  links: []
+  all_post_uris:
+  - at://did:plc:ec7wbb6cuwewc4ucwimzevf2/app.bsky.feed.post/3n3fcetwxbc2y
+- post_uri: at://did:plc:mssgex5rqek4wc66wgvzztbc/app.bsky.feed.post/3n3ffz2iuwk2j
+  thread_root_uri: at://did:plc:mssgex5rqek4wc66wgvzztbc/app.bsky.feed.post/3n3ffz2iuwk2j
+  post_url: https://bsky.app/profile/did:plc:mssgex5rqek4wc66wgvzztbc/post/3n3ffz2iuwk2j
+  post_date: '2026-11-28T19:14:57.112Z'
+  liked_at: '2026-11-28T20:12:56.705061+00:00'
+  author_handle: norvid-studies.bsky.social
+  author_did: did:plc:mssgex5rqek4wc66wgvzztbc
+  post_text: 'VIBECODING: NOT EVEN ONCE'
+  links: []
+  all_post_uris:
+  - at://did:plc:mssgex5rqek4wc66wgvzztbc/app.bsky.feed.post/3n3ffz2iuwk2j
+- post_uri: at://did:plc:qlxgxm7fqszfgowm347s2q4t/app.bsky.feed.post/3n3fdehwcts2a
+  thread_root_uri: at://did:plc:qlxgxm7fqszfgowm347s2q4t/app.bsky.feed.post/3n3fdehwcts2a
+  post_url: https://bsky.app/profile/did:plc:qlxgxm7fqszfgowm347s2q4t/post/3n3fdehwcts2a
+  post_date: '2026-11-28T18:27:39.057Z'
+  liked_at: '2026-11-28T19:34:35.875873+00:00'
+  author_handle: beetlemoses.bsky.social
+  author_did: did:plc:qlxgxm7fqszfgowm347s2q4t
+  post_text: ''
+  links: []
+  all_post_uris:
+  - at://did:plc:qlxgxm7fqszfgowm347s2q4t/app.bsky.feed.post/3n3fdehwcts2a
+- post_uri: at://did:plc:igvkdeoufdee3gpkg4o2peye/app.bsky.feed.post/3n3eurzlscc2h
+  thread_root_uri: at://did:plc:igvkdeoufdee3gpkg4o2peye/app.bsky.feed.post/3n3eurzlscc2h
+  post_url: https://bsky.app/profile/did:plc:igvkdeoufdee3gpkg4o2peye/post/3n3eurzlscc2h
+  post_date: '2026-11-28T14:06:47.669Z'
+  liked_at: '2026-11-28T19:33:51.713984+00:00'
+  author_handle: simoneskeen.xyz
+  author_did: did:plc:igvkdeoufdee3gpkg4o2peye
+  post_text: A friend and colleague at Tulane, from southern India, moved to Providence
+    a year ahead of me. She was thrilled to see snow for the first time. When I caught
+    up with her a year later, after enduring her first New England winter, she deadpanned
+    “I have seen it and I do not need to
+  links: []
+  all_post_uris:
+  - at://did:plc:igvkdeoufdee3gpkg4o2peye/app.bsky.feed.post/3n3eurzlscc2h
+- post_uri: at://did:plc:565ebob5f6hw33hjdkxty6qj/app.bsky.feed.post/3n3evgxz5522e
+  thread_root_uri: at://did:plc:565ebob5f6hw33hjdkxty6qj/app.bsky.feed.post/3n3evgxz5522e
+  post_url: https://bsky.app/profile/did:plc:565ebob5f6hw33hjdkxty6qj/post/3n3evgxz5522e
+  post_date: '2026-11-28T14:18:30.652Z'
+  liked_at: '2026-11-28T19:32:24.198891+00:00'
+  author_handle: tedunderwood.com
+  author_did: did:plc:565ebob5f6hw33hjdkxty6qj
+  post_text: One obvious thing is theory of mind. I suspect models struggle to plot
+    fiction because of ToM deficits (a lot of plot is reader-misdirection). But this
+    seems fixable in principle to me, and the fix would have commercial value beyond
+    fiction. Models with better ToM would get uncan
+  links:
+  - url: https://m.youtube.com/watch?v=NI6aOFI7hms&ra=m
+    source: thread
+    card_title: The Cardigans - Lovefool (Official Music Video)
+    card_description: YouTube video by TheCardigansVEVO
+    citoid:
+      citoid_status: http_error
+  all_post_uris:
+  - at://did:plc:565ebob5f6hw33hjdkxty6qj/app.bsky.feed.post/3n3evgxz5522e
+- post_uri: at://did:plc:rtoytypi2b3wbh526kjvfe4u/app.bsky.feed.post/3n3dwajz5dc26
+  thread_root_uri: at://did:plc:rtoytypi2b3wbh526kjvfe4u/app.bsky.feed.post/3n3dwajz5dc26
+  post_url: https://bsky.app/profile/did:plc:rtoytypi2b3wbh526kjvfe4u/post/3n3dwajz5dc26
+  post_date: '2026-11-28T05:00:08.649Z'
+  liked_at: '2026-11-28T19:29:34.144891+00:00'
+  author_handle: sodabytes.com
+  author_did: did:plc:rtoytypi2b3wbh526kjvfe4u
+  post_text: 'first guy to sell hot cakes: these are selling like nothing i''ve ever
+    seen in my fucking life'
+  links: []
+  all_post_uris:
+  - at://did:plc:rtoytypi2b3wbh526kjvfe4u/app.bsky.feed.post/3n3dwajz5dc26
+- post_uri: at://did:plc:3guzzweuqraryl3rdkimjamk/app.bsky.feed.post/3n3f7hdxk7c2h
+  thread_root_uri: at://did:plc:3guzzweuqraryl3rdkimjamk/app.bsky.feed.post/3n3f7hdxk7c2h
+  post_url: https://bsky.app/profile/did:plc:3guzzweuqraryl3rdkimjamk/post/3n3f7hdxk7c2h
+  post_date: '2026-11-28T17:17:40.601Z'
+  liked_at: '2026-11-28T19:21:04.798862+00:00'
+  author_handle: spacecowboy17.bsky.social
+  author_did: did:plc:3guzzweuqraryl3rdkimjamk
+  post_text: '🔋Turbo subscribers can now search through posts they''ve seen in For
+    You or previously liked or reposted: foryou.club/search
+
+
+    I like how the search results highlight the matching words. If the match is in
+    the alt-text, then it is called out too. I wish Bluesky''s own search had tha'
+  links:
+  - url: https://foryou.club/search
+    source: facet
+    card_title: null
+    card_description: null
+    citoid:
+      raw:
+        key: NDJTBVUX
+        version: 0
+        itemType: webpage
+        creators: []
+        tags: []
+        title: Search · For You
+        url: https://foryou.club/search
+        abstractNote: Search the posts you liked, reposted or saw in For You.
+        language: en
+        accessDate: '2026-11-29'
+        websiteTitle: foryou.club
+      title: Search · For You
+      item_type: webpage
+      abstract: Search the posts you liked, reposted or saw in For You.
+  all_post_uris:
+  - at://did:plc:3guzzweuqraryl3rdkimjamk/app.bsky.feed.post/3n3f7hdxk7c2h
+- post_uri: at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n3fb6fqfrk2y
+  thread_root_uri: at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n3fb6fqfrk2y
+  post_url: https://bsky.app/profile/did:plc:kft6lu4trxowqmter2b6vg6z/post/3n3fb6fqfrk2y
+  post_date: '2026-11-28T17:48:27.958Z'
+  liked_at: '2026-11-28T19:11:41.554060+00:00'
+  author_handle: simonwillison.net
+  author_did: did:plc:kft6lu4trxowqmter2b6vg6z
+  post_text: 'Code-driven AI illustrations are more useful than images from dedicated
+    image models: simonwillison.net/2026/Nov/28/...
+
+
+    I thought Anthropic had a product gap: no equivalent to Nano Banana or ChatGPT
+    Images
+
+
+    They closed it: their text-output models got really good at design throu'
+  links:
+  - url: https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/
+    source: card
+    card_title: Code-driven AI illustrations are more useful than images from dedicated
+      image models
+    card_description: An interesting trend in frontier LLMs released in the second
+      half of 2026 is that they tend to be much better at visual reasoning and creative
+      “design” than their predecessors. …
+    citoid:
+      raw:
+        key: HLN6GITG
+        version: 0
+        itemType: webpage
+        creators:
+        - firstName: Simon
+          lastName: Willison
+          creatorType: author
+        tags: []
+        title: Code-driven AI illustrations are more useful than images from dedicated
+          image models
+        websiteTitle: Simon Willison’s Weblog
+        url: https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/
+        abstractNote: An interesting trend in frontier LLMs released in the second
+          half of 2026 is that they tend to be much better at visual reasoning and
+          creative “design” than their predecessors. …
+        language: en-gb
+        accessDate: '2026-11-29'
+      title: Code-driven AI illustrations are more useful than images from dedicated
+        image models
+      authors:
+      - last: Willison
+        first: Simon
+      item_type: webpage
+      abstract: An interesting trend in frontier LLMs released in the second half
+        of 2026 is that they tend to be much better at visual reasoning and creative
+        “design” than their predecessors. …
+  all_post_uris:
+  - at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n3fb6fqfrk2y
+- post_uri: at://did:plc:3vyl2i7k2fuk7lbnmlxh3vof/app.bsky.feed.post/3n3emyyuhrs2s
+  thread_root_uri: at://did:plc:3vyl2i7k2fuk7lbnmlxh3vof/app.bsky.feed.post/3n3emyyuhrs2s
+  post_url: https://bsky.app/profile/did:plc:3vyl2i7k2fuk7lbnmlxh3vof/post/3n3emyyuhrs2s
+  post_date: '2026-11-28T11:47:31.849Z'
+  liked_at: '2026-11-28T18:29:57.765923+00:00'
+  author_handle: lauren.rotatingsandwiches.com
+  author_did: did:plc:3vyl2i7k2fuk7lbnmlxh3vof
+  post_text: I didn't steal anything from the bank. Why are you mad at me? You're
+    mad at me because I walked around in the back of the bank for a little while?
+    It's illegal to go for a casual stroll now?
+  links: []
+  all_post_uris:
+  - at://did:plc:3vyl2i7k2fuk7lbnmlxh3vof/app.bsky.feed.post/3n3emyyuhrs2s
 - post_uri: at://did:plc:m2hihxuzr3u3g4igbewzh37m/app.bsky.feed.post/3n3dov42nqs22
   thread_root_uri: at://did:plc:qiknc4t5rq7yngvz7g4aezq7/app.bsky.feed.post/3n3b66iqork2w
   post_url: https://bsky.app/profile/did:plc:m2hihxuzr3u3g4igbewzh37m/post/3n3dov42nqs22

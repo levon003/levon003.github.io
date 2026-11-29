@@ -1,6 +1,6 @@
-entries_with_links: 2662
-total_links: 3243
-unique_domains: 1064
+entries_with_links: 2666
+total_links: 3247
+unique_domains: 1065
 top_domains:
 - domain: arxiv.org
   count: 253
@@ -8,9 +8,9 @@ top_domains:
   count: 190
 - domain: github.com
   count: 102
-- domain: github.io
-  count: 83
 - domain: simonwillison.net
+  count: 84
+- domain: github.io
   count: 83
 - domain: acm.org
   count: 56
@@ -28,7 +28,7 @@ top_accounts:
   count: 76
 - handle: simonwillison.net
   did: did:plc:kft6lu4trxowqmter2b6vg6z
-  count: 74
+  count: 75
 - handle: emollick.bsky.social
   did: did:plc:flxq4uyjfotciovpw3x3fxnu
   count: 42
@@ -37,7 +37,7 @@ top_accounts:
   count: 41
 - handle: tedunderwood.com
   did: did:plc:565ebob5f6hw33hjdkxty6qj
-  count: 38
+  count: 39
 - handle: timkellogg.me
   did: did:plc:ckaz32jwl6t2cno6fmuw2nhn
   count: 36
