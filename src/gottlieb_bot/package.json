@@ -1,0 +1,20 @@
+{
+  "name": "gottlieb-bot",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Bluesky bot posting generated variants of Adolph Gottlieb's Burst paintings",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "grid": "node grid.js",
+    "post": "node post.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@atproto/api": "0.32.0",
+    "@napi-rs/canvas": "1.1.1"
+  }
+}

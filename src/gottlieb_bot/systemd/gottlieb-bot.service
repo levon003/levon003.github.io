@@ -1,0 +1,20 @@
+# Posts the next Gottlieb variant to Bluesky. Run by gottlieb-bot.timer; see README.md for install steps.
+[Unit]
+Description=Post a generated Gottlieb variant to Bluesky
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=exedev
+WorkingDirectory=/home/exedev/levon003.github.io/src/gottlieb_bot
+EnvironmentFile=/home/exedev/.config/gottlieb-bot/env
+Environment=GOTTLIEB_BOT_STATE=/home/exedev/.local/state/gottlieb-bot
+ExecStart=/usr/local/bin/node post.js
+TimeoutStartSec=5min
+# hardening: read-only everywhere except the state directory
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=read-only
+ReadWritePaths=/home/exedev/.local/state/gottlieb-bot
