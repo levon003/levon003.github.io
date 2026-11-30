@@ -12,12 +12,14 @@ test("titles start at X", () => {
   assert.equal(postTitle(byId.under_and_over, 0), "Under and Over X");
   assert.equal(postTitle(byId.blast_i, 0), "Blast X");
   assert.equal(postTitle(byId.blast_i, 13), "Blast XXIII");
+  assert.equal(postTitle(byId.blues, 0), "Blues X");
 });
 
-test("paintings alternate, starting with Under and Over", () => {
+test("paintings take turns, starting with Under and Over", () => {
   assert.equal(nextPainting({ last: null }).id, "under_and_over");
   assert.equal(nextPainting({ last: "under_and_over" }).id, "blast_i");
-  assert.equal(nextPainting({ last: "blast_i" }).id, "under_and_over");
+  assert.equal(nextPainting({ last: "blast_i" }).id, "blues");
+  assert.equal(nextPainting({ last: "blues" }).id, "under_and_over");
 });
 
 test("surprise is deterministic per seed and respects the guard", () => {
