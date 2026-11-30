@@ -1,6 +1,6 @@
-entries_with_links: 2666
-total_links: 3247
-unique_domains: 1065
+entries_with_links: 2670
+total_links: 3251
+unique_domains: 1068
 top_domains:
 - domain: arxiv.org
   count: 253
@@ -25,7 +25,7 @@ top_domains:
 top_accounts:
 - handle: davidcrespo.bsky.social
   did: did:plc:ctphcgyhnllfluywokibtrgb
-  count: 76
+  count: 77
 - handle: simonwillison.net
   did: did:plc:kft6lu4trxowqmter2b6vg6z
   count: 75

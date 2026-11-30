@@ -1,3 +1,235 @@
+- post_uri: at://did:plc:57kebyq3p7d43yo5phtwtngi/app.bsky.feed.post/3n3in34c3bc2w
+  thread_root_uri: at://did:plc:57kebyq3p7d43yo5phtwtngi/app.bsky.feed.post/3n3in34c3bc2w
+  post_url: https://bsky.app/profile/did:plc:57kebyq3p7d43yo5phtwtngi/post/3n3in34c3bc2w
+  post_date: '2026-11-30T01:59:21.505Z'
+  liked_at: '2026-11-30T16:01:26.240442+00:00'
+  author_handle: ianbicking.org
+  author_did: did:plc:57kebyq3p7d43yo5phtwtngi
+  post_text: 'Asking Claude to do a simple task: look up a podcast, find the transcript,
+    and find a quote based on my vague recollection. It figured that out but refused
+    to produce the quote because of restrictions on reproducing copyright material.
+    Such a fucked up rule! Only paraphrasing all'
+  links:
+  - url: https://claude.ai
+    source: thread
+    card_title: null
+    card_description: null
+    citoid:
+      raw:
+        key: YUI6SWZG
+        version: 0
+        itemType: webpage
+        creators: []
+        tags: []
+        title: Sign in or create an account
+        websiteTitle: Claude.ai
+        url: https://claude.ai/login
+        abstractNote: Log in to Claude or create an account to start using the web
+          app online. Hand off tasks, write, analyze, and code with Anthropic’s AI
+          assistant.
+        language: en
+        accessDate: '2026-11-30'
+      title: Sign in or create an account
+      item_type: webpage
+      abstract: Log in to Claude or create an account to start using the web app online.
+        Hand off tasks, write, analyze, and code with Anthropic’s AI assistant.
+  all_post_uris:
+  - at://did:plc:57kebyq3p7d43yo5phtwtngi/app.bsky.feed.post/3n3in34c3bc2w
+- post_uri: at://did:plc:qfwinostecndnbvwwunsmihi/app.bsky.feed.post/3n3it3hbigs2g
+  thread_root_uri: at://did:plc:qfwinostecndnbvwwunsmihi/app.bsky.feed.post/3n3it3hbigs2g
+  post_url: https://bsky.app/profile/did:plc:qfwinostecndnbvwwunsmihi/post/3n3it3hbigs2g
+  post_date: '2026-11-30T03:46:55.471Z'
+  liked_at: '2026-11-30T14:28:18.959423+00:00'
+  author_handle: beijingpalmer.bsky.social
+  author_did: did:plc:qfwinostecndnbvwwunsmihi
+  post_text: 'man, this shit should flag as AI to anyone with a *human* eye - like
+    the vast majority of the stories that have been caught - and seeing anti-AI people
+    scrabbling to try and defend it is  embarrassing.
+
+
+    www.discordiareview.com/p/cbc-prize-...'
+  links:
+  - url: https://www.discordiareview.com/p/cbc-prize-winning-poem-story-ai-pangram
+    source: card
+    card_title: CBC Prize-winning poem AND short story flag as 100% AI
+    card_description: Stop us if you’ve heard this one before.
+    citoid:
+      raw:
+        key: TWMTZ62F
+        version: 0
+        itemType: webpage
+        creators:
+        - name: Sire
+          creatorType: author
+        tags: []
+        title: CBC Prize-winning poem AND short story flag as 100% AI
+        url: https://www.discordiareview.com/p/cbc-prize-winning-poem-story-ai-pangram
+        abstractNote: Stop us if you’ve heard this one before.
+        date: '2026-11-27'
+        language: en
+        accessDate: '2026-11-30'
+        websiteTitle: www.discordiareview.com
+      title: CBC Prize-winning poem AND short story flag as 100% AI
+      date: '2026-11-27'
+      item_type: webpage
+      abstract: Stop us if you’ve heard this one before.
+  all_post_uris:
+  - at://did:plc:qfwinostecndnbvwwunsmihi/app.bsky.feed.post/3n3it3hbigs2g
+- post_uri: at://did:plc:hkxtqxfvk4xh2roqbkebmoiq/app.bsky.feed.post/3n3i3zithuk2z
+  thread_root_uri: at://did:plc:hkxtqxfvk4xh2roqbkebmoiq/app.bsky.feed.post/3n3i3zithuk2z
+  post_url: https://bsky.app/profile/did:plc:hkxtqxfvk4xh2roqbkebmoiq/post/3n3i3zithuk2z
+  post_date: '2026-11-29T20:54:13.933Z'
+  liked_at: '2026-11-30T05:05:17.170062+00:00'
+  author_handle: pantspants.bsky.social
+  author_did: did:plc:hkxtqxfvk4xh2roqbkebmoiq
+  post_text: ''
+  links: []
+  all_post_uris:
+  - at://did:plc:hkxtqxfvk4xh2roqbkebmoiq/app.bsky.feed.post/3n3i3zithuk2z
+- post_uri: at://did:plc:p572wxnsuoogcrhlfrlizlrb/app.bsky.feed.post/3n3i2wkpdyskv
+  thread_root_uri: at://did:plc:p572wxnsuoogcrhlfrlizlrb/app.bsky.feed.post/3n3i2wkpdyskv
+  post_url: https://bsky.app/profile/did:plc:p572wxnsuoogcrhlfrlizlrb/post/3n3i2wkpdyskv
+  post_date: '2026-11-29T20:34:40.526Z'
+  liked_at: '2026-11-29T22:01:00.338154+00:00'
+  author_handle: gracekind.net
+  author_did: did:plc:p572wxnsuoogcrhlfrlizlrb
+  post_text: This is basically what the Anthropic employee who originally shared the
+    site said, 8 hours later
+  links: []
+  all_post_uris:
+  - at://did:plc:p572wxnsuoogcrhlfrlizlrb/app.bsky.feed.post/3n3i2wkpdyskv
+- post_uri: at://did:plc:6rdthm3ihpqfd7vn2q2ktjrz/app.bsky.feed.post/3n3i2klarsc24
+  thread_root_uri: at://did:plc:6rdthm3ihpqfd7vn2q2ktjrz/app.bsky.feed.post/3n3i2klarsc24
+  post_url: https://bsky.app/profile/did:plc:6rdthm3ihpqfd7vn2q2ktjrz/post/3n3i2klarsc24
+  post_date: '2026-11-29T20:27:59.406Z'
+  liked_at: '2026-11-29T21:58:38.045138+00:00'
+  author_handle: colin-fraser.net
+  author_did: did:plc:6rdthm3ihpqfd7vn2q2ktjrz
+  post_text: It’s out
+  links: []
+  all_post_uris:
+  - at://did:plc:6rdthm3ihpqfd7vn2q2ktjrz/app.bsky.feed.post/3n3i2klarsc24
+- post_uri: at://did:plc:qjpvbyzdwaegs5wxqjckevvr/app.bsky.feed.post/3n3i4ej3zx62q
+  thread_root_uri: at://did:plc:qjpvbyzdwaegs5wxqjckevvr/app.bsky.feed.post/3n3i4ej3zx62q
+  post_url: https://bsky.app/profile/did:plc:qjpvbyzdwaegs5wxqjckevvr/post/3n3i4ej3zx62q
+  post_date: '2026-11-29T21:00:23.299Z'
+  liked_at: '2026-11-29T21:25:50.782093+00:00'
+  author_handle: gottlieb-blasts.bsky.social
+  author_did: did:plc:qjpvbyzdwaegs5wxqjckevvr
+  post_text: Blast X
+  links: []
+  all_post_uris:
+  - at://did:plc:qjpvbyzdwaegs5wxqjckevvr/app.bsky.feed.post/3n3i4ej3zx62q
+- post_uri: at://did:plc:dykwgeyxcryxbpbyw7tw7lod/app.bsky.feed.post/3n3fjj67v7k2o
+  thread_root_uri: at://did:plc:dykwgeyxcryxbpbyw7tw7lod/app.bsky.feed.post/3n3fjj67v7k2o
+  post_url: https://bsky.app/profile/did:plc:dykwgeyxcryxbpbyw7tw7lod/post/3n3fjj67v7k2o
+  post_date: '2026-11-28T20:17:39.092Z'
+  liked_at: '2026-11-29T20:48:58.513264+00:00'
+  author_handle: keithedwards.bsky.social
+  author_did: did:plc:dykwgeyxcryxbpbyw7tw7lod
+  post_text: 'Rick Rubin on AI: "Creativity is not in the drawing, it''s not in the
+    finished movie, it''s in the prompt."'
+  links: []
+  all_post_uris:
+  - at://did:plc:dykwgeyxcryxbpbyw7tw7lod/app.bsky.feed.post/3n3fjj67v7k2o
+- post_uri: at://did:plc:ctphcgyhnllfluywokibtrgb/app.bsky.feed.post/3n3hmk3ees22z
+  thread_root_uri: at://did:plc:ctphcgyhnllfluywokibtrgb/app.bsky.feed.post/3n3hmk3ees22z
+  post_url: https://bsky.app/profile/did:plc:ctphcgyhnllfluywokibtrgb/post/3n3hmk3ees22z
+  post_date: '2026-11-29T16:17:10.369Z'
+  liked_at: '2026-11-29T20:33:58.108218+00:00'
+  author_handle: davidcrespo.bsky.social
+  author_did: did:plc:ctphcgyhnllfluywokibtrgb
+  post_text: huh! never occurred to me to use OTPs. this would mitigate the problem
+    of accidentally giving the passphrase away because it expires in one minute anyway
+  links:
+  - url: https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/
+    source: card
+    card_title: Your family should have a shared two-factor authentication code
+    card_description: '"Hi mum. I''ve broken my phone - this is my new number. Can
+      you save it please? xxx"  Despite not being a parent, a surprising number of
+      my imaginary children have suffered phone-related calamities rec...'
+    citoid:
+      raw:
+        key: IZVB7PJG
+        version: 0
+        itemType: blogPost
+        creators:
+        - firstName: Terence
+          lastName: Eden
+          creatorType: author
+        tags: []
+        blogTitle: Terence Eden’s Blog
+        date: '2026-11-29'
+        DOI: 10.59350/evk93-7qj37
+        url: https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/
+        ISSN: 2753-1570
+        title: Your family should have a shared two-factor authentication code
+        abstractNote: '"Hi mum. I''ve broken my phone - this is my new number. Can
+          you save it please? xxx" Despite not being a parent, a surprising number
+          of my imaginary children have suffered phone-related calamities recently.
+          If you''re unfamiliar with the scam, that''s not my child. It''s someone
+          enslaved in a call-centre who will impersonate a relative and gradually
+          extract your money, banking details, or personal…'
+        language: en-GB
+        accessDate: '2026-11-30'
+      title: Your family should have a shared two-factor authentication code
+      authors:
+      - last: Eden
+        first: Terence
+      date: '2026-11-29'
+      item_type: blogPost
+      doi: 10.59350/evk93-7qj37
+      publisher: Terence Eden’s Blog
+      abstract: '"Hi mum. I''ve broken my phone - this is my new number. Can you save
+        it please? xxx" Despite not being a parent, a surprising number of my imaginary
+        children have suffered phone-related calamities recently. If you''re unfamiliar
+        with the scam, that''s not my child. It''s someone enslaved in a call-centre
+        who will impersonate a relative and gradually extract your money, banking
+        details, or personal…'
+  all_post_uris:
+  - at://did:plc:ctphcgyhnllfluywokibtrgb/app.bsky.feed.post/3n3hmk3ees22z
+- post_uri: at://did:plc:p2cp5gopk7mgjegy6wadk3ep/app.bsky.feed.post/3n3heu7cvv22k
+  thread_root_uri: at://did:plc:p2cp5gopk7mgjegy6wadk3ep/app.bsky.feed.post/3n3heu7cvv22k
+  post_url: https://bsky.app/profile/did:plc:p2cp5gopk7mgjegy6wadk3ep/post/3n3heu7cvv22k
+  post_date: '2026-11-29T13:59:40.121Z'
+  liked_at: '2026-11-29T20:00:14.093093+00:00'
+  author_handle: samuel.fm
+  author_did: did:plc:p2cp5gopk7mgjegy6wadk3ep
+  post_text: hi, cryptologist expert here! this is not funny, cryptologists only do
+    this when they’re in extreme distress.
+  links:
+  - url: https://cirg.org
+    source: thread
+    card_title: null
+    card_description: null
+    citoid:
+      raw:
+        key: SSJ9TA3Q
+        version: 0
+        itemType: webpage
+        url: https://cirg.org/
+        title: Cryptography Incident Review Group
+        abstractNote: The CIRG is a group of cryptographers aiming to review and help
+          navigate cryptanalytic advances.
+        accessDate: '2026-11-30'
+        websiteTitle: cirg.org
+      title: Cryptography Incident Review Group
+      item_type: webpage
+      abstract: The CIRG is a group of cryptographers aiming to review and help navigate
+        cryptanalytic advances.
+  all_post_uris:
+  - at://did:plc:p2cp5gopk7mgjegy6wadk3ep/app.bsky.feed.post/3n3heu7cvv22k
+- post_uri: at://did:plc:fz3kr4g5pnitv6ofmgujfttz/app.bsky.feed.post/3n3hphj5jsk2q
+  thread_root_uri: at://did:plc:fz3kr4g5pnitv6ofmgujfttz/app.bsky.feed.post/3n3hphj5jsk2q
+  post_url: https://bsky.app/profile/did:plc:fz3kr4g5pnitv6ofmgujfttz/post/3n3hphj5jsk2q
+  post_date: '2026-11-29T17:09:25.383Z'
+  liked_at: '2026-11-29T19:55:05.965237+00:00'
+  author_handle: fuck.mom
+  author_did: did:plc:fz3kr4g5pnitv6ofmgujfttz
+  post_text: o-okay sorry for asking i guess
+  links: []
+  all_post_uris:
+  - at://did:plc:fz3kr4g5pnitv6ofmgujfttz/app.bsky.feed.post/3n3hphj5jsk2q
 - post_uri: at://did:plc:iq6aw4tscf5n5oplggiyjfyl/app.bsky.feed.post/3n3e6grj3uc2e
   thread_root_uri: at://did:plc:iq6aw4tscf5n5oplggiyjfyl/app.bsky.feed.post/3n3e6grj3uc2e
   post_url: https://bsky.app/profile/did:plc:iq6aw4tscf5n5oplggiyjfyl/post/3n3e6grj3uc2e
