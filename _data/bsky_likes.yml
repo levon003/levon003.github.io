@@ -1,3 +1,454 @@
+- post_uri: at://did:plc:hgzghf6ejvgycy2xb235lfgk/app.bsky.feed.post/3n3mqgx4gec2r
+  thread_root_uri: at://did:plc:hgzghf6ejvgycy2xb235lfgk/app.bsky.feed.post/3n3mqgx4gec2r
+  post_url: https://bsky.app/profile/did:plc:hgzghf6ejvgycy2xb235lfgk/post/3n3mqgx4gec2r
+  post_date: '2026-12-01T17:10:18.909Z'
+  liked_at: '2026-12-01T23:59:11.844172+00:00'
+  author_handle: alexwaygood.bsky.social
+  author_did: did:plc:hgzghf6ejvgycy2xb235lfgk
+  post_text: 'We just released ty 1.0! Read all about it at astral.sh/blog/ty-1.0.
+
+
+    ty is the fastest type checker for Python that currently exists, has best-in-class
+    diagnostics, and many unique features. We''re confident is should be a great type
+    checker for basically all users at this point.'
+  links:
+  - url: https://astral.sh/blog/ty-1.0
+    source: card
+    card_title: 'ty 1.0: an extremely fast Python type checker and language server'
+    card_description: ty, Astral's Python type checker and language server, is now
+      stable and ready for production use.
+    citoid:
+      raw:
+        key: 74J98WMV
+        version: 0
+        itemType: webpage
+        creators: []
+        tags: []
+        title: 'ty 1.0: an extremely fast Python type checker and language server'
+        url: https://astral.sh/blog/ty-1.0
+        abstractNote: ty, Astral's Python type checker and language server, is now
+          stable and ready for production use.
+        accessDate: '2026-12-02'
+        shortTitle: ty 1.0
+        websiteTitle: astral.sh
+      title: 'ty 1.0: an extremely fast Python type checker and language server'
+      item_type: webpage
+      abstract: ty, Astral's Python type checker and language server, is now stable
+        and ready for production use.
+  all_post_uris:
+  - at://did:plc:hgzghf6ejvgycy2xb235lfgk/app.bsky.feed.post/3n3mqgx4gec2r
+- post_uri: at://did:plc:gz53felr7btxgmbxae5aooxi/app.bsky.feed.post/3n3mskdav3c2t
+  thread_root_uri: at://did:plc:gz53felr7btxgmbxae5aooxi/app.bsky.feed.post/3n3mskdav3c2t
+  post_url: https://bsky.app/profile/did:plc:gz53felr7btxgmbxae5aooxi/post/3n3mskdav3c2t
+  post_date: '2026-12-01T17:47:59.784Z'
+  liked_at: '2026-12-01T23:53:03.443166+00:00'
+  author_handle: dingdingpeng.the100.ci
+  author_did: did:plc:gz53felr7btxgmbxae5aooxi
+  post_text: '„Box office charts have become increasingly dominated by cinematic universe
+    expansions and geriatric directors, pop stars have become older, and video game
+    makers have grown dependent on a handful of franchises.“
+
+    worksinprogress.co/issue/why-is...'
+  links:
+  - url: https://worksinprogress.co/issue/why-is-pop-culture-dying/
+    source: card
+    card_title: Why is pop culture dying? - Works in Progress Magazine
+    card_description: The internet is destroying film, music, books and television.
+      Worse is to come.
+    citoid:
+      raw:
+        key: JVAQH87Y
+        version: 0
+        itemType: webpage
+        creators: []
+        tags: []
+        title: Why is pop culture dying? - Works in Progress Magazine
+        abstractNote: The internet is destroying film, music, books and television.
+          Worse is to come.
+        url: https://worksinprogress.co/issue/why-is-pop-culture-dying/
+        language: en-US
+        accessDate: '2026-12-02'
+        shortTitle: Why is pop culture dying?
+        websiteTitle: worksinprogress.co
+      title: Why is pop culture dying? - Works in Progress Magazine
+      item_type: webpage
+      abstract: The internet is destroying film, music, books and television. Worse
+        is to come.
+  all_post_uris:
+  - at://did:plc:gz53felr7btxgmbxae5aooxi/app.bsky.feed.post/3n3mskdav3c2t
+- post_uri: at://did:plc:olhpu3lwhpafue3jjmhat4mj/app.bsky.feed.post/3n3lwzoppws22
+  thread_root_uri: at://did:plc:olhpu3lwhpafue3jjmhat4mj/app.bsky.feed.post/3n3lwzoppws22
+  post_url: https://bsky.app/profile/did:plc:olhpu3lwhpafue3jjmhat4mj/post/3n3lwzoppws22
+  post_date: '2026-12-01T09:35:30.349Z'
+  liked_at: '2026-12-01T15:30:21.290100+00:00'
+  author_handle: curiouscoding.nl
+  author_did: did:plc:olhpu3lwhpafue3jjmhat4mj
+  post_text: 'We need to introduce new forms of proof of work, so that authors self-select
+    the papers they deem worth submitting.
+
+    Unfortunately, the canonical solution is to pay 3k per published paper...
+
+
+    How about: 1 day on a treadmill per review of your paper.'
+  links:
+  - url: https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/
+    source: quoted_facet
+    card_title: null
+    card_description: null
+    citoid:
+      raw: &id001
+        key: XLXPTYQU
+        version: 0
+        itemType: blogPost
+        creators:
+        - firstName: Daniel
+          lastName: Lemire
+          creatorType: author
+        tags: []
+        title: Writing a paper is no longer a signal
+        blogTitle: Daniel Lemire's blog
+        date: '2026-11-30'
+        url: https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/
+        abstractNote: What nobody seems to be discussing is how academic publishing
+          is being disrupted. I am an editor of a well-established journal. Here are
+          the numbers of manuscripts I receive weekly. Writing a science paper used
+          to require massive effort. Highly productive professors might produce 5
+          solid manuscripts a year. Sure, some publish 30 or 50 … Continue reading
+          Writing a paper is no longer a signal
+        language: en-US
+        accessDate: '2026-12-02'
+      title: Writing a paper is no longer a signal
+      authors: &id002
+      - last: Lemire
+        first: Daniel
+      date: '2026-11-30'
+      item_type: blogPost
+      publisher: Daniel Lemire's blog
+      abstract: What nobody seems to be discussing is how academic publishing is being
+        disrupted. I am an editor of a well-established journal. Here are the numbers
+        of manuscripts I receive weekly. Writing a science paper used to require massive
+        effort. Highly productive professors might produce 5 solid manuscripts a year.
+        Sure, some publish 30 or 50 … Continue reading Writing a paper is no longer
+        a signal
+  all_post_uris:
+  - at://did:plc:olhpu3lwhpafue3jjmhat4mj/app.bsky.feed.post/3n3lwzoppws22
+- post_uri: at://did:plc:hin5jjyb5dgi5wtjudeb62xm/app.bsky.feed.post/3n3luwc6zmk2d
+  thread_root_uri: at://did:plc:hin5jjyb5dgi5wtjudeb62xm/app.bsky.feed.post/3n3ltzkadjs2d
+  post_url: https://bsky.app/profile/did:plc:hin5jjyb5dgi5wtjudeb62xm/post/3n3luwc6zmk2d
+  post_date: '2026-12-01T08:57:49.072Z'
+  liked_at: '2026-12-01T15:27:32.289099+00:00'
+  author_handle: bede.im
+  author_did: did:plc:hin5jjyb5dgi5wtjudeb62xm
+  post_text: "…Including @lemire.bsky.social \nlemire.me/blog/2026/11..."
+  links:
+  - url: https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/
+    source: facet
+    card_title: null
+    card_description: null
+    citoid:
+      raw: *id001
+      title: Writing a paper is no longer a signal
+      authors: *id002
+      date: '2026-11-30'
+      item_type: blogPost
+      publisher: Daniel Lemire's blog
+      abstract: What nobody seems to be discussing is how academic publishing is being
+        disrupted. I am an editor of a well-established journal. Here are the numbers
+        of manuscripts I receive weekly. Writing a science paper used to require massive
+        effort. Highly productive professors might produce 5 solid manuscripts a year.
+        Sure, some publish 30 or 50 … Continue reading Writing a paper is no longer
+        a signal
+  all_post_uris:
+  - at://did:plc:hin5jjyb5dgi5wtjudeb62xm/app.bsky.feed.post/3n3luwc6zmk2d
+- post_uri: at://did:plc:cyyd366g3hrxp5rynixm2mm3/app.bsky.feed.post/3n3lm3qrza22d
+  thread_root_uri: at://did:plc:cyyd366g3hrxp5rynixm2mm3/app.bsky.feed.post/3n3lm3qrza22d
+  post_url: https://bsky.app/profile/did:plc:cyyd366g3hrxp5rynixm2mm3/post/3n3lm3qrza22d
+  post_date: '2026-12-01T06:19:48.467Z'
+  liked_at: '2026-12-01T15:12:09.603117+00:00'
+  author_handle: depthsofwikipedia.bsky.social
+  author_did: did:plc:cyyd366g3hrxp5rynixm2mm3
+  post_text: The smallest number that does not exist somewhere in the body of a Wikipedia
+    article is 895,912 apparently!!! Graph of integers by how often they appear in
+    Wikipedia, with a spike for year numbers (via Matthew Standen on Facebook)
+  links:
+  - url: https://en.wikipedia.org/wiki/Wikipedia:Reliable_sources/Perennial_sources
+    source: thread
+    card_title: Wikipedia:Reliable sources/Perennial sources - Wikipedia
+    card_description: ''
+    citoid:
+      raw:
+        key: 7XQGIDGQ
+        version: 0
+        itemType: encyclopediaArticle
+        creators: []
+        tags: []
+        title: Wikipedia:Reliable sources/Perennial sources
+        rights: Creative Commons Attribution-ShareAlike License
+        encyclopediaTitle: Wikipedia
+        extra: 'Page Version ID: 1388896028'
+        url: https://en.wikipedia.org/w/index.php?title=Wikipedia:Reliable_sources/Perennial_sources&oldid=1388896028
+        language: en
+        date: '2026-11-30'
+        abstractNote: 'This is a non-exhaustive list of sources whose reliability
+          and use on Wikipedia are frequently discussed. This list summarizes prior
+          consensus and consolidates links to the most in-depth and recent discussions
+          from the reliable sources noticeboard and elsewhere on Wikipedia.
+
+          Context matters tremendously, and a source''s reliability depends on the
+          claim for which it is being used. When in doubt, defer to the linked discussions
+          for more detailed information on a particular source and its use. Consensus
+          can change, and if more recent discussions considering new evidence or arguments
+          reach a different consensus, this list should be updated to reflect those
+          changes.'
+        libraryCatalog: Wikipedia
+        accessDate: '2026-12-02'
+        shortTitle: Wikipedia
+      title: Wikipedia:Reliable sources/Perennial sources
+      date: '2026-11-30'
+      item_type: encyclopediaArticle
+      abstract: 'This is a non-exhaustive list of sources whose reliability and use
+        on Wikipedia are frequently discussed. This list summarizes prior consensus
+        and consolidates links to the most in-depth and recent discussions from the
+        reliable sources noticeboard and elsewhere on Wikipedia.
+
+        Context matters tremendously, and a source''s reliability depends on the claim
+        for which it is being used. When in doubt, defer to the linked discussions
+        for more detailed information on a particular source and its use. Consensus
+        can change, and if more recent discussions considering new evidence or arguments
+        reach a different consensus, this list should be updated to reflect those
+        changes.'
+  - url: https://www.facebook.com/groups/thedullclub/permalink/3794791310725960/
+    source: thread
+    card_title: null
+    card_description: null
+    citoid:
+      raw:
+        url: https://www.facebook.com/groups/thedullclub/permalink/3794791310725960/
+        itemType: videoRecording
+        title: Dull Men's Club® | Nothing duller than counting positive whole numbers
+          on Wikipedia | Facebook
+        abstractNote: 'Nothing duller than counting positive whole numbers on Wikipedia.
+          I''ve found the smallest number that does not exist somewhere on the body
+          of a Wikipedia article to be 895,912
+
+
+          if you''ve got a number...'
+        language: en-US
+        accessDate: '2026-12-02'
+      title: Dull Men's Club® | Nothing duller than counting positive whole numbers
+        on Wikipedia | Facebook
+      item_type: videoRecording
+      abstract: 'Nothing duller than counting positive whole numbers on Wikipedia.
+        I''ve found the smallest number that does not exist somewhere on the body
+        of a Wikipedia article to be 895,912
+
+
+        if you''ve got a number...'
+  all_post_uris:
+  - at://did:plc:cyyd366g3hrxp5rynixm2mm3/app.bsky.feed.post/3n3lm3qrza22d
+- post_uri: at://did:plc:qjpvbyzdwaegs5wxqjckevvr/app.bsky.feed.post/3n3m74q42i52v
+  thread_root_uri: at://did:plc:qjpvbyzdwaegs5wxqjckevvr/app.bsky.feed.post/3n3m74q42i52v
+  post_url: https://bsky.app/profile/did:plc:qjpvbyzdwaegs5wxqjckevvr/post/3n3m74q42i52v
+  post_date: '2026-12-01T12:00:22.385Z'
+  liked_at: '2026-12-01T15:10:52.861094+00:00'
+  author_handle: gottlieb-blasts.bsky.social
+  author_did: did:plc:qjpvbyzdwaegs5wxqjckevvr
+  post_text: Under and Over XV
+  links: []
+  all_post_uris:
+  - at://did:plc:qjpvbyzdwaegs5wxqjckevvr/app.bsky.feed.post/3n3m74q42i52v
+- post_uri: at://did:plc:bkivp3kl7muevev5higsf77q/app.bsky.feed.post/3n3mgwdwuvc2e
+  thread_root_uri: at://did:plc:bkivp3kl7muevev5higsf77q/app.bsky.feed.post/3n3mgwdwuvc2e
+  post_url: https://bsky.app/profile/did:plc:bkivp3kl7muevev5higsf77q/post/3n3mgwdwuvc2e
+  post_date: '2026-12-01T14:19:58.258Z'
+  liked_at: '2026-12-01T15:10:01.688094+00:00'
+  author_handle: jugander.bsky.social
+  author_did: did:plc:bkivp3kl7muevev5higsf77q
+  post_text: Neat. The wild pattern-match here reminds me of a journey I went on in
+    high school, which ended up lasting a decade, where I missed and then made a connection
+    via an obscure footnote… (thread) 1/
+  links:
+  - url: https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/
+    source: quoted_facet
+    card_title: null
+    card_description: null
+    citoid:
+      raw:
+        key: 8LZZBFWZ
+        version: 0
+        itemType: blogPost
+        creators:
+        - firstName: Tim
+          lastName: Fernholz
+          creatorType: author
+        tags: []
+        title: OpenAI's latest model cracked a historical mystery. That's a warning
+          for the future.
+        blogTitle: TechCrunch
+        date: '2026-11-30'
+        url: https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/
+        abstractNote: OpenAI's latest model found the obscure French nobleman behind
+          an anonymous 1808 sketchbook.
+        language: en-US
+        accessDate: '2026-12-02'
+      title: OpenAI's latest model cracked a historical mystery. That's a warning
+        for the future.
+      authors:
+      - last: Fernholz
+        first: Tim
+      date: '2026-11-30'
+      item_type: blogPost
+      publisher: TechCrunch
+      abstract: OpenAI's latest model found the obscure French nobleman behind an
+        anonymous 1808 sketchbook.
+  all_post_uris:
+  - at://did:plc:bkivp3kl7muevev5higsf77q/app.bsky.feed.post/3n3mgwdwuvc2e
+- post_uri: at://did:plc:p572wxnsuoogcrhlfrlizlrb/app.bsky.feed.post/3n3l5zfo3xsa4
+  thread_root_uri: at://did:plc:h6tcd37yr7vk33uuisbidqvw/app.bsky.feed.post/3n3kvlpetxc2h
+  post_url: https://bsky.app/profile/did:plc:p572wxnsuoogcrhlfrlizlrb/post/3n3l5zfo3xsa4
+  post_date: '2026-12-01T02:07:56.232Z'
+  liked_at: '2026-12-01T06:59:10.321011+00:00'
+  author_handle: gracekind.net
+  author_did: did:plc:p572wxnsuoogcrhlfrlizlrb
+  post_text: Correct
+  links: []
+  all_post_uris:
+  - at://did:plc:p572wxnsuoogcrhlfrlizlrb/app.bsky.feed.post/3n3l5zfo3xsa4
+- post_uri: at://did:plc:nkiyjqpsoahlpitnhu7sed4y/app.bsky.feed.post/3n3k3gzwqzk2a
+  thread_root_uri: at://did:plc:bdb6mpkg3hpmaye3mtp4w56m/app.bsky.feed.post/3n3k3dgeq4c2b
+  post_url: https://bsky.app/profile/did:plc:nkiyjqpsoahlpitnhu7sed4y/post/3n3k3gzwqzk2a
+  post_date: '2026-11-30T15:49:13.813Z'
+  liked_at: '2026-12-01T06:41:04.157007+00:00'
+  author_handle: piattodelgatto.bsky.social
+  author_did: did:plc:nkiyjqpsoahlpitnhu7sed4y
+  post_text: 'Paper.tex 28k
+
+    Fig1.eps 14k
+
+    Fig2.eps 60k
+
+    references.bib 3.8G'
+  links: []
+  all_post_uris:
+  - at://did:plc:nkiyjqpsoahlpitnhu7sed4y/app.bsky.feed.post/3n3k3gzwqzk2a
+- post_uri: at://did:plc:wk7sybhegd37i7ljsltxbef6/app.bsky.feed.post/3n35hle6nes2p
+  thread_root_uri: at://did:plc:wk7sybhegd37i7ljsltxbef6/app.bsky.feed.post/3n35hle6nes2p
+  post_url: https://bsky.app/profile/did:plc:wk7sybhegd37i7ljsltxbef6/post/3n35hle6nes2p
+  post_date: '2026-11-25T15:21:47.077Z'
+  liked_at: '2026-12-01T06:04:10.095004+00:00'
+  author_handle: justinhendrix.bsky.social
+  author_did: did:plc:wk7sybhegd37i7ljsltxbef6
+  post_text: Jacobo Castellanos and Bruna Santos of WITNESS ask whether international
+    human rights law can protect "our shared ability to establish what happened" as
+    AI-generated media spreads, or whether we need a "right to reality."
+  links:
+  - url: https://www.techpolicy.press/do-we-need-a-right-to-reality/
+    source: card
+    card_title: Do We Need a Right to Reality?
+    card_description: The goal is not a world free of deception. It is about building
+      one that is resilient to it, write WITNESS's Jacobo Castellanos and Bruna Martins
+      dos Santos.
+    citoid:
+      raw:
+        key: FEDUADVS
+        version: 0
+        itemType: webpage
+        creators:
+        - firstName: Jacobo Castellanos, Bruna
+          lastName: Santos
+          creatorType: author
+        tags: []
+        title: Do We Need a Right to Reality?
+        websiteTitle: Tech Policy Press
+        date: '2026-11-25'
+        url: https://techpolicy.press/do-we-need-a-right-to-reality
+        abstractNote: The goal is not a world free of deception. It is about building
+          one that is resilient to it, write WITNESS's Jacobo Castellanos and Bruna
+          Martins dos Santos.
+        language: en
+        accessDate: '2026-12-02'
+      title: Do We Need a Right to Reality?
+      authors:
+      - last: Santos
+        first: Jacobo Castellanos, Bruna
+      date: '2026-11-25'
+      item_type: webpage
+      abstract: The goal is not a world free of deception. It is about building one
+        that is resilient to it, write WITNESS's Jacobo Castellanos and Bruna Martins
+        dos Santos.
+  all_post_uris:
+  - at://did:plc:wk7sybhegd37i7ljsltxbef6/app.bsky.feed.post/3n35hle6nes2p
+- post_uri: at://did:plc:oisofpd7lj26yvgiivf3lxsi/app.bsky.feed.post/3n3kqhmhailey
+  thread_root_uri: at://did:plc:oisofpd7lj26yvgiivf3lxsi/app.bsky.feed.post/3n3kqhmhailey
+  post_url: https://bsky.app/profile/did:plc:oisofpd7lj26yvgiivf3lxsi/post/3n3kqhmhailey
+  post_date: '2026-11-30T22:05:21.837Z'
+  liked_at: '2026-12-01T05:20:03.389001+00:00'
+  author_handle: hailey.at
+  author_did: did:plc:oisofpd7lj26yvgiivf3lxsi
+  post_text: 'this took like ~20 minutes (needed a model w/o safeguards, w/ safeguards
+    it got blocked when trying to write the script lol)
+
+
+    if you just tell it to use gpu hashcat, look at the context of the thread, and
+    tell it to check capitalization, puncutation, etc. it takes around 3 minute'
+  links:
+  - url: https://gist.github.com/haileyok/7a0c83eacf1e872af5e298c74a2ff082
+    source: thread
+    card_title: silly_words.txt
+    card_description: 'GitHub Gist: instantly share code, notes, and snippets.'
+    citoid:
+      raw:
+        key: 522J7DNK
+        version: 0
+        itemType: webpage
+        creators:
+        - name: '262588213843476'
+          creatorType: author
+        tags: []
+        title: silly_words.txt
+        websiteTitle: Gist
+        url: https://gist.github.com/haileyok/7a0c83eacf1e872af5e298c74a2ff082
+        abstractNote: 'GitHub Gist: instantly share code, notes, and snippets.'
+        language: en
+        accessDate: '2026-12-02'
+      title: silly_words.txt
+      item_type: webpage
+      abstract: 'GitHub Gist: instantly share code, notes, and snippets.'
+  - url: https://gist.github.com/haileyok/ccc8822ffe685abd5c1dad814c5afe0e
+    source: thread
+    card_title: silly-crack.sh
+    card_description: 'GitHub Gist: instantly share code, notes, and snippets.'
+    citoid:
+      raw:
+        key: X43HH7J5
+        version: 0
+        itemType: webpage
+        creators:
+        - name: '262588213843476'
+          creatorType: author
+        tags: []
+        title: silly-crack.sh
+        websiteTitle: Gist
+        url: https://gist.github.com/haileyok/ccc8822ffe685abd5c1dad814c5afe0e
+        abstractNote: 'GitHub Gist: instantly share code, notes, and snippets.'
+        language: en
+        accessDate: '2026-12-02'
+      title: silly-crack.sh
+      item_type: webpage
+      abstract: 'GitHub Gist: instantly share code, notes, and snippets.'
+  all_post_uris:
+  - at://did:plc:oisofpd7lj26yvgiivf3lxsi/app.bsky.feed.post/3n3kqhmhailey
+- post_uri: at://did:plc:p572wxnsuoogcrhlfrlizlrb/app.bsky.feed.post/3n3l3teie72t7
+  thread_root_uri: at://did:plc:p572wxnsuoogcrhlfrlizlrb/app.bsky.feed.post/3n3l3teie72t7
+  post_url: https://bsky.app/profile/did:plc:p572wxnsuoogcrhlfrlizlrb/post/3n3l3teie72t7
+  post_date: '2026-12-01T01:28:47.267Z'
+  liked_at: '2026-12-01T04:18:03.978863+00:00'
+  author_handle: gracekind.net
+  author_did: did:plc:p572wxnsuoogcrhlfrlizlrb
+  post_text: Something terrible is about to happen to vagueposters
+  links: []
+  all_post_uris:
+  - at://did:plc:p572wxnsuoogcrhlfrlizlrb/app.bsky.feed.post/3n3l3teie72t7
 - post_uri: at://did:plc:57kebyq3p7d43yo5phtwtngi/app.bsky.feed.post/3n3in34c3bc2w
   thread_root_uri: at://did:plc:57kebyq3p7d43yo5phtwtngi/app.bsky.feed.post/3n3in34c3bc2w
   post_url: https://bsky.app/profile/did:plc:57kebyq3p7d43yo5phtwtngi/post/3n3in34c3bc2w
@@ -3071,7 +3522,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: &id001
+      raw: &id003
         key: 9PIY887C
         version: 0
         itemType: blogPost
@@ -3090,7 +3541,7 @@
         websiteType: Substack newsletter
         accessDate: '2026-11-16'
       title: Yes, you should panic about AI
-      authors: &id002
+      authors: &id004
       - last: Bregman
         first: Rutger
       date: '2026-11-11'
@@ -3118,9 +3569,9 @@
     card_title: null
     card_description: null
     citoid:
-      raw: *id001
+      raw: *id003
       title: Yes, you should panic about AI
-      authors: *id002
+      authors: *id004
       date: '2026-11-11'
       item_type: blogPost
       publisher: Rutger Bregman
@@ -5803,7 +6254,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: &id003
+      raw: &id005
         url: https://jepsen.io/analyses/particledb-1.1.4
         itemType: webpage
         title: 'Jepsen: ParticleDB 1.1.4'
@@ -5896,7 +6347,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: *id003
+      raw: *id005
       title: 'Jepsen: ParticleDB 1.1.4'
       item_type: webpage
   all_post_uris:
@@ -13019,7 +13470,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: &id004
+      raw: &id006
         key: RHQ9CC7X
         version: 0
         itemType: webpage
@@ -13086,7 +13537,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: *id004
+      raw: *id006
       title: Statements
       item_type: webpage
   all_post_uris:
@@ -14957,7 +15408,7 @@
     card_title: The Dot and the Swarm
     card_description: Benefitting from the Bitter Lesson
     citoid:
-      raw: &id005
+      raw: &id007
         key: AF4NYAHG
         version: 0
         itemType: webpage
@@ -14974,7 +15425,7 @@
         accessDate: '2026-10-03'
         websiteTitle: www.oneusefulthing.org
       title: The Dot and the Swarm
-      authors: &id006
+      authors: &id008
       - last: Mollick
         first: Ethan
       date: '2026-10-01'
@@ -14997,9 +15448,9 @@
     card_title: null
     card_description: null
     citoid:
-      raw: *id005
+      raw: *id007
       title: The Dot and the Swarm
-      authors: *id006
+      authors: *id008
       date: '2026-10-01'
       item_type: webpage
       abstract: Benefitting from the Bitter Lesson
@@ -16477,7 +16928,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: &id007
+      raw: &id009
         key: 76SLGTV6
         version: 0
         itemType: blogPost
@@ -17030,7 +17481,7 @@
     card_description: You saw me carrying our baby and food. There was more happening
       in our family that night.
     citoid:
-      raw: *id007
+      raw: *id009
       title: I’m the Mom in That Viral Giants Clip. Let Me Tell You About My Husband.
       date: '2026-09-25'
       item_type: blogPost
@@ -20565,7 +21016,7 @@
     card_title: Asking Authors About Their Own Papers
     card_description: By Nihar B. Shah
     citoid:
-      raw: &id008
+      raw: &id010
         key: 86ZMPA2B
         version: 0
         itemType: blogPost
@@ -20582,7 +21033,7 @@
         accessDate: '2026-09-17'
         blogTitle: Medium
       title: Asking Authors About Their Own Papers
-      authors: &id009
+      authors: &id011
       - last: Research
         first: Transactions on Machine Learning
       date: '2026-09-16'
@@ -20631,9 +21082,9 @@
     card_title: null
     card_description: null
     citoid:
-      raw: *id008
+      raw: *id010
       title: Asking Authors About Their Own Papers
-      authors: *id009
+      authors: *id011
       date: '2026-09-16'
       item_type: blogPost
       publisher: Medium
@@ -31301,7 +31752,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: &id010
+      raw: &id012
         key: 6HXJBVEQ
         version: 0
         itemType: webpage
@@ -31356,7 +31807,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: *id010
+      raw: *id012
       title: Cézanne City
       item_type: webpage
       abstract: A city-building game played with a painter's gestures. Draw roads,
@@ -34224,7 +34675,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: &id011
+      raw: &id013
         key: XU82B3DW
         version: 0
         itemType: blogPost
@@ -34259,7 +34710,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: *id011
+      raw: *id013
       title: Now Is the Time to Give LLMs Access to the ACM Digital Library – Communications
         of the ACM
       date: '2026-07-15'
@@ -38729,7 +39180,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: &id012
+      raw: &id014
         key: BPMWHH4Z
         version: 0
         itemType: webpage
@@ -38760,7 +39211,7 @@
     card_title: The AI Compass
     card_description: 29 questions. Two axes. Which of 30 AI archetypes are you?
     citoid:
-      raw: *id012
+      raw: *id014
       title: The AI Compass
       item_type: webpage
       abstract: 29 questions. Two axes. Which of 30 AI archetypes are you?
@@ -42936,7 +43387,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: &id013
+      raw: &id015
         key: RQ844HGW
         version: 0
         itemType: webpage
@@ -42958,7 +43409,7 @@
         accessDate: '2026-06-28'
       title: Chatbots Keep Telling Stories About Lighthouse Keeper 'Elias Thorne'.
         We Might Know Why
-      authors: &id014
+      authors: &id016
       - last: Cole ·
         first: Samantha
       date: '2026-06-11'
@@ -43028,10 +43479,10 @@
       telling stories about lighthouse keepers and clockmakers, and one character
       named 'Elias Thorne' has made his way from chatbots to Amazon bo...
     citoid:
-      raw: *id013
+      raw: *id015
       title: Chatbots Keep Telling Stories About Lighthouse Keeper 'Elias Thorne'.
         We Might Know Why
-      authors: *id014
+      authors: *id016
       date: '2026-06-11'
       item_type: webpage
       abstract: LLMs including ChatGPT, Gemini and Claude are obsessed with telling
@@ -44409,7 +44860,7 @@
     card_description: An overview of Gemma 4 12B, a model designed to bring high-performance
       multimodal intelligence directly to your laptop.
     citoid:
-      raw: &id015
+      raw: &id017
         key: H3HEXW6D
         version: 0
         itemType: webpage
@@ -44669,7 +45120,7 @@
     card_description: An overview of Gemma 4 12B, a model designed to bring high-performance
       multimodal intelligence directly to your laptop.
     citoid:
-      raw: *id015
+      raw: *id017
       title: 'Introducing Gemma 4 12B: a unified, encoder-free multimodal model'
       date: '2026-06-03'
       item_type: webpage
@@ -45554,7 +46005,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: &id016
+      raw: &id018
         key: C6IQQ3BL
         version: 0
         itemType: magazineArticle
@@ -45587,7 +46038,7 @@
         accessDate: '2026-06-28'
         ISSN: 1059-1028
       title: Do You Actually Need to Pay for Transcription Software?
-      authors: &id017
+      authors: &id019
       - last: Pot
         first: Justin
       item_type: magazineArticle
@@ -45639,9 +46090,9 @@
     card_title: null
     card_description: null
     citoid:
-      raw: *id016
+      raw: *id018
       title: Do You Actually Need to Pay for Transcription Software?
-      authors: *id017
+      authors: *id019
       item_type: magazineArticle
       publisher: Wired
       abstract: I tested Wispr Flow and various AI-powered transcription software
@@ -47678,7 +48129,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: &id018
+      raw: &id020
         key: E8J5PR2T
         version: 0
         itemType: blogPost
@@ -47696,7 +48147,7 @@
         language: en-US
         accessDate: '2026-06-28'
       title: The Serpent in the Grove
-      authors: &id019
+      authors: &id021
       - last: Warmelo
         first: Aea Varfis-van
       date: '2026-05-12'
@@ -48066,9 +48517,9 @@
     card_title: null
     card_description: null
     citoid:
-      raw: *id018
+      raw: *id020
       title: The Serpent in the Grove
-      authors: *id019
+      authors: *id021
       date: '2026-05-12'
       item_type: blogPost
       publisher: Granta
@@ -48639,7 +49090,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: &id038
+      raw: &id040
         key: 9MD4MT3X
         version: 0
         itemType: journalArticle
@@ -48670,7 +49121,7 @@
         libraryCatalog: www.nature.com
         accessDate: '2026-06-28'
       title: Claims about scientific rigour require rigour
-      authors: &id039
+      authors: &id041
       - last: Bak-Coleman
         first: Joseph
       - last: Devezer
@@ -49893,7 +50344,7 @@
       the mathematical capabilities of large language models. I have just made a fairly
       large revision as a result of ChatGPT 5.5 Pro, to whi…
     citoid:
-      raw: &id020
+      raw: &id022
         key: 3FG98AFV
         version: 0
         itemType: blogPost
@@ -49941,7 +50392,7 @@
       the mathematical capabilities of large language models. I have just made a fairly
       large revision as a result of ChatGPT 5.5 Pro, to whi…
     citoid:
-      raw: *id020
+      raw: *id022
       title: A recent experience with ChatGPT 5.5 Pro
       date: '2026-05-08'
       item_type: blogPost
@@ -55276,7 +55727,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: &id021
+      raw: &id023
         key: 8WVF6LUE
         version: 0
         itemType: webpage
@@ -55294,7 +55745,7 @@
         accessDate: '2026-06-28'
         websiteTitle: www.gelliottmorris.com
       title: It's the prices, stupid
-      authors: &id022
+      authors: &id024
       - last: Morris
         first: G. Elliott
       item_type: webpage
@@ -55324,9 +55775,9 @@
       at an all-time high. Consumer sentiment isn't broken, popular government data
       is just incomplete
     citoid:
-      raw: *id021
+      raw: *id023
       title: It's the prices, stupid
-      authors: *id022
+      authors: *id024
       item_type: webpage
       abstract: Consumer sentiment is at an all-time low because prices are at an
         all-time high. The UMich index isn't broken, popular government data just
@@ -55771,7 +56222,7 @@
     card_title: 'MiniMax M2.7: Early Echoes of Self-Evolution'
     card_description: ''
     citoid:
-      raw: &id026
+      raw: &id028
         key: RMCWZAPE
         version: 0
         itemType: webpage
@@ -56946,7 +57397,7 @@
     card_title: Emotion concepts and their function in a large language model
     card_description: Interpretability research from Anthropic on emotion concepts
     citoid:
-      raw: &id023
+      raw: &id025
         key: R6S2H6YD
         version: 0
         itemType: webpage
@@ -57284,7 +57735,7 @@
     card_title: Emotion concepts and their function in a large language model
     card_description: Interpretability research from Anthropic on emotion concepts
     citoid:
-      raw: *id023
+      raw: *id025
       title: Emotion concepts and their function in a large language model
       item_type: webpage
       abstract: All modern language models sometimes act like they have emotions.
@@ -57840,7 +58291,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: &id024
+      raw: &id026
         key: A9QZRY6M
         version: 0
         itemType: webpage
@@ -58007,7 +58458,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: *id024
+      raw: *id026
       title: Mr. Chatterbox - a Hugging Face Space by tventurella
       item_type: webpage
       abstract: Enter your questions or remarks in the text box and receive replies
@@ -58495,7 +58946,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: &id025
+      raw: &id027
         key: 595UM2KX
         version: 0
         itemType: blogPost
@@ -58529,7 +58980,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: *id025
+      raw: *id027
       title: '“The Problem of AI”: Remarks, 3/26/26 – Nathan K. Hensley'
       date: '2026-03-27'
       item_type: blogPost
@@ -60866,7 +61317,7 @@
     card_title: 'MiniMax M2.7: Early Echoes of Self-Evolution'
     card_description: ''
     citoid:
-      raw: *id026
+      raw: *id028
       title: 'MiniMax M2.7: Early Echoes of Self-Evolution'
       item_type: webpage
   all_post_uris:
@@ -62523,7 +62974,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: &id027
+      raw: &id029
         key: IMQQS5JL
         version: 0
         itemType: webpage
@@ -62630,7 +63081,7 @@
     card_description: A Claude Code skill for deliberate skill development during
       AI-assisted coding - DrCatHicks/learning-opportunities
     citoid:
-      raw: &id030
+      raw: &id032
         key: KWQGJ94N
         version: 0
         itemType: computerProgram
@@ -63459,7 +63910,7 @@
       — Anthropic's lightweight production model — in a variety of contexts, using
       our circuit tracing methodology.
     citoid:
-      raw: &id099
+      raw: &id101
         key: XFQ5JKFV
         version: 0
         itemType: webpage
@@ -63555,7 +64006,7 @@
         language: en
         accessDate: '2026-06-28'
       title: On the Biology of a Large Language Model
-      authors: &id100
+      authors: &id102
       - last: Lindsey†
         first: Authors Jack
       - last: Gurnee*
@@ -63644,7 +64095,7 @@
     card_title: Large Language Models As The Tales That Are Sung
     card_description: Gene Wolfe, Albert Lord, machine culture.
     citoid:
-      raw: &id059
+      raw: &id061
         key: 7NRKSAR3
         version: 0
         itemType: webpage
@@ -63660,7 +64111,7 @@
         accessDate: '2026-06-28'
         websiteTitle: www.programmablemutter.com
       title: Large Language Models As The Tales That Are Sung
-      authors: &id060
+      authors: &id062
       - last: Farrell
         first: Henry
       item_type: webpage
@@ -63973,7 +64424,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: &id028
+      raw: &id030
         key: BFMVDY8L
         version: 0
         itemType: webpage
@@ -63989,7 +64440,7 @@
         accessDate: '2026-06-28'
         websiteTitle: www.hyperdimensional.co
       title: Clawed
-      authors: &id029
+      authors: &id031
       - last: Ball
         first: Dean W.
       item_type: webpage
@@ -64259,7 +64710,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: *id027
+      raw: *id029
       title: 'The Persona Selection Model: Why AI Assistants might Behave like Humans'
       item_type: webpage
   all_post_uris:
@@ -64482,9 +64933,9 @@
     card_title: null
     card_description: null
     citoid:
-      raw: *id028
+      raw: *id030
       title: Clawed
-      authors: *id029
+      authors: *id031
       item_type: webpage
       abstract: On Anthropic and the Department of War
   all_post_uris:
@@ -67487,7 +67938,7 @@
     card_description: A Claude Code skill for deliberate skill development during
       AI-assisted coding - DrCatHicks/learning-opportunities
     citoid:
-      raw: *id030
+      raw: *id032
       title: DrCatHicks/learning-opportunities
       date: '2026-06-28'
       item_type: computerProgram
@@ -69868,7 +70319,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: &id031
+      raw: &id033
         key: SHQS3FYS
         version: 0
         itemType: webpage
@@ -69909,7 +70360,7 @@
     card_description: Interactive map of 3.4 million Bluesky users, visualised by
       their follower pattern.
     citoid:
-      raw: *id031
+      raw: *id033
       title: Bluesky Map
       item_type: webpage
       abstract: Interactive map of 3 million Bluesky users, visualised by their follower
@@ -71187,7 +71638,7 @@
       intelligence lies in the ability to infer other individuals' knowledge states
       and understand their intentions. In comparison, our closest ...
     citoid:
-      raw: &id032
+      raw: &id034
         key: J7R5RHET
         version: 0
         itemType: preprint
@@ -71236,7 +71687,7 @@
         shortTitle: Are LLMs Smarter Than Chimpanzees?
       title: Are LLMs Smarter Than Chimpanzees? An Evaluation on Perspective Taking
         and Knowledge State Estimation
-      authors: &id033
+      authors: &id035
       - last: Yang
         first: Dingyi
       - last: Zhao
@@ -71281,10 +71732,10 @@
     card_title: null
     card_description: null
     citoid:
-      raw: *id032
+      raw: *id034
       title: Are LLMs Smarter Than Chimpanzees? An Evaluation on Perspective Taking
         and Knowledge State Estimation
-      authors: *id033
+      authors: *id035
       date: '2026-03-24'
       item_type: preprint
       doi: 10.48550/arXiv.2601.12410
@@ -71684,7 +72135,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: &id034
+      raw: &id036
         key: 89NC77KZ
         version: 0
         itemType: webpage
@@ -71702,7 +72153,7 @@
         language: en
         accessDate: '2026-06-28'
       title: The New Politics of the AI Apocalypse
-      authors: &id035
+      authors: &id037
       - last: Herrman
         first: John
       date: '2026-02-02'
@@ -71727,9 +72178,9 @@
     card_title: null
     card_description: null
     citoid:
-      raw: *id034
+      raw: *id036
       title: The New Politics of the AI Apocalypse
-      authors: *id035
+      authors: *id037
       date: '2026-02-02'
       item_type: webpage
       abstract: Dario Amodei, CEO of Anthropic, says more democracy is the best response
@@ -71911,7 +72362,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: &id036
+      raw: &id038
         key: L4R9SG7R
         version: 0
         itemType: blogPost
@@ -71930,7 +72381,7 @@
         websiteType: Substack newsletter
         accessDate: '2026-06-28'
       title: Gambling with research quality
-      authors: &id037
+      authors: &id039
       - last: Stafford
         first: Tom
       date: '2026-02-01'
@@ -71958,9 +72409,9 @@
     card_title: null
     card_description: null
     citoid:
-      raw: *id036
+      raw: *id038
       title: Gambling with research quality
-      authors: *id037
+      authors: *id039
       date: '2026-02-01'
       item_type: blogPost
       publisher: Reasonable People
@@ -72851,7 +73302,7 @@
     card_description: Anthropic is an AI safety and research company that's working
       to build reliable, interpretable, and steerable AI systems.
     citoid:
-      raw: &id041
+      raw: &id043
         key: A2GC76ND
         version: 0
         itemType: webpage
@@ -73949,9 +74400,9 @@
     card_title: null
     card_description: null
     citoid:
-      raw: *id038
+      raw: *id040
       title: Claims about scientific rigour require rigour
-      authors: *id039
+      authors: *id041
       date: 2024-10
       item_type: journalArticle
       doi: 10.1038/s41562-024-01982-w
@@ -74159,7 +74610,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: &id090
+      raw: &id092
         key: GAI623H5
         version: 0
         itemType: preprint
@@ -74254,7 +74705,7 @@
         shortTitle: Position
       title: 'Position: Evaluating Generative AI Systems Is a Social Science Measurement
         Challenge'
-      authors: &id091
+      authors: &id093
       - last: Wallach
         first: Hanna
       - last: Desai
@@ -74493,7 +74944,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: &id040
+      raw: &id042
         key: LRWQ8K3K
         version: 0
         itemType: webpage
@@ -74534,7 +74985,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: *id040
+      raw: *id042
       title: Electricity use of AI coding agents
       date: '2026-01-20'
       item_type: webpage
@@ -74763,7 +75214,7 @@
     card_description: Anthropic is an AI safety and research company that's working
       to build reliable, interpretable, and steerable AI systems.
     citoid:
-      raw: *id041
+      raw: *id043
       title: 'The assistant axis: situating and stabilizing the character of large
         language models'
       item_type: webpage
@@ -75609,7 +76060,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: &id042
+      raw: &id044
         url: https://www.planetearthandbeyond.co/p/reality-is-breaking-the-ai-revolution
         itemType: newspaperArticle
         title: Reality Is Breaking The "AI Revolution"
@@ -75621,7 +76072,7 @@
         language: en
         accessDate: '2026-06-28'
       title: Reality Is Breaking The "AI Revolution"
-      authors: &id043
+      authors: &id045
       - last: Lockett
         first: Will
       item_type: newspaperArticle
@@ -75643,9 +76094,9 @@
     card_title: null
     card_description: null
     citoid:
-      raw: *id042
+      raw: *id044
       title: Reality Is Breaking The "AI Revolution"
-      authors: *id043
+      authors: *id045
       item_type: newspaperArticle
       abstract: AI job losses are total bulls**t.
   all_post_uris:
@@ -75794,7 +76245,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: &id046
+      raw: &id048
         url: https://www.bloomberg.com/news/features/2026-01-06/are-autonomous-vehicles-safer-than-human-drivers-we-don-t-know-yet
         itemType: newspaperArticle
         abstractNote: And even if self-driving technology proves to be less dangerous,
@@ -75965,7 +76416,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: &id044
+      raw: &id046
         key: CWE6XJKX
         version: 0
         itemType: webpage
@@ -76002,7 +76453,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: *id044
+      raw: *id046
       title: Personal information firehose · Adam Wiggins
       item_type: webpage
       abstract: My new research project asks whether a personal algorithm, inspired
@@ -76189,7 +76640,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: &id045
+      raw: &id047
         key: 77HWYU4C
         version: 0
         itemType: blogPost
@@ -76229,7 +76680,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: *id045
+      raw: *id047
       title: If AI Writes The Code, What Should Engineers Learn?
       item_type: blogPost
       publisher: The Learning Agency
@@ -77355,7 +77806,7 @@
       AGI, superintelligence, and the future of AI. Maybe you believe we are on the
       cusp of a transformative breakthrough. Maybe you are skep...
     citoid:
-      raw: &id053
+      raw: &id055
         key: QGIKWW2X
         version: 0
         itemType: blogPost
@@ -77376,7 +77827,7 @@
         language: en-US
         accessDate: '2026-06-28'
       title: Why AGI Will Not Happen
-      authors: &id054
+      authors: &id056
       - last: Dettmers
         first: Tim
       date: '2025-12-10'
@@ -77726,7 +78177,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: &id047
+      raw: &id049
         key: 3UE7Q96W
         version: 0
         itemType: webpage
@@ -77979,7 +78430,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: &id048
+      raw: &id050
         key: HZYD99R7
         version: 0
         itemType: computerProgram
@@ -78726,7 +79177,7 @@
     card_description: And even if self-driving technology proves to be less dangerous,
       there are many better ways to improve traffic safety and prevent fatal crashes.
     citoid:
-      raw: *id046
+      raw: *id048
       title: We Still Don’t Know if Robotaxis Are Safer Than Human Drivers
       item_type: newspaperArticle
       publisher: Bloomberg.com
@@ -78795,7 +79246,7 @@
     card_description: Verification-Driven Development (VDD) via Iterative Adversarial
       Refinement - method.md
     citoid:
-      raw: *id047
+      raw: *id049
       title: Verification-Driven Development (VDD) via Iterative Adversarial Refinement
       item_type: webpage
       abstract: Verification-Driven Development (VDD) via Iterative Adversarial Refinement
@@ -78927,7 +79378,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: *id048
+      raw: *id050
       title: rmcelreath/stat_rethinking_2026
       date: '2026-06-27'
       item_type: computerProgram
@@ -79224,7 +79675,7 @@
     card_description: Verification-Driven Development (VDD) via Iterative Adversarial
       Refinement - method.md
     citoid:
-      raw: *id047
+      raw: *id049
       title: Verification-Driven Development (VDD) via Iterative Adversarial Refinement
       item_type: webpage
       abstract: Verification-Driven Development (VDD) via Iterative Adversarial Refinement
@@ -81292,7 +81743,7 @@
     card_description: 'In which I boldly try to answer the question: how many gig
       workers are there?'
     citoid:
-      raw: &id049
+      raw: &id051
         key: EBU5MWPH
         version: 0
         itemType: blogPost
@@ -81309,7 +81760,7 @@
         language: en-US
         accessDate: '2026-06-28'
       title: The Great Gig Worker Debate - kevinonthemargin.com
-      authors: &id050
+      authors: &id052
       - last: Werner
         first: Kevin
       date: '2025-12-28'
@@ -83159,9 +83610,9 @@
     card_title: null
     card_description: null
     citoid:
-      raw: *id049
+      raw: *id051
       title: The Great Gig Worker Debate - kevinonthemargin.com
-      authors: *id050
+      authors: *id052
       date: '2025-12-28'
       item_type: blogPost
       abstract: 'In which I boldly try to answer the question: how many gig workers
@@ -84216,7 +84667,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: &id051
+      raw: &id053
         key: 3HTUJX7S
         version: 0
         itemType: journalArticle
@@ -84243,7 +84694,7 @@
         libraryCatalog: CrossRef
         accessDate: '2026-06-28'
       title: Why more social interactions lead to more polarization in societies
-      authors: &id052
+      authors: &id054
       - last: Thurner
         first: Stefan
       - last: Hofer
@@ -84272,9 +84723,9 @@
     card_title: null
     card_description: null
     citoid:
-      raw: *id051
+      raw: *id053
       title: Why more social interactions lead to more polarization in societies
-      authors: *id052
+      authors: *id054
       date: '2025-11-04'
       item_type: journalArticle
       doi: 10.1073/pnas.2517530122
@@ -84738,9 +85189,9 @@
       AGI, superintelligence, and the future of AI. Maybe you believe we are on the
       cusp of a transformative breakthrough. Maybe you are skep...
     citoid:
-      raw: *id053
+      raw: *id055
       title: Why AGI Will Not Happen
-      authors: *id054
+      authors: *id056
       date: '2025-12-10'
       item_type: blogPost
       publisher: Tim Dettmers
@@ -84899,7 +85350,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: &id055
+      raw: &id057
         key: QLQ5G7TW
         version: 0
         itemType: blogPost
@@ -84915,7 +85366,7 @@
         accessDate: '2026-06-28'
         shortTitle: Togelius
       title: 'Togelius: Please, don''t automate science!'
-      authors: &id056
+      authors: &id058
       - last: Togelius
         first: Julian
       date: '2025-12-08'
@@ -84978,9 +85429,9 @@
     card_title: null
     card_description: null
     citoid:
-      raw: *id055
+      raw: *id057
       title: 'Togelius: Please, don''t automate science!'
-      authors: *id056
+      authors: *id058
       date: '2025-12-08'
       item_type: blogPost
       publisher: Togelius
@@ -85418,9 +85869,9 @@
     card_description: I was at an event on AI for science yesterday, a panel discussion
       here at NeurIPS. The panelists discussed how they plan to replace humans a...
     citoid:
-      raw: *id055
+      raw: *id057
       title: 'Togelius: Please, don''t automate science!'
-      authors: *id056
+      authors: *id058
       date: '2025-12-08'
       item_type: blogPost
       publisher: Togelius
@@ -86084,7 +86535,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: &id057
+      raw: &id059
         key: G2YA5K2V
         version: 0
         itemType: webpage
@@ -86103,7 +86554,7 @@
         language: en-gb
         accessDate: '2026-06-28'
       title: The Resonant Computing Manifesto
-      authors: &id058
+      authors: &id060
       - last: Willison
         first: Simon
       item_type: webpage
@@ -86181,9 +86632,9 @@
       (of which I'm a founding signatory) pushes for a positive framework for thinking
       about building hyper-personalized AI-powered software...
     citoid:
-      raw: *id057
+      raw: *id059
       title: The Resonant Computing Manifesto
-      authors: *id058
+      authors: *id060
       item_type: webpage
       abstract: Launched today at WIRED’s The Big Interview event, this manifesto
         (of which I'm a founding signatory) encourages a positive framework for thinking
@@ -87277,9 +87728,9 @@
     card_title: Large Language Models As The Tales That Are Sung
     card_description: Gene Wolfe, Albert Lord, machine culture.
     citoid:
-      raw: *id059
+      raw: *id061
       title: Large Language Models As The Tales That Are Sung
-      authors: *id060
+      authors: *id062
       item_type: webpage
       abstract: Gene Wolfe, Albert Lord, machine culture.
   all_post_uris:
@@ -88165,7 +88616,7 @@
       more on them than ever. Does anyone find this puzzling? No, it’s obvious how
       this happens: th…'
     citoid:
-      raw: &id067
+      raw: &id069
         key: EX67VEPY
         version: 0
         itemType: webpage
@@ -90264,7 +90715,7 @@
       distinguishes one group of people from another. The term goes back to the Hebrew
       Bible, in which the inhabitants of Gilead identify members...
     citoid:
-      raw: &id111
+      raw: &id113
         key: A7XSYWD8
         version: 0
         itemType: blogPost
@@ -92681,7 +93132,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: &id070
+      raw: &id072
         key: I7H2I728
         version: 0
         itemType: webpage
@@ -93912,7 +94363,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: &id063
+      raw: &id065
         key: H2NMZ6BN
         version: 0
         itemType: blogPost
@@ -93930,7 +94381,7 @@
         language: en
         accessDate: '2026-06-28'
       title: First Shape Found That Can’t Pass Through Itself
-      authors: &id064
+      authors: &id066
       - last: Klarreich
         first: Erica
       date: '2025-10-24'
@@ -94262,7 +94713,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: &id083
+      raw: &id085
         key: XAMI2H4I
         version: 0
         itemType: preprint
@@ -94308,7 +94759,7 @@
         accessDate: '2026-06-29'
         shortTitle: ProxAnn
       title: 'ProxAnn: Use-Oriented Evaluations of Topic Models and Document Clustering'
-      authors: &id084
+      authors: &id086
       - last: Hoyle
         first: Alexander
       - last: Calvo-Bartolomé
@@ -94651,7 +95102,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: &id061
+      raw: &id063
         key: CHRCVN9M
         version: 0
         itemType: blogPost
@@ -94669,7 +95120,7 @@
         shortTitle: Python Software Foundation News
       title: 'Python Software Foundation News: The PSF has withdrawn a $1.5 million
         proposal to US government grant program'
-      authors: &id062
+      authors: &id064
       - last: Crary
         first: Loren
       date: '2025-10-27'
@@ -94801,10 +95252,10 @@
     card_title: null
     card_description: null
     citoid:
-      raw: *id061
+      raw: *id063
       title: 'Python Software Foundation News: The PSF has withdrawn a $1.5 million
         proposal to US government grant program'
-      authors: *id062
+      authors: *id064
       date: '2025-10-27'
       item_type: blogPost
       publisher: Python Software Foundation News
@@ -94915,7 +95366,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: &id065
+      raw: &id067
         key: R2LPFJYS
         version: 0
         itemType: preprint
@@ -94962,7 +95413,7 @@
         libraryCatalog: arXiv.org
         accessDate: '2026-06-28'
       title: The Risks of Industry Influence in Tech Research
-      authors: &id066
+      authors: &id068
       - last: Bak-Coleman
         first: Joseph
       - last: O'Connor
@@ -95248,9 +95699,9 @@
     card_title: null
     card_description: null
     citoid:
-      raw: *id063
+      raw: *id065
       title: First Shape Found That Can’t Pass Through Itself
-      authors: *id064
+      authors: *id066
       date: '2025-10-24'
       item_type: blogPost
       publisher: Quanta Magazine
@@ -96042,9 +96493,9 @@
       engines, and AI can have a broad impact on public health, political institutions,
       social dynamics, and the natural world. It is critical to ...
     citoid:
-      raw: *id065
+      raw: *id067
       title: The Risks of Industry Influence in Tech Research
-      authors: *id066
+      authors: *id068
       date: '2025-10-24'
       item_type: preprint
       doi: 10.48550/arXiv.2510.19894
@@ -99485,7 +99936,7 @@
       more on them than ever. Does anyone find this puzzling? No, it’s obvious how
       this happens: th…'
     citoid:
-      raw: *id067
+      raw: *id069
       title: Is the "cost of inference" going up or down? – David Crespo
       date: '2025-09-03'
       item_type: webpage
@@ -104188,7 +104639,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: &id071
+      raw: &id073
         key: EJBXXYDV
         version: 0
         itemType: conferencePaper
@@ -104214,7 +104665,7 @@
         shortTitle: Reading the Praise/Prompt Machine
       title: 'Reading the Praise/Prompt Machine: An Interface Criticism Approach to
         ChatGPT'
-      authors: &id072
+      authors: &id074
       - last: Grosser
         first: Ben
       - last: Pold
@@ -105588,7 +106039,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: &id068
+      raw: &id070
         key: 6QS4ACZR
         version: 0
         itemType: blogPost
@@ -105609,7 +106060,7 @@
         language: en
         accessDate: '2026-06-28'
       title: It’s Time to Build
-      authors: &id069
+      authors: &id071
       - last: Andreessen
         first: Marc
       date: '2020-04-18'
@@ -105640,9 +106091,9 @@
       pandemic, despite many prior warnings. This monumental failure of institutional
       effectiveness will reverberate for the rest of the decade, ...
     citoid:
-      raw: *id068
+      raw: *id070
       title: It’s Time to Build
-      authors: *id069
+      authors: *id071
       date: '2020-04-18'
       item_type: blogPost
       publisher: Andreessen Horowitz
@@ -105777,7 +106228,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: &id076
+      raw: &id078
         key: W9IQSW2I
         version: 0
         itemType: preprint
@@ -105829,7 +106280,7 @@
         accessDate: '2026-06-28'
         shortTitle: Working with AI
       title: 'Working with AI: Measuring the Applicability of Generative AI to Occupations'
-      authors: &id077
+      authors: &id079
       - last: Tomlinson
         first: Kiran
       - last: Jaffe
@@ -106747,7 +107198,7 @@
       complex problems. Author and UVA scientist James Zimring says the solution to
       better understanding lies in understanding fractions.
     citoid:
-      raw: *id070
+      raw: *id072
       title: 'Dungeons & Dragons and Burgers: ‘Really Bad Outcomes’ When We Don’t
         Grasp Fractions'
       date: '2022-05-27'
@@ -107617,10 +108068,10 @@
     card_title: null
     card_description: null
     citoid:
-      raw: *id071
+      raw: *id073
       title: 'Reading the Praise/Prompt Machine: An Interface Criticism Approach to
         ChatGPT'
-      authors: *id072
+      authors: *id074
       date: '2025-08-18'
       item_type: conferencePaper
       doi: 10.1145/3744169.3744194
@@ -107988,7 +108439,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: &id073
+      raw: &id075
         key: PCKZQEQL
         version: 0
         itemType: webpage
@@ -108004,7 +108455,7 @@
         accessDate: '2026-06-28'
         websiteTitle: www.theargumentmag.com
       title: The case for staying on Twitter
-      authors: &id074
+      authors: &id076
       - last: Demsas
         first: Jerusalem
       item_type: webpage
@@ -108772,9 +109223,9 @@
     card_title: null
     card_description: null
     citoid:
-      raw: *id073
+      raw: *id075
       title: The case for staying on Twitter
-      authors: *id074
+      authors: *id076
       item_type: webpage
       abstract: Against a politics of hygiene
   all_post_uris:
@@ -108964,7 +109415,7 @@
     card_description: The highly anticipated indie game has been in production for
       so long that it’s become an internet meme
     citoid:
-      raw: &id075
+      raw: &id077
         url: https://www.bloomberg.com/news/newsletters/2025-08-21/why-silksong-team-cherry-s-sequel-to-hollow-knight-took-so-long-to-make?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc1NTc4NjYzOSwiZXhwIjoxNzU2MzkxNDM5LCJhcnRpY2xlSWQiOiJUMUNMTUpHUFdDUFcwMCIsImJjb25uZWN0SWQiOiJCMUVBQkI5NjQ2QUM0REZFQTJBRkI4MjI1MzgyQTJFQSJ9.oTN8q1m9pNWFv7oW-n3vzq-hRWAxrDx9B7iF80RdTzk
         itemType: newspaperArticle
         abstractNote: The highly anticipated indie game has been in production for
@@ -108994,7 +109445,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: *id075
+      raw: *id077
       title: Why ‘Silksong’ Took Seven Years to Make
       item_type: newspaperArticle
       publisher: Bloomberg.com
@@ -113364,9 +113815,9 @@
     card_title: null
     card_description: null
     citoid:
-      raw: *id076
+      raw: *id078
       title: 'Working with AI: Measuring the Applicability of Generative AI to Occupations'
-      authors: *id077
+      authors: *id079
       date: '2025-12-22'
       item_type: preprint
       doi: 10.48550/arXiv.2507.07935
@@ -115293,7 +115744,7 @@
       some data from a website, and he asked the latest version of Anthropic’s generative
       AI system, Claude, for help. Claude cheerfully agr...
     citoid:
-      raw: &id078
+      raw: &id080
         key: EEPZAVMR
         version: 0
         itemType: journalArticle
@@ -115314,7 +115765,7 @@
         libraryCatalog: CrossRef
         accessDate: '2026-06-28'
       title: Why AI chatbots lie to us
-      authors: &id079
+      authors: &id081
       - last: Mitchell
         first: Melanie
       date: '2025-07-24'
@@ -115340,9 +115791,9 @@
     card_title: null
     card_description: null
     citoid:
-      raw: *id078
+      raw: *id080
       title: Why AI chatbots lie to us
-      authors: *id079
+      authors: *id081
       date: '2025-07-24'
       item_type: journalArticle
       doi: 10.1126/science.aea3922
@@ -115481,7 +115932,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: &id080
+      raw: &id082
         key: 5M8M7EIZ
         version: 0
         itemType: webpage
@@ -115512,7 +115963,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: *id080
+      raw: *id082
       title: Publication Ethics 2025
       item_type: webpage
   all_post_uris:
@@ -115733,7 +116184,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: &id081
+      raw: &id083
         key: K6NHFMIW
         version: 0
         itemType: preprint
@@ -115781,7 +116232,7 @@
         shortTitle: Just Put a Human in the Loop?
       title: Just Put a Human in the Loop? Investigating LLM-Assisted Annotation for
         Subjective Tasks
-      authors: &id082
+      authors: &id084
       - last: Schroeder
         first: Hope
       - last: Roy
@@ -115962,10 +116413,10 @@
       overall promising performance and speed, simply "reviewing" LLM annotations
       in interpretive tasks can be tempting. In subjective annotatio...
     citoid:
-      raw: *id081
+      raw: *id083
       title: Just Put a Human in the Loop? Investigating LLM-Assisted Annotation for
         Subjective Tasks
-      authors: *id082
+      authors: *id084
       date: '2025-07-21'
       item_type: preprint
       doi: 10.48550/arXiv.2507.15821
@@ -119121,9 +119572,9 @@
     card_title: null
     card_description: null
     citoid:
-      raw: *id083
+      raw: *id085
       title: 'ProxAnn: Use-Oriented Evaluations of Topic Models and Document Clustering'
-      authors: *id084
+      authors: *id086
       date: '2025'
       item_type: preprint
       doi: 10.48550/ARXIV.2507.00828
@@ -123716,7 +124167,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: &id085
+      raw: &id087
         key: SDZGRGI6
         version: 0
         itemType: newspaperArticle
@@ -123756,7 +124207,7 @@
         publicationTitle: The New York Times
         ISSN: 0362-4331
       title: A.I. Might Take Your Job. Here Are 22 New Ones It Could Give You.
-      authors: &id086
+      authors: &id088
       - last: Capps
         first: Robert
       date: '2025-06-17'
@@ -123779,9 +124230,9 @@
     card_title: null
     card_description: null
     citoid:
-      raw: *id085
+      raw: *id087
       title: A.I. Might Take Your Job. Here Are 22 New Ones It Could Give You.
-      authors: *id086
+      authors: *id088
       date: '2025-06-17'
       item_type: newspaperArticle
       publisher: The New York Times
@@ -124784,7 +125235,7 @@
     card_title: The Dreamer Unbound
     card_description: New AI as technology of the self
     citoid:
-      raw: &id105
+      raw: &id107
         key: ATVZ4L8R
         version: 0
         itemType: webpage
@@ -127542,7 +127993,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: &id087
+      raw: &id089
         key: NR4I9G5F
         version: 0
         itemType: blogPost
@@ -127578,7 +128029,7 @@
     card_description: Back when I was in grad school I kept a previous blog that I
       ended up replacing with this one. The other day I wanted to share Reichenbach's...
     citoid:
-      raw: *id087
+      raw: *id089
       title: Method in the Humanities
       item_type: blogPost
       publisher: Method in the Humanities
@@ -128153,7 +128604,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: &id088
+      raw: &id090
         key: CAKA5CCE
         version: 0
         itemType: webpage
@@ -128171,7 +128622,7 @@
         language: en
         accessDate: '2026-06-28'
       title: Teachers Are Not OK
-      authors: &id089
+      authors: &id091
       - last: Koebler ·
         first: Jason
       date: '2025-06-02'
@@ -128508,7 +128959,7 @@
       when they have been widely rejected in others? What factors allow good methodological
       advances to ...
     citoid:
-      raw: &id097
+      raw: &id099
         key: 8RV454IB
         version: 0
         itemType: journalArticle
@@ -128535,7 +128986,7 @@
         accessDate: '2026-06-28'
       title: Interdisciplinarity can aid the spread of better methods between scientific
         communities
-      authors: &id098
+      authors: &id100
       - last: Smaldino
         first: Paul E
       - last: O’Connor
@@ -129058,9 +129509,9 @@
     card_description: AI, ChatGPT, and LLMs "have absolutely blown up what I try to
       accomplish with my teaching."
     citoid:
-      raw: *id088
+      raw: *id090
       title: Teachers Are Not OK
-      authors: *id089
+      authors: *id091
       date: '2025-06-02'
       item_type: webpage
       abstract: AI, ChatGPT, and LLMs "have absolutely blown up what I try to accomplish
@@ -137040,7 +137491,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: &id103
+      raw: &id105
         key: ENWYCMKZ
         version: 0
         itemType: preprint
@@ -137138,7 +137589,7 @@
         libraryCatalog: arXiv.org
         accessDate: '2026-06-28'
       title: Evaluating Generative AI Systems is a Social Science Measurement Challenge
-      authors: &id104
+      authors: &id106
       - last: Wallach
         first: Hanna
       - last: Desai
@@ -137210,10 +137661,10 @@
       systems are especially difficult, leading to what has been described as "a tangle
       of sloppy tests [and] apples-to-oranges comparisons...
     citoid:
-      raw: *id090
+      raw: *id092
       title: 'Position: Evaluating Generative AI Systems Is a Social Science Measurement
         Challenge'
-      authors: *id091
+      authors: *id093
       date: '2025-06-06'
       item_type: preprint
       doi: 10.48550/arXiv.2502.00561
@@ -137586,7 +138037,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: &id092
+      raw: &id094
         key: FU92A8YT
         version: 0
         itemType: blogPost
@@ -137605,7 +138056,7 @@
         accessDate: '2026-06-28'
         shortTitle: When ChatGPT Broke an Entire Field
       title: 'When ChatGPT Broke an Entire Field: An Oral History'
-      authors: &id093
+      authors: &id095
       - last: Pavlus
         first: John
       date: '2025-04-30'
@@ -137693,9 +138144,9 @@
     card_description: Researchers in “natural language processing” tried to tame human
       language. Then came the transformer.
     citoid:
-      raw: *id092
+      raw: *id094
       title: 'When ChatGPT Broke an Entire Field: An Oral History'
-      authors: *id093
+      authors: *id095
       date: '2025-04-30'
       item_type: blogPost
       publisher: Quanta Magazine
@@ -137762,7 +138213,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: &id094
+      raw: &id096
         key: HKBI593Y
         version: 0
         itemType: webpage
@@ -138783,7 +139234,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: *id094
+      raw: *id096
       title: Running a million-board chess MMO in a single process · eieio.games
       date: '2025-06-24'
       item_type: webpage
@@ -140723,7 +141174,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: &id095
+      raw: &id097
         key: HR54MQ22
         version: 0
         itemType: preprint
@@ -140755,7 +141206,7 @@
         libraryCatalog: arXiv.org
         accessDate: '2026-06-28'
       title: A Bureaucratic Theory of Statistics
-      authors: &id096
+      authors: &id098
       - last: Recht
         first: Benjamin
       date: '2025-01-07'
@@ -142256,9 +142707,9 @@
       of statistics in policy-making, regulation, and bureaucratic systems. I introduce
       the concept of "ex ante policy," describing statistica...
     citoid:
-      raw: *id095
+      raw: *id097
       title: A Bureaucratic Theory of Statistics
-      authors: *id096
+      authors: *id098
       date: '2025-01-07'
       item_type: preprint
       doi: 10.48550/arXiv.2501.03457
@@ -144518,10 +144969,10 @@
     card_title: null
     card_description: null
     citoid:
-      raw: *id097
+      raw: *id099
       title: Interdisciplinarity can aid the spread of better methods between scientific
         communities
-      authors: *id098
+      authors: *id100
       date: 2022-10
       item_type: journalArticle
       doi: 10.1177/26339137221131816
@@ -144807,7 +145258,7 @@
       a central role in decision-making across many areas, including healthcare and
       economics. Estimating causal effects typically requires an est...
     citoid:
-      raw: &id101
+      raw: &id103
         key: 9WU38TJH
         version: 0
         itemType: preprint
@@ -144873,7 +145324,7 @@
         accessDate: '2026-06-28'
         shortTitle: Black Box Causal Inference
       title: 'Black Box Causal Inference: Effect Estimation via Meta Prediction'
-      authors: &id102
+      authors: &id104
       - last: Bynum
         first: Lucius E. J.
       - last: Puli
@@ -146698,9 +147149,9 @@
     card_title: On the Biology of a Large Language Model
     card_description: ''
     citoid:
-      raw: *id099
+      raw: *id101
       title: On the Biology of a Large Language Model
-      authors: *id100
+      authors: *id102
       item_type: webpage
       abstract: We investigate the internal mechanisms used by Claude 3.5 Haiku —
         Anthropic's lightweight production model — in a variety of contexts, using
@@ -149073,9 +149524,9 @@
     card_title: null
     card_description: null
     citoid:
-      raw: *id101
+      raw: *id103
       title: 'Black Box Causal Inference: Effect Estimation via Meta Prediction'
-      authors: *id102
+      authors: *id104
       date: '2025-03-07'
       item_type: preprint
       doi: 10.48550/arXiv.2503.05985
@@ -158900,9 +159351,9 @@
       awareness that the measurement tasks involved in evaluating generative AI (GenAI)
       systems are especially difficult. We argue that thes...
     citoid:
-      raw: *id103
+      raw: *id105
       title: Evaluating Generative AI Systems is a Social Science Measurement Challenge
-      authors: *id104
+      authors: *id106
       date: '2024-11-17'
       item_type: preprint
       doi: 10.48550/arXiv.2411.10939
@@ -159319,7 +159770,7 @@
     card_title: The Dreamer Unbound
     card_description: New AI as technology of the self
     citoid:
-      raw: *id105
+      raw: *id107
       title: The Dreamer Unbound
       item_type: webpage
       abstract: New AI as technology of the self
@@ -161767,7 +162218,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: &id106
+      raw: &id108
         key: GDP4U3QD
         version: 0
         itemType: preprint
@@ -161818,7 +162269,7 @@
         shortTitle: Actions Speak Louder than Words
       title: 'Actions Speak Louder than Words: Agent Decisions Reveal Implicit Biases
         in Language Models'
-      authors: &id107
+      authors: &id109
       - last: Li
         first: Yuxuan
       - last: Shirado
@@ -162425,10 +162876,10 @@
     card_title: null
     card_description: null
     citoid:
-      raw: *id106
+      raw: *id108
       title: 'Actions Speak Louder than Words: Agent Decisions Reveal Implicit Biases
         in Language Models'
-      authors: *id107
+      authors: *id109
       date: '2025-01-29'
       item_type: preprint
       doi: 10.48550/arXiv.2501.17420
@@ -164554,7 +165005,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: &id108
+      raw: &id110
         key: QCEB7UI4
         version: 0
         itemType: blogPost
@@ -164590,7 +165041,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: *id108
+      raw: *id110
       title: The White House press corps gears up for another Trump term.
       item_type: blogPost
       publisher: Columbia Journalism Review
@@ -173955,7 +174406,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: &id109
+      raw: &id111
         key: SHY62BQS
         version: 0
         itemType: webpage
@@ -174105,7 +174556,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: *id109
+      raw: *id111
       title: All Day TA
       item_type: webpage
       abstract: All Day TA is an AI EdTech company focused on higher education that
@@ -175274,9 +175725,9 @@
       awareness that the measurement tasks involved in evaluating generative AI (GenAI)
       systems are especially difficult. We argue that thes...
     citoid:
-      raw: *id103
+      raw: *id105
       title: Evaluating Generative AI Systems is a Social Science Measurement Challenge
-      authors: *id104
+      authors: *id106
       date: '2024-11-17'
       item_type: preprint
       doi: 10.48550/arXiv.2411.10939
@@ -176806,7 +177257,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: &id110
+      raw: &id112
         key: 8UHV865C
         version: 0
         itemType: webpage
@@ -176844,7 +177295,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: *id110
+      raw: *id112
       title: The phony comforts of AI skepticism
       date: '2024-12-06'
       item_type: webpage
@@ -177000,7 +177451,7 @@
       distinguishes one group of people from another. The term goes back to the Hebrew
       Bible, in which the inhabitants of Gilead identify members...
     citoid:
-      raw: *id111
+      raw: *id113
       title: Why you are not allowed to say that your 95% confidence interval contains
         the true parameter with a probability of 95%
       date: '2024-12-05'
@@ -177855,7 +178306,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: &id112
+      raw: &id114
         key: GVMHJB54
         version: 0
         itemType: journalArticle
@@ -177889,7 +178340,7 @@
         libraryCatalog: CrossRef
         accessDate: '2026-06-28'
       title: The fallacy of placing confidence in confidence intervals
-      authors: &id113
+      authors: &id115
       - last: Morey
         first: Richard D.
       - last: Hoekstra
@@ -177937,9 +178388,9 @@
       allowance for sampling uncertainty – have long been touted as a key component
       of statistical analyses. There are several kinds of interval ...
     citoid:
-      raw: *id112
+      raw: *id114
       title: The fallacy of placing confidence in confidence intervals
-      authors: *id113
+      authors: *id115
       date: 2016-02
       item_type: journalArticle
       doi: 10.3758/s13423-015-0947-8
@@ -180362,7 +180813,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: &id114
+      raw: &id116
         url: https://huggingface.co/datasets/bluesky-community/one-million-bluesky-posts
         itemType: webpage
         title: bluesky-community/one-million-bluesky-posts · Datasets at Hugging Face
@@ -180570,7 +181021,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: *id114
+      raw: *id116
       title: bluesky-community/one-million-bluesky-posts · Datasets at Hugging Face
       item_type: webpage
       abstract: We’re on a journey to advance and democratize artificial intelligence
@@ -180651,7 +181102,7 @@
     card_title: null
     card_description: null
     citoid:
-      raw: *id114
+      raw: *id116
       title: bluesky-community/one-million-bluesky-posts · Datasets at Hugging Face
       item_type: webpage
       abstract: We’re on a journey to advance and democratize artificial intelligence
@@ -181262,7 +181713,7 @@
     card_title: Don't call it a Substack. - Anil Dash
     card_description: A blog about making culture. Since 1999.
     citoid:
-      raw: &id115
+      raw: &id117
         key: 724K8XY5
         version: 0
         itemType: webpage
@@ -181279,7 +181730,7 @@
         accessDate: '2026-06-28'
         websiteTitle: anildash.com
       title: Don't call it a Substack. - Anil Dash
-      authors: &id116
+      authors: &id118
       - last: Dash
         first: Anil
       date: '2024-11-19'
@@ -184096,9 +184547,9 @@
     card_title: null
     card_description: null
     citoid:
-      raw: *id115
+      raw: *id117
       title: Don't call it a Substack. - Anil Dash
-      authors: *id116
+      authors: *id118
       date: '2024-11-19'
       item_type: webpage
       abstract: A blog about making culture. Since 1999.

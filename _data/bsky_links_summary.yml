@@ -1,13 +1,13 @@
-entries_with_links: 2670
-total_links: 3251
-unique_domains: 1068
+entries_with_links: 2678
+total_links: 3261
+unique_domains: 1070
 top_domains:
 - domain: arxiv.org
   count: 253
 - domain: substack.com
   count: 190
 - domain: github.com
-  count: 102
+  count: 104
 - domain: simonwillison.net
   count: 84
 - domain: github.io
@@ -46,7 +46,7 @@ top_accounts:
   count: 33
 - handle: dingdingpeng.the100.ci
   did: did:plc:gz53felr7btxgmbxae5aooxi
-  count: 30
+  count: 31
 - handle: mariaa.bsky.social
   did: did:plc:y32vdst3y7r4f4pkrveb7jhi
   count: 27
