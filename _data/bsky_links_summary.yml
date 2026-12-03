@@ -1,9 +1,9 @@
-entries_with_links: 2678
-total_links: 3261
-unique_domains: 1070
+entries_with_links: 2685
+total_links: 3274
+unique_domains: 1075
 top_domains:
 - domain: arxiv.org
-  count: 253
+  count: 254
 - domain: substack.com
   count: 190
 - domain: github.com
@@ -49,7 +49,7 @@ top_accounts:
   count: 31
 - handle: mariaa.bsky.social
   did: did:plc:y32vdst3y7r4f4pkrveb7jhi
-  count: 27
+  count: 28
 - handle: sungkim.bsky.social
   did: did:plc:cq4gg3odxz2pzmkx2fuac3u3
   count: 26

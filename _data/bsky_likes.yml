@@ -1,3 +1,566 @@
+- post_uri: at://did:plc:qjpvbyzdwaegs5wxqjckevvr/app.bsky.feed.post/3n3pnray5542s
+  thread_root_uri: at://did:plc:qjpvbyzdwaegs5wxqjckevvr/app.bsky.feed.post/3n3pnray5542s
+  post_url: https://bsky.app/profile/did:plc:qjpvbyzdwaegs5wxqjckevvr/post/3n3pnray5542s
+  post_date: '2026-12-02T21:00:22.776Z'
+  liked_at: '2026-12-02T21:54:47.524460+00:00'
+  author_handle: gottlieb-blasts.bsky.social
+  author_did: did:plc:qjpvbyzdwaegs5wxqjckevvr
+  post_text: Blues XVII
+  links: []
+  all_post_uris:
+  - at://did:plc:qjpvbyzdwaegs5wxqjckevvr/app.bsky.feed.post/3n3pnray5542s
+- post_uri: at://did:plc:6rdthm3ihpqfd7vn2q2ktjrz/app.bsky.feed.post/3n3p6lnmxy32x
+  thread_root_uri: at://did:plc:6rdthm3ihpqfd7vn2q2ktjrz/app.bsky.feed.post/3n3p6lnmxy32x
+  post_url: https://bsky.app/profile/did:plc:6rdthm3ihpqfd7vn2q2ktjrz/post/3n3p6lnmxy32x
+  post_date: '2026-12-02T16:28:48.601Z'
+  liked_at: '2026-12-02T21:52:59.920396+00:00'
+  author_handle: colin-fraser.net
+  author_did: did:plc:6rdthm3ihpqfd7vn2q2ktjrz
+  post_text: I've searched through thousands of fragments of pre-2022 texts and I
+    have yet to find a false positive long enough that Pangram would let you submit
+    it through the web app. I've found two false positives in the 20-30 word range.
+    I can't believe how hard this is.
+  links:
+  - url: https://www.pangram.com/history/3fb37dce-9f8b-48b2-bd6b-dd5667e4249f?ucc=ui37utJR3hF
+    source: thread
+    card_title: Deputy Senate President Ike Ek
+    card_description: Does "Deputy Senate President Ike Ek" contain AI-generated text?
+      Pangram finds that 34% of this document is AI-generated.
+    citoid:
+      raw:
+        key: J35M6AJU
+        version: 0
+        itemType: webpage
+        creators: []
+        tags: []
+        title: Deputy Senate President Ike Ek
+        abstractNote: Does "Deputy Senate President Ike Ek" contain AI-generated text?
+          Pangram finds that 34% of this document is AI-generated.
+        url: https://www.pangram.com/history/3fb37dce-9f8b-48b2-bd6b-dd5667e4249f
+        language: en
+        accessDate: '2026-12-03'
+        websiteTitle: www.pangram.com
+      title: Deputy Senate President Ike Ek
+      item_type: webpage
+      abstract: Does "Deputy Senate President Ike Ek" contain AI-generated text? Pangram
+        finds that 34% of this document is AI-generated.
+  all_post_uris:
+  - at://did:plc:6rdthm3ihpqfd7vn2q2ktjrz/app.bsky.feed.post/3n3p6lnmxy32x
+- post_uri: at://did:plc:y32vdst3y7r4f4pkrveb7jhi/app.bsky.feed.post/3n3pi5ro5lc2m
+  thread_root_uri: at://did:plc:y32vdst3y7r4f4pkrveb7jhi/app.bsky.feed.post/3n3pi5ro5lc2m
+  post_url: https://bsky.app/profile/did:plc:y32vdst3y7r4f4pkrveb7jhi/post/3n3pi5ro5lc2m
+  post_date: '2026-12-02T19:20:00.489Z'
+  liked_at: '2026-12-02T21:50:11.055390+00:00'
+  author_handle: mariaa.bsky.social
+  author_did: did:plc:y32vdst3y7r4f4pkrveb7jhi
+  post_text: 'I’m grateful to Pangram for supporting some of my research with @yanai.bsky.social
+    on AI-generated papers: arxiv.org/abs/2601.17036
+
+
+    In our experiments, Pangram did not predict any false positives for 2020-2022
+    computer science preprints.'
+  links:
+  - url: https://arxiv.org/abs/2601.17036
+    source: card
+    card_title: LLM-Generated or Human-Written? Comparing Review and Non-Review Papers
+      on ArXiv
+    card_description: ArXiv recently prohibited the upload of unpublished review papers
+      to its servers in the Computer Science domain, citing a high prevalence of LLM-generated
+      content in these categories. However, this de...
+    citoid:
+      raw:
+        key: XH7AALWL
+        version: 0
+        itemType: preprint
+        creators:
+        - firstName: Yanai
+          lastName: Elazar
+          creatorType: author
+        - firstName: Maria
+          lastName: Antoniak
+          creatorType: author
+        tags:
+        - tag: Digital Libraries (cs.DL)
+          type: 1
+        - tag: Computation and Language (cs.CL)
+          type: 1
+        - tag: Computers and Society (cs.CY)
+          type: 1
+        - tag: 'FOS: Computer and information sciences'
+          type: 1
+        title: LLM-Generated or Human-Written? Comparing Review and Non-Review Papers
+          on ArXiv
+        repository: arXiv
+        date: '2026-09-10'
+        DOI: 10.48550/ARXIV.2601.17036
+        url: https://arxiv.org/abs/2601.17036
+        rights: arXiv.org perpetual, non-exclusive license
+        abstractNote: 'ArXiv recently prohibited the upload of unpublished review
+          papers to its servers in the Computer Science domain, citing a high prevalence
+          of LLM-generated content in these categories. However, this decision was
+          not accompanied by quantitative evidence. In this work, we investigate this
+          claim by measuring the proportion of LLM-generated content in review vs.
+          non-review research papers in recent years. Using two high-quality detection
+          methods, we find a substantial increase in LLM-generated content across
+          both review and non-review papers, with a higher prevalence in review papers.
+          However, when considering the number of LLM-generated papers published in
+          each category, the estimates of non-review LLM-generated papers are almost
+          six times higher. Furthermore, we find that this policy will affect papers
+          in certain domains far more than others, with the CS subdiscipline Computers
+          &amp; Society potentially facing cuts of 50%. Our analysis provides an evidence-based
+          framework for evaluating such policy decisions, and we release our code
+          to facilitate future investigations at: https://github.com/yanaiela/llm-review-arxiv.'
+        libraryCatalog: DOI.org (Datacite)
+        accessDate: '2026-12-03'
+        shortTitle: LLM-Generated or Human-Written?
+      title: LLM-Generated or Human-Written? Comparing Review and Non-Review Papers
+        on ArXiv
+      authors:
+      - last: Elazar
+        first: Yanai
+      - last: Antoniak
+        first: Maria
+      date: '2026-09-10'
+      item_type: preprint
+      doi: 10.48550/ARXIV.2601.17036
+      publisher: arXiv
+      abstract: 'ArXiv recently prohibited the upload of unpublished review papers
+        to its servers in the Computer Science domain, citing a high prevalence of
+        LLM-generated content in these categories. However, this decision was not
+        accompanied by quantitative evidence. In this work, we investigate this claim
+        by measuring the proportion of LLM-generated content in review vs. non-review
+        research papers in recent years. Using two high-quality detection methods,
+        we find a substantial increase in LLM-generated content across both review
+        and non-review papers, with a higher prevalence in review papers. However,
+        when considering the number of LLM-generated papers published in each category,
+        the estimates of non-review LLM-generated papers are almost six times higher.
+        Furthermore, we find that this policy will affect papers in certain domains
+        far more than others, with the CS subdiscipline Computers &amp; Society potentially
+        facing cuts of 50%. Our analysis provides an evidence-based framework for
+        evaluating such policy decisions, and we release our code to facilitate future
+        investigations at: https://github.com/yanaiela/llm-review-arxiv.'
+  all_post_uris:
+  - at://did:plc:y32vdst3y7r4f4pkrveb7jhi/app.bsky.feed.post/3n3pi5ro5lc2m
+- post_uri: at://did:plc:x5ril756amkslaph6mirnw54/app.bsky.feed.post/3n3n4ygyqqc2t
+  thread_root_uri: at://did:plc:x5ril756amkslaph6mirnw54/app.bsky.feed.post/3n3n4ygyqqc2t
+  post_url: https://bsky.app/profile/did:plc:x5ril756amkslaph6mirnw54/post/3n3n4ygyqqc2t
+  post_date: '2026-12-01T20:54:50.894Z'
+  liked_at: '2026-12-02T21:13:54.381415+00:00'
+  author_handle: slasher.bsky.social
+  author_did: did:plc:x5ril756amkslaph6mirnw54
+  post_text: 'the pattern is the same every time: pangram score → public accusation
+    → career damage. a percentage gets treated like proof. writers take the hit. the
+    detector keeps getting paid. it doesn’t prove you cheated, it gives people a number
+    they can whip out and jerk off slowly to whil'
+  links: []
+  all_post_uris:
+  - at://did:plc:x5ril756amkslaph6mirnw54/app.bsky.feed.post/3n3n4ygyqqc2t
+- post_uri: at://did:plc:l4m7ynxc47wzkgvlyyunx5n2/app.bsky.feed.post/3n3mfjsizdk2m
+  thread_root_uri: at://did:plc:l4m7ynxc47wzkgvlyyunx5n2/app.bsky.feed.post/3n3mfjsizdk2m
+  post_url: https://bsky.app/profile/did:plc:l4m7ynxc47wzkgvlyyunx5n2/post/3n3mfjsizdk2m
+  post_date: '2026-12-01T13:55:03.583Z'
+  liked_at: '2026-12-02T21:11:12.135433+00:00'
+  author_handle: jakearchibald.com
+  author_did: did:plc:l4m7ynxc47wzkgvlyyunx5n2
+  post_text: In my videos I've been using a small clicker to advance a teleprompter,
+    but with Firefox 160 shipping the SpeechRecognition API (all locally processed),
+    I don't need to do that anymore!
+  links:
+  - url: https://random-stuff.jakearchibald.com/apps/teleprompter/
+    source: thread
+    card_title: Teleprompter
+    card_description: ''
+    citoid:
+      raw:
+        key: QECUWBG9
+        version: 0
+        itemType: webpage
+        url: https://random-stuff.jakearchibald.com/apps/teleprompter/
+        title: Teleprompter
+        accessDate: '2026-12-03'
+        websiteTitle: random-stuff.jakearchibald.com
+      title: Teleprompter
+      item_type: webpage
+  - url: https://developer.mozilla.org/en-US/docs/Web/API/SpeechRecognition
+    source: thread
+    card_title: null
+    card_description: null
+    citoid:
+      raw:
+        key: AN4ZARNL
+        version: 0
+        itemType: webpage
+        creators: []
+        tags: []
+        title: SpeechRecognition - Web APIs | MDN
+        websiteTitle: MDN Web Docs
+        url: https://developer.mozilla.org/en-US/docs/Web/API/SpeechRecognition
+        abstractNote: The SpeechRecognition interface of the Web Speech API is the
+          controller interface for the recognition service; this also handles the
+          SpeechRecognitionEvent sent from the recognition service.
+        date: '2026-11-16'
+        language: en-US
+        accessDate: '2026-12-03'
+      title: SpeechRecognition - Web APIs | MDN
+      date: '2026-11-16'
+      item_type: webpage
+      abstract: The SpeechRecognition interface of the Web Speech API is the controller
+        interface for the recognition service; this also handles the SpeechRecognitionEvent
+        sent from the recognition service.
+  all_post_uris:
+  - at://did:plc:l4m7ynxc47wzkgvlyyunx5n2/app.bsky.feed.post/3n3mfjsizdk2m
+- post_uri: at://did:plc:myqic77tkmdhmaufgkvj43hr/app.bsky.feed.post/3n3ms6malcs2q
+  thread_root_uri: at://did:plc:myqic77tkmdhmaufgkvj43hr/app.bsky.feed.post/3n3ms6malcs2q
+  post_url: https://bsky.app/profile/did:plc:myqic77tkmdhmaufgkvj43hr/post/3n3ms6malcs2q
+  post_date: '2026-12-01T17:41:26.555Z'
+  liked_at: '2026-12-02T15:47:15.031404+00:00'
+  author_handle: kjhealy.co
+  author_did: did:plc:myqic77tkmdhmaufgkvj43hr
+  post_text: If you can’t find the lovely exogeneity upon which your identification
+    strategy depends, why not just make it up?
+  links:
+  - url: https://pubs.aeaweb.org/doi/pdfplus/10.1257/aer.2026notice
+    source: thread
+    card_title: null
+    card_description: null
+    citoid:
+      raw:
+        key: 7S42DIPR
+        version: 0
+        itemType: journalArticle
+        creators: []
+        tags: []
+        publicationTitle: American Economic Review
+        volume: '116'
+        issue: '12'
+        language: en
+        ISSN: 0002-8282, 1944-7981
+        date: '2026-12-01'
+        pages: 4779–4780
+        DOI: 10.1257/aer.2026notice
+        url: https://pubs.aeaweb.org/doi/10.1257/aer.2026notice
+        title: Retraction of “The Long-Term Effects of Management and Technology Transfers”
+        libraryCatalog: CrossRef
+        accessDate: '2026-12-03'
+      title: Retraction of “The Long-Term Effects of Management and Technology Transfers”
+      date: '2026-12-01'
+      item_type: journalArticle
+      doi: 10.1257/aer.2026notice
+      publisher: American Economic Review
+  - url: https://pubs.aeaweb.org/doi/pdfplus/10.1257/aer.20250473
+    source: thread
+    card_title: ''
+    card_description: ''
+    citoid:
+      raw:
+        key: C6SNQBQ3
+        version: 0
+        itemType: journalArticle
+        creators:
+        - firstName: Davide
+          lastName: Cantoni
+          creatorType: author
+        tags: []
+        publicationTitle: American Economic Review
+        volume: '116'
+        issue: '12'
+        language: en
+        ISSN: 0002-8282, 1944-7981
+        date: '2026-12-01'
+        pages: 4769–4778
+        DOI: 10.1257/aer.20250473
+        url: https://pubs.aeaweb.org/doi/10.1257/aer.20250473
+        title: 'The Long-Term Effects of Management and Technology Transfers: Comment'
+        libraryCatalog: CrossRef
+        accessDate: '2026-12-03'
+        shortTitle: The Long-Term Effects of Management and Technology Transfers
+      title: 'The Long-Term Effects of Management and Technology Transfers: Comment'
+      authors:
+      - last: Cantoni
+        first: Davide
+      date: '2026-12-01'
+      item_type: journalArticle
+      doi: 10.1257/aer.20250473
+      publisher: American Economic Review
+  all_post_uris:
+  - at://did:plc:myqic77tkmdhmaufgkvj43hr/app.bsky.feed.post/3n3ms6malcs2q
+- post_uri: at://did:plc:26hkfmtr7jrchexamh7hk6rz/app.bsky.feed.post/3n3oi2nyas225
+  thread_root_uri: at://did:plc:26hkfmtr7jrchexamh7hk6rz/app.bsky.feed.post/3n3oi2nyas225
+  post_url: https://bsky.app/profile/did:plc:26hkfmtr7jrchexamh7hk6rz/post/3n3oi2nyas225
+  post_date: '2026-12-02T09:45:36.224Z'
+  liked_at: '2026-12-02T15:38:19.908375+00:00'
+  author_handle: abeba.blacksky.app
+  author_did: did:plc:26hkfmtr7jrchexamh7hk6rz
+  post_text: "I wrote a short letter to university leaders reflecting on the values\
+    \ of universities in the era of AI. The piece is featured in the International\
+    \ Association of Universities. \n\nstatic1.squarespace.com/static/64ca6... (pp\
+    \ 31-32) \n\niau.global/all-publicat..."
+  links:
+  - url: https://iau.global/all-publications/the-value-of-universities-in-the-era-of-ai
+    source: card
+    card_title: The Value of Universities in the Era of Artificial Intelligence —
+      International Association of Universities
+    card_description: 'In this edition of IAU Horizons, the In Focus section is devoted
+      to the theme of the IAU 17th General Conference: The Value of Universities in
+      an Era of Artificial Intelligence. While countries around...'
+    citoid:
+      raw:
+        key: JD82LL8W
+        version: 0
+        itemType: webpage
+        creators: []
+        tags: []
+        title: The Value of Universities in the Era of Artificial Intelligence
+        websiteTitle: International Association of Universities
+        url: https://iau.global/all-publications/the-value-of-universities-in-the-era-of-ai
+        abstractNote: 'In this edition of IAU Horizons, the In Focus section is devoted
+          to the theme of the IAU 17th General Conference: The Value of Universities
+          in an Era of Artificial Intelligence. While countries around the world and
+          societies at every level are grappling with how this technology will shape
+          the future'
+        date: '2026-11-03'
+        language: en-GB
+        accessDate: '2026-12-03'
+      title: The Value of Universities in the Era of Artificial Intelligence
+      date: '2026-11-03'
+      item_type: webpage
+      abstract: 'In this edition of IAU Horizons, the In Focus section is devoted
+        to the theme of the IAU 17th General Conference: The Value of Universities
+        in an Era of Artificial Intelligence. While countries around the world and
+        societies at every level are grappling with how this technology will shape
+        the future'
+  - url: https://static1.squarespace.com/static/64ca66e5f086975ce8783d53/t/6ad72ed50a1547592f26ee1c/1792487136009/IAU+Horizons+Vol.31.2+.pdf
+    source: facet
+    card_title: null
+    card_description: null
+    citoid:
+      citoid_status: http_error
+  all_post_uris:
+  - at://did:plc:26hkfmtr7jrchexamh7hk6rz/app.bsky.feed.post/3n3oi2nyas225
+- post_uri: at://did:plc:ubgit6dc7iwrk2wyqdmhbqqz/app.bsky.feed.post/3n3oqrxd7ns2l
+  thread_root_uri: at://did:plc:jaednxqzajjarrfkclul2izo/app.bsky.feed.post/3n3ok6ryork2l
+  post_url: https://bsky.app/profile/did:plc:ubgit6dc7iwrk2wyqdmhbqqz/post/3n3oqrxd7ns2l
+  post_date: '2026-12-02T12:21:47.707Z'
+  liked_at: '2026-12-02T15:36:39.148399+00:00'
+  author_handle: wiringthebrain.bsky.social
+  author_did: did:plc:ubgit6dc7iwrk2wyqdmhbqqz
+  post_text: 'I have some related thoughts here: www.wiringthebrain.com/2026/11/coul...'
+  links:
+  - url: http://www.wiringthebrain.com/2026/11/could-ai-become-conscious-well-maybe.html
+    source: card
+    card_title: Could AI become conscious? Well, maybe…
+    card_description: A recent article  in Nature laid out three arguments for why
+      current Artificial Intelligence systems are not conscious and why future AI
+      sys...
+    citoid:
+      raw:
+        key: RMXDYKS9
+        version: 0
+        itemType: blogPost
+        creators:
+        - firstName: Get
+          lastName: link
+          creatorType: author
+        - name: Facebook
+          creatorType: author
+        - name: X
+          creatorType: author
+        - name: Pinterest
+          creatorType: author
+        - firstName: Other
+          lastName: Apps
+          creatorType: author
+        tags: []
+        title: Could AI become conscious? Well, maybe…
+        url: http://www.wiringthebrain.com/2026/11/could-ai-become-conscious-well-maybe.html
+        abstractNote: A recent article  in Nature laid out three arguments for why
+          current Artificial Intelligence systems are not conscious and why future
+          AI sys...
+        date: '2026-11-02'
+        language: en
+        accessDate: '2026-12-03'
+        shortTitle: Could AI become conscious?
+      title: Could AI become conscious? Well, maybe…
+      authors:
+      - last: link
+        first: Get
+      - last: Apps
+        first: Other
+      date: '2026-11-02'
+      item_type: blogPost
+      abstract: A recent article  in Nature laid out three arguments for why current
+        Artificial Intelligence systems are not conscious and why future AI sys...
+  - url: https://www.nature.com/articles/d41586-026-03313-7
+    source: quoted_facet
+    card_title: null
+    card_description: null
+    citoid:
+      raw:
+        key: 7ZRAEYNM
+        version: 0
+        itemType: journalArticle
+        creators:
+        - firstName: Anil K.
+          lastName: Seth
+          creatorType: author
+        - firstName: Ned
+          lastName: Block
+          creatorType: author
+        - firstName: Giulio
+          lastName: Tononi
+          creatorType: author
+        tags:
+        - tag: Neuroscience
+          type: 1
+        - tag: Philosophy
+          type: 1
+        - tag: Machine learning
+          type: 1
+        title: Three reasons why AI is not conscious and perhaps never will be
+        publicationTitle: Nature
+        rights: 2026 Springer Nature Limited
+        volume: '658'
+        issue: '8137'
+        pages: 866–868
+        publisher: Nature Publishing Group
+        date: 2026-10
+        DOI: 10.1038/d41586-026-03313-7
+        ISSN: 1476-4687
+        url: https://www.nature.com/articles/d41586-026-03313-7
+        abstractNote: Large language models can mimic thought and feeling with uncanny
+          skill. But evidence from neuroscience suggests that intelligence alone is
+          not enough for subjective experience.
+        language: en
+        libraryCatalog: www.nature.com
+        accessDate: '2026-12-03'
+      title: Three reasons why AI is not conscious and perhaps never will be
+      authors:
+      - last: Seth
+        first: Anil K.
+      - last: Block
+        first: Ned
+      - last: Tononi
+        first: Giulio
+      date: 2026-10
+      item_type: journalArticle
+      doi: 10.1038/d41586-026-03313-7
+      publisher: Nature
+      abstract: Large language models can mimic thought and feeling with uncanny skill.
+        But evidence from neuroscience suggests that intelligence alone is not enough
+        for subjective experience.
+  - url: https://elusiveself.wordpress.com/
+    source: card
+    card_title: The Elusive Self
+    card_description: Comment on the science of the self
+    citoid:
+      raw:
+        key: FYR9V83I
+        version: 0
+        itemType: webpage
+        creators: []
+        tags: []
+        title: The Elusive Self
+        websiteTitle: The Elusive Self
+        url: https://elusiveself.wordpress.com/
+        abstractNote: Comment on the science of the self
+        language: en
+        accessDate: '2026-12-03'
+      title: The Elusive Self
+      item_type: webpage
+      abstract: Comment on the science of the self
+  - url: https://elusiveself.wordpress.com/2026/12/01/unconscious-by-default-consciousness-intelligence-and-the-future-of-ai/
+    source: facet
+    card_title: null
+    card_description: null
+    citoid:
+      raw:
+        key: JBYWDELR
+        version: 0
+        itemType: blogPost
+        creators:
+        - firstName: Steve
+          lastName: Fleming
+          creatorType: author
+        tags: []
+        title: Unconscious by default? Consciousness, intelligence and the future
+          of AI
+        blogTitle: The Elusive Self
+        date: '2026-12-01'
+        url: https://elusiveself.wordpress.com/2026/12/01/unconscious-by-default-consciousness-intelligence-and-the-future-of-ai/
+        abstractNote: With the pace of change in AI comes inevitable speculation about
+          consciousness. There are otherwise excellent scientists and philosophers
+          (and many of my friends) making sweeping statements ranging…
+        language: en
+        accessDate: '2026-12-03'
+        shortTitle: Unconscious by default?
+      title: Unconscious by default? Consciousness, intelligence and the future of
+        AI
+      authors:
+      - last: Fleming
+        first: Steve
+      date: '2026-12-01'
+      item_type: blogPost
+      publisher: The Elusive Self
+      abstract: With the pace of change in AI comes inevitable speculation about consciousness.
+        There are otherwise excellent scientists and philosophers (and many of my
+        friends) making sweeping statements ranging…
+  all_post_uris:
+  - at://did:plc:ubgit6dc7iwrk2wyqdmhbqqz/app.bsky.feed.post/3n3oqrxd7ns2l
+  - at://did:plc:jaednxqzajjarrfkclul2izo/app.bsky.feed.post/3n3ok6ryork2l
+- post_uri: at://did:plc:43mphaebevpvjboz6vzrr6at/app.bsky.feed.post/3n3nqrq6we222
+  thread_root_uri: at://did:plc:43mphaebevpvjboz6vzrr6at/app.bsky.feed.post/3n3nqrq6we222
+  post_url: https://bsky.app/profile/did:plc:43mphaebevpvjboz6vzrr6at/post/3n3nqrq6we222
+  post_date: '2026-12-02T02:49:00.487Z'
+  liked_at: '2026-12-02T14:54:54.109323+00:00'
+  author_handle: opinionhaver.bsky.social
+  author_did: did:plc:43mphaebevpvjboz6vzrr6at
+  post_text: Everyone is focusing on the headline but the story is legit insane. This
+    right wing billionaire is hiring people to feed rats and ruining the park for
+    literally no reason at all.
+  links:
+  - url: https://www.chicagotribune.com/2026/12/01/nuts-rats-lincoln-park/?lctg=e80af3c428cdc0d2303399fc2b501764&active=yesD&utm_cluster=TRIB&utm_profileID=6a5eba539316c742bbcc1e71
+    source: quoted_facet
+    card_title: null
+    card_description: null
+    citoid:
+      raw:
+        key: TWY2DDET
+        version: 0
+        itemType: blogPost
+        creators: []
+        tags: []
+        title: As rat-boosting nut spreading continues in Lincoln Park, Chicago explores
+          legal action
+        blogTitle: Chicago Tribune
+        date: '2026-12-01'
+        url: https://www.chicagotribune.com/2026/12/01/nuts-rats-lincoln-park/
+        abstractNote: The city just can’t crack an alleged organized scheme to feed
+          wildlife gourmet nuts paid for by an ultra-wealthy couple.
+        language: en-US
+        accessDate: '2026-12-03'
+      title: As rat-boosting nut spreading continues in Lincoln Park, Chicago explores
+        legal action
+      date: '2026-12-01'
+      item_type: blogPost
+      publisher: Chicago Tribune
+      abstract: The city just can’t crack an alleged organized scheme to feed wildlife
+        gourmet nuts paid for by an ultra-wealthy couple.
+  all_post_uris:
+  - at://did:plc:43mphaebevpvjboz6vzrr6at/app.bsky.feed.post/3n3nqrq6we222
+- post_uri: at://did:plc:43mphaebevpvjboz6vzrr6at/app.bsky.feed.post/3n3nil4og5s2z
+  thread_root_uri: at://did:plc:43mphaebevpvjboz6vzrr6at/app.bsky.feed.post/3n3nil4og5s2z
+  post_url: https://bsky.app/profile/did:plc:43mphaebevpvjboz6vzrr6at/post/3n3nil4og5s2z
+  post_date: '2026-12-02T00:22:08.763Z'
+  liked_at: '2026-12-02T05:02:21.053247+00:00'
+  author_handle: opinionhaver.bsky.social
+  author_did: did:plc:43mphaebevpvjboz6vzrr6at
+  post_text: there's such a weird pocket to be in with LLMs where you give them precise
+    enough direction so they don't go wandering  but *not* precise enough direction
+    that you don't foreclose avenues that they know about but you don't. it's so satisfying
+    when you're in that pocket & so infur
+  links: []
+  all_post_uris:
+  - at://did:plc:43mphaebevpvjboz6vzrr6at/app.bsky.feed.post/3n3nil4og5s2z
 - post_uri: at://did:plc:hgzghf6ejvgycy2xb235lfgk/app.bsky.feed.post/3n3mqgx4gec2r
   thread_root_uri: at://did:plc:hgzghf6ejvgycy2xb235lfgk/app.bsky.feed.post/3n3mqgx4gec2r
   post_url: https://bsky.app/profile/did:plc:hgzghf6ejvgycy2xb235lfgk/post/3n3mqgx4gec2r
