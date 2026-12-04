@@ -1,0 +1,666 @@
+{
+  "generated": "2026-12-03",
+  "handle": "zwlevonian.bsky.social",
+  "totals": {
+    "timezone_note": "Local times use America/Los_Angeles (Pacific); profile bio says 'Tacoma, WA'. Hours/weekdays computed after conversion.",
+    "date_range": "2026-01-01 to 2026-12-03 (data fetched 2026-12-03)",
+    "posts_total_authored": 120,
+    "top_level_posts": 56,
+    "replies": 64,
+    "replies_to_others": 50,
+    "self_replies_thread_continuations": 14,
+    "reposts": 15,
+    "quote_posts": 26,
+    "posts_with_images": 34,
+    "posts_with_link_cards": 30,
+    "posts_with_video": 4,
+    "likes_received": 400,
+    "reposts_received": 43,
+    "quotes_received": 12,
+    "replies_received": 44,
+    "likes_received_top_level_only": 273,
+    "likes_received_replies_only": 127,
+    "avg_likes_per_post": 3.33,
+    "median_likes_per_post": 1,
+    "posts_with_zero_likes": 38,
+    "posts_per_month": {
+      "2026-01": 14,
+      "2026-02": 14,
+      "2026-03": 10,
+      "2026-04": 10,
+      "2026-05": 3,
+      "2026-06": 8,
+      "2026-07": 8,
+      "2026-08": 2,
+      "2026-09": 10,
+      "2026-10": 31,
+      "2026-11": 9,
+      "2026-12": 1
+    },
+    "busiest_month": [
+      "2026-10",
+      31
+    ],
+    "quietest_months": [
+      "2026-12"
+    ],
+    "busiest_weekday": [
+      "Saturday",
+      24
+    ],
+    "posts_per_weekday": {
+      "Saturday": 24,
+      "Friday": 22,
+      "Wednesday": 18,
+      "Monday": 15,
+      "Sunday": 14,
+      "Tuesday": 14,
+      "Thursday": 13
+    },
+    "busiest_hour_local": [
+      15,
+      13
+    ],
+    "posts_per_hour_local": {
+      "4": 4,
+      "5": 3,
+      "6": 2,
+      "7": 1,
+      "8": 10,
+      "9": 9,
+      "10": 8,
+      "11": 8,
+      "12": 11,
+      "13": 12,
+      "14": 5,
+      "15": 13,
+      "16": 3,
+      "17": 2,
+      "18": 8,
+      "19": 7,
+      "20": 3,
+      "21": 6,
+      "22": 5
+    },
+    "reposts_per_month": {
+      "2026-01": 2,
+      "2026-02": 6,
+      "2026-03": 1,
+      "2026-04": 1,
+      "2026-06": 2,
+      "2026-07": 1,
+      "2026-08": 1,
+      "2026-09": 1
+    },
+    "profile_snapshot": {
+      "followersCount": 685,
+      "followsCount": 1456,
+      "postsCount": 247
+    }
+  },
+  "top_posts": [
+    {
+      "text": "",
+      "embed": "Quotes @davekarpf.bsky.social: \"Got a little angry at the end of my latest blog post. \n\nSoftware ate the world, and then finance ate the software industry, and now here we are. \n\ndavekarpf.beehiiv.com/p/new-post-6...\" [quoted post image alt: One final thought.... zoom out far enough, and the history of the digital future looks something like this:\nFirst, Silicon Valley built hardware that got smaller and faster and cheaper and better.\nThen, Silicon Valley built software that became the mediating layer of the global economy.\nAnd then, the finance industry ate the software industry. Every tech company today is a finance company.\nSoftware ate the world, and then finance ate software, and now here we are.\nIt isn't quite as simple as \"after the Great Financial Crisis, all the finance guys moved to Silicon Valley so they could keep doing the same bullshit without all the regulatory scrutiny.\" But that's a close-enough approximation of recent history.] ; Own image(s), alt text: This strikes me as a common mistake among tech futurists. It is relatively easy to tell a story that says (1) our society has been defined by this one scarce resource. (2) But technology is about to make that resource abundant. This changes everything. (3) Just imagine the wonderful possibilities once this new era of abundance has arrived.\nThey're missing a critical fourth step: (4) With every new abundance, there will be a new scarcity. And how we manage that scarcity will tell us what sort of society we will be living in.\nLook toward the scarcity, not the abundance.",
+      "is_reply": false,
+      "reply_to": null,
+      "likes": 43,
+      "reposts": 10,
+      "quotes": 0,
+      "replies": 1,
+      "score": 63,
+      "date": "2026-06-13",
+      "url": "https://bsky.app/profile/zwlevonian.bsky.social/post/3mo6wcvj5r22y",
+      "why_it_landed": "A wordless quote of Dave Karpf's 'finance ate software' post, with a screenshot of a crisp, quotable passage ('With every new abundance, there will be a new scarcity... Look toward the scarcity, not the abundance') -- a self-contained idea that travels well; it drew the most reposts (10) of any post this year."
+    },
+    {
+      "text": "I missed this last month from @tilmanbayer.bsky.social: \"AI finds errors in 90% of October's Featured Articles\". Great example of human-in-the-loop LLM use for verifying Wikipedia articles. en.wikipedia.org/wiki/Wikiped...",
+      "embed": "Link card: \"Wikipedia:Wikipedia Signpost/2025-12-01/Opinion - Wikipedia\" (en.wikipedia.org)",
+      "is_reply": false,
+      "reply_to": null,
+      "likes": 32,
+      "reposts": 9,
+      "quotes": 1,
+      "replies": 2,
+      "score": 51,
+      "date": "2026-01-10",
+      "url": "https://bsky.app/profile/zwlevonian.bsky.social/post/3mc3n46k6nc2e"
+    },
+    {
+      "text": "Unfortunately, addictive for me in the same way Civilization is. Fortunately, it's reasonably short.",
+      "embed": "Quotes @andymasley.bsky.social: \"I vibecoded a simpler mix of factorio and sim city where you're building a utopian city in the woods. It's pretty fun! Works on mobile too.  andymasley.com/games/second...\" [quoted post image alt: ] ; Own image(s), alt text: Screenshot of browser game: Greetings from Sweetfern, Summer, year 26, 7265 people",
+      "is_reply": false,
+      "reply_to": null,
+      "likes": 48,
+      "reposts": 1,
+      "quotes": 0,
+      "replies": 2,
+      "score": 50,
+      "date": "2026-10-30",
+      "url": "https://bsky.app/profile/zwlevonian.bsky.social/post/3mz47fqptek2f"
+    },
+    {
+      "text": "Reasonable take. I like the idea of more CS pedagogy focused on understanding real-world complex codebases. the-learning-agency.com/the-cutting-...",
+      "embed": "Own image(s), alt text: Screenshot of text: If working code no longer reliably signals comprehension, education must optimize for something else: the ability to reason about systems – how components interact, where constraints live, and how changes ripple through a codebase.\n\nFor junior developers, this shift is especially important. As AI accelerates output, leveling up now depends less on writing more code and more on understanding existing systems along with their architectures and embedded trade-offs.",
+      "is_reply": false,
+      "reply_to": null,
+      "likes": 29,
+      "reposts": 1,
+      "quotes": 1,
+      "replies": 1,
+      "score": 32,
+      "date": "2026-01-15",
+      "url": "https://bsky.app/profile/zwlevonian.bsky.social/post/3mcirehc35k2o"
+    },
+    {
+      "text": "Did a quick link roundup for Doll's Verification-Driven Development. Very interesting approach. levon003.github.io/2026/01/07/v...",
+      "embed": "Quotes @dollspace.gay: \"Here are its methods\n\ngist.github.com/dollspace-ga...\" [quoted post link: Verification-Driven Development (VDD) via Iterative Adversarial Refinement] ; Link card: \"Verification-driven development: using large language models for software development\" (levon003.github.io)",
+      "is_reply": false,
+      "reply_to": null,
+      "likes": 23,
+      "reposts": 4,
+      "quotes": 0,
+      "replies": 1,
+      "score": 31,
+      "date": "2026-01-09",
+      "url": "https://bsky.app/profile/zwlevonian.bsky.social/post/3mbyyd4tqhs2y"
+    }
+  ],
+  "top_posts_note": "Score = likes + 2*reposts + quotes, over all authored 2026 posts (top-level and replies). Counts as of fetch on 2026-12-03.",
+  "themes": [
+    {
+      "name": "Live-Posting #AIMECon2026",
+      "description": "Turned a first-time trip to NCME's AI in Measurement & Education conference into a running feed of slides, papers, and stats.",
+      "count": 13,
+      "examples": [
+        "Students don’t read writing feedback, and they don’t read AI writing feedback either!",
+        "teachers include praise in 25% of their utterances"
+      ],
+      "likes_total": 10
+    },
+    {
+      "name": "AI Goes to School",
+      "description": "Reading the research on how students and teachers actually use AI -- tutoring, feedback, literacy, CS pedagogy.",
+      "count": 16,
+      "examples": [
+        "84% of undergrad students report using generative AI at least once a week.",
+        "Fun paper. From 2011, but very relevant to the personality design of LLM tutors today."
+      ],
+      "likes_total": 40
+    },
+    {
+      "name": "Wikipedia Detective",
+      "description": "Hoax-busting, Signpost-reading, and worrying about Wikipedia's 'network of trust'.",
+      "count": 7,
+      "examples": [
+        "I uncovered a hoax article that was undiscovered for 17 years!",
+        "Now immortalized on \"List of hoaxes on Wikipedia\""
+      ],
+      "likes_total": 53
+    },
+    {
+      "name": "Agentic Tinkerer",
+      "description": "Hands-on with coding agents and models -- AGENTS.md, OpenCode, Gemma 4, Claude -- plus skeptical notes on how they're used.",
+      "count": 15,
+      "examples": [
+        "Claude 4.6 had some harsh words today about its predecessors’ AGENTS.md",
+        "Unfortunately, addictive for me in the same way Civilization is."
+      ],
+      "likes_total": 147
+    },
+    {
+      "name": "Blog-to-Bluesky Pipeline",
+      "description": "Shipping small projects and write-ups -- a hoax hunt, a card trick, a links archive, a Gottlieb art bot -- and posting the link.",
+      "count": 10,
+      "examples": [
+        "Animated a card trick that is secretly the Josephus problem.",
+        "I created an art bot!"
+      ],
+      "likes_total": 46
+    },
+    {
+      "name": "Pacific Northwest Snack Report",
+      "description": "The off-duty posts: banh mi, Mount Rainier, spice bags, latkes.",
+      "count": 6,
+      "examples": [
+        "I have 100s of the same bad photo of Mount Rainier.",
+        "Bahn mi posting"
+      ],
+      "likes_total": 16
+    }
+  ],
+  "themes_note": "Hand-assigned after reading all 2026 posts; a post can belong to multiple themes; ~half of posts (mostly one-off conversational replies) fit no theme.",
+  "people": {
+    "replied_to_most": [
+      [
+        "eugenevinitsky.bsky.social",
+        4
+      ],
+      [
+        "joeybean.bsky.social",
+        2
+      ],
+      [
+        "hilarymason.com",
+        2
+      ],
+      [
+        "mlbarnett.bsky.social",
+        2
+      ],
+      [
+        "thechrzanone.bsky.social",
+        2
+      ],
+      [
+        "benjaminjriley.bsky.social",
+        2
+      ],
+      [
+        "colin-fraser.net",
+        2
+      ],
+      [
+        "molleindustria.org",
+        1
+      ],
+      [
+        "lchoshen.bsky.social",
+        1
+      ],
+      [
+        "(deactivated account)",
+        1
+      ]
+    ],
+    "quoted_most": [
+      [
+        "zwlevonian.bsky.social",
+        4
+      ],
+      [
+        "segyges.bsky.social",
+        1
+      ],
+      [
+        "dollspace.gay",
+        1
+      ],
+      [
+        "zachstronaut.com",
+        1
+      ],
+      [
+        "theo.io",
+        1
+      ],
+      [
+        "antisomniac.bsky.social",
+        1
+      ],
+      [
+        "opinionhaver.bsky.social",
+        1
+      ],
+      [
+        "nic221.bsky.social",
+        1
+      ],
+      [
+        "davekarpf.bsky.social",
+        1
+      ],
+      [
+        "johnrgallagher.bsky.social",
+        1
+      ]
+    ],
+    "mentioned": [
+      [
+        "tilmanbayer.bsky.social",
+        1
+      ],
+      [
+        "dollspace.gay",
+        1
+      ],
+      [
+        "smbccomics.bsky.social",
+        1
+      ],
+      [
+        "jevbot.bsky.social",
+        1
+      ],
+      [
+        "mariaa.bsky.social",
+        1
+      ],
+      [
+        "pf-flyer.bsky.social",
+        1
+      ]
+    ],
+    "combined_interactions_top": [
+      [
+        "eugenevinitsky.bsky.social",
+        4
+      ],
+      [
+        "dollspace.gay",
+        3
+      ],
+      [
+        "colin-fraser.net",
+        3
+      ],
+      [
+        "andymasley.bsky.social",
+        2
+      ],
+      [
+        "tbabb.bsky.social",
+        2
+      ],
+      [
+        "mariaa.bsky.social",
+        2
+      ],
+      [
+        "joeybean.bsky.social",
+        2
+      ],
+      [
+        "hilarymason.com",
+        2
+      ],
+      [
+        "johnrgallagher.bsky.social",
+        2
+      ],
+      [
+        "mlbarnett.bsky.social",
+        2
+      ]
+    ],
+    "unique_accounts_replied_to": 41,
+    "unique_accounts_quoted_excl_self": 22,
+    "note": "Replies to self (thread continuations) excluded from replied_to_most. Quotes of own posts count under quoted_most as the user's handle."
+  },
+  "links": {
+    "top_domains": [
+      [
+        "levon003.github.io",
+        9
+      ],
+      [
+        "en.wikipedia.org",
+        6
+      ],
+      [
+        "aclanthology.org",
+        4
+      ],
+      [
+        "lea.ac",
+        3
+      ],
+      [
+        "the-learning-agency.com",
+        1
+      ],
+      [
+        "wikiedu.org",
+        1
+      ],
+      [
+        "scispace.com",
+        1
+      ],
+      [
+        "clarkesworldmagazine.com",
+        1
+      ],
+      [
+        "commarts.com",
+        1
+      ],
+      [
+        "renaissancephilanthropy.org",
+        1
+      ],
+      [
+        "criticatac.ro",
+        1
+      ],
+      [
+        "lareviewofbooks.org",
+        1
+      ]
+    ],
+    "note": "Counts posts linking a domain (facet links + link cards in the user's own post); bsky.app profile/post links excluded.",
+    "own_blog_plugs": 9,
+    "own_blog_posts": [
+      {
+        "date": "2026-01-09",
+        "text": "Did a quick link roundup for Doll's Verification-Driven Development. Very interesting approach. levon003.github.io/2026/01/07/v...",
+        "blog_url": [
+          "https://levon003.github.io/2026/01/07/verification-driven-development.html"
+        ],
+        "likes": 23,
+        "url": "https://bsky.app/profile/zwlevonian.bsky.social/post/3mbyyd4tqhs2y"
+      },
+      {
+        "date": "2026-02-19",
+        "text": "Got to do something cool on Wikipedia yesterday: I uncovered a hoax article that was undiscovered for 17 years! levon003.github.io/2026/02/19/s...",
+        "blog_url": [
+          "https://levon003.github.io/2026/02/19/seventeen-year-wikipedia-hoax.html"
+        ],
+        "likes": 11,
+        "url": "https://bsky.app/profile/zwlevonian.bsky.social/post/3mfacxvnvrc24"
+      },
+      {
+        "date": "2026-04-04",
+        "text": "I wrote up a few notes about structuring research narratives.\nlevon003.github.io/2026/04/03/s...",
+        "blog_url": [
+          "https://levon003.github.io/2026/04/03/structuring-research-narratives.html"
+        ],
+        "likes": 4,
+        "url": "https://bsky.app/profile/zwlevonian.bsky.social/post/3mip6iodess25"
+      },
+      {
+        "date": "2026-06-15",
+        "text": "Claude Opus is great at pulling out data from low-res plots. So easy to recreate a figure as an SVG with different choices. levon003.github.io/2026/06/13/h...",
+        "blog_url": [
+          "https://levon003.github.io/2026/06/13/henricksen-gallagher-genai-survey.html"
+        ],
+        "likes": 1,
+        "url": "https://bsky.app/profile/zwlevonian.bsky.social/post/3modkmzrwh222"
+      },
+      {
+        "date": "2026-06-28",
+        "text": "Vibe-coded an auto-updating list of the 2000+ links I've liked on Bluesky. levon003.github.io/bsky-links/",
+        "blog_url": [
+          "https://levon003.github.io/bsky-links/"
+        ],
+        "likes": 2,
+        "url": "https://bsky.app/profile/zwlevonian.bsky.social/post/3mpfi4uabwc26"
+      },
+      {
+        "date": "2026-06-29",
+        "text": "A few notes on using atproto and Citoid/Zotero to enrich my Bluesky likes with link metadata levon003.github.io/2026/06/28/b...",
+        "blog_url": [
+          "https://levon003.github.io/2026/06/28/bsky-link-history.html"
+        ],
+        "likes": 1,
+        "url": "https://bsky.app/profile/zwlevonian.bsky.social/post/3mpgsyka35c2s"
+      },
+      {
+        "date": "2026-07-05",
+        "text": "Animated a card trick that is secretly the Josephus problem. levon003.github.io/2026/07/04/c...",
+        "blog_url": [
+          "https://levon003.github.io/2026/07/04/card-trick.html"
+        ],
+        "likes": 0,
+        "url": "https://bsky.app/profile/zwlevonian.bsky.social/post/3mpwgn6do2c2j"
+      },
+      {
+        "date": "2026-10-13",
+        "text": "Quick reflections on #AIMECon2026\n\nlevon003.github.io/2026/10/13/a...",
+        "blog_url": [
+          "https://levon003.github.io/2026/10/13/aime-con-2026-recap.html"
+        ],
+        "likes": 2,
+        "url": "https://bsky.app/profile/zwlevonian.bsky.social/post/3mxsfzckghc2t"
+      },
+      {
+        "date": "2026-11-27",
+        "text": "Got inspired seeing Adolph Gottlieb's Under and Over (1959) at the Phillips Collection. A few notes on Gottlieb's Blast series with an interactive visualization. levon003.github.io/2026/11/26/u...",
+        "blog_url": [
+          "https://levon003.github.io/2026/11/26/under-and-over.html"
+        ],
+        "likes": 1,
+        "url": "https://bsky.app/profile/zwlevonian.bsky.social/post/3n3chqnpbgc2s"
+      }
+    ]
+  },
+  "fun_facts": [
+    {
+      "fact": "Longest post: 299 characters (Bluesky's limit is 300) -- and it was also the very first post of 2026, a New Year's morning reply to @molleindustria.org about LLM art.",
+      "text": "A few months late, but I’ve been expecting to see stuff that gets its friction from traditional art forms but layers in ‘cliche space exploration’ from LLMs, stuff like Jenny Holzer’s Truisms or some of Robin Sloan’s experiments. As intended uses settle, unintended uses will maybe get more salient.",
+      "url": "https://bsky.app/profile/zwlevonian.bsky.social/post/3mbeey5bds223"
+    },
+    {
+      "fact": "Most-used word (stopwords removed): 'interesting' (11 times). Runners-up: use (9), see (7), few (6), good (6), great (6), wikipedia (6), think (6)",
+      "top_words": [
+        [
+          "interesting",
+          11
+        ],
+        [
+          "use",
+          9
+        ],
+        [
+          "see",
+          7
+        ],
+        [
+          "few",
+          6
+        ],
+        [
+          "good",
+          6
+        ],
+        [
+          "great",
+          6
+        ],
+        [
+          "wikipedia",
+          6
+        ],
+        [
+          "think",
+          6
+        ],
+        [
+          "students",
+          6
+        ],
+        [
+          "now",
+          6
+        ],
+        [
+          "research",
+          6
+        ],
+        [
+          "because",
+          6
+        ],
+        [
+          "bluesky",
+          6
+        ],
+        [
+          "pretty",
+          5
+        ],
+        [
+          "bad",
+          5
+        ],
+        [
+          "discussion",
+          5
+        ],
+        [
+          "feedback",
+          5
+        ],
+        [
+          "conference",
+          5
+        ],
+        [
+          "art",
+          4
+        ],
+        [
+          "llm",
+          4
+        ]
+      ]
+    },
+    {
+      "fact": "First post of 2026: Jan 1, 4:28 AM PT, a reply to @molleindustria.org: \"A few months late, but I’ve been expecting to see stuff that gets its friction from traditional art forms but layers in ‘cliche space exploration’ from LLMs, stuff like Jenny Holzer’s Truisms or some of Robin Sloan’s experiments. As intended uses settle, unintended uses will maybe get more salient.\". Last (so far): Dec 1 -- \"I created an art bot! Generative art variants of paintings i...\"",
+      "first_url": "https://bsky.app/profile/zwlevonian.bsky.social/post/3mbeey5bds223",
+      "last_url": "https://bsky.app/profile/zwlevonian.bsky.social/post/3n3moitygwk2r"
+    },
+    {
+      "fact": "Busiest single day: Oct 6 with 6 posts (AIME-Con day 2). Longest daily streak: 6 days, ending Oct 7.",
+      "busiest_day": "2026-10-06",
+      "streak_days": 6,
+      "streak_end": "2026-10-07"
+    },
+    {
+      "fact": "Longest silence: 25 days without a post, Jul 19 to Aug 13.",
+      "gap_days": 25
+    },
+    {
+      "fact": "2 posts had no text at all -- including the year's #1 post (a wordless quote of Dave Karpf).",
+      "urls": [
+        "https://bsky.app/profile/zwlevonian.bsky.social/post/3mo6wcvj5r22y",
+        "https://bsky.app/profile/zwlevonian.bsky.social/post/3mxid2vx3j22v"
+      ]
+    },
+    {
+      "fact": "Only one hashtag all year: #AIMECon2026, used 9 times, all during the conference.",
+      "hashtags": [
+        [
+          "AIMECon2026",
+          9
+        ]
+      ]
+    },
+    {
+      "fact": "4 posts went out between midnight and 5 AM Pacific.",
+      "note": "All four are 4-5 AM PT between Jan 1 and Jan 9 (12:28-12:51 UTC) -- possibly travel/another timezone over the holidays; treat as uncertain."
+    },
+    {
+      "fact": "Named Claude in 4 posts (Sonnet 4.5, Claude 4.6, Opus, Opus 5.5).",
+      "urls": [
+        "https://bsky.app/profile/zwlevonian.bsky.social/post/3me34gbaoe22f",
+        "https://bsky.app/profile/zwlevonian.bsky.social/post/3me5wyiry3s2t",
+        "https://bsky.app/profile/zwlevonian.bsky.social/post/3modkmzrwh222",
+        "https://bsky.app/profile/zwlevonian.bsky.social/post/3mx4wtyd43k2g"
+      ]
+    },
+    {
+      "fact": "38 of 120 posts got zero likes; the median post got 1. The top 5 posts earned 175 of 400 likes (44%)."
+    }
+  ]
+}

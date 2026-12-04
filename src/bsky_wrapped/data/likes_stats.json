@@ -1,0 +1,1283 @@
+{
+ "coverage": {
+  "timezone": "America/Los_Angeles (profile location: Tacoma, WA)",
+  "file_first_liked_at": "2024-11-11T17:52:42.145173+00:00",
+  "last_like_in_data": "2026-12-02T21:54:47.524460+00:00",
+  "entries_2026": 2320,
+  "liked_posts_2026": 2354,
+  "multi_post_thread_entries": 33,
+  "entries_before_2026": 2900,
+  "liked_posts_before_2026": 3021,
+  "by_year_liked_posts": {
+   "2024": 569,
+   "2025": 2452,
+   "2026": 2354
+  }
+ },
+ "totals": {
+  "liked_posts": 2354,
+  "per_month": {
+   "2026-01": 239,
+   "2026-02": 225,
+   "2026-03": 207,
+   "2026-04": 174,
+   "2026-05": 159,
+   "2026-06": 174,
+   "2026-07": 219,
+   "2026-08": 215,
+   "2026-09": 220,
+   "2026-10": 282,
+   "2026-11": 222,
+   "2026-12": 18
+  },
+  "busiest_month": [
+   "2026-10",
+   282
+  ],
+  "quietest_month": [
+   "2026-12",
+   18
+  ],
+  "top_days": [
+   [
+    "2026-08-05",
+    20
+   ],
+   [
+    "2026-02-04",
+    18
+   ],
+   [
+    "2026-10-18",
+    17
+   ],
+   [
+    "2026-04-18",
+    17
+   ],
+   [
+    "2026-10-12",
+    16
+   ],
+   [
+    "2026-02-24",
+    16
+   ]
+  ],
+  "days_with_likes": 333,
+  "days_in_window": 336,
+  "avg_per_active_day": 7.07,
+  "avg_per_calendar_day": 7.01,
+  "longest_streak_days": 151,
+  "longest_streak_ended": "2026-06-26",
+  "longest_gap_days": 1,
+  "longest_gap_between": [
+   "2026-11-03",
+   "2026-11-05"
+  ],
+  "weekday": {
+   "Monday": 320,
+   "Tuesday": 314,
+   "Wednesday": 368,
+   "Thursday": 326,
+   "Friday": 362,
+   "Saturday": 356,
+   "Sunday": 308
+  },
+  "hour": {
+   "0": 13,
+   "1": 2,
+   "2": 2,
+   "3": 17,
+   "4": 44,
+   "5": 53,
+   "6": 114,
+   "7": 248,
+   "8": 141,
+   "9": 160,
+   "10": 135,
+   "11": 120,
+   "12": 127,
+   "13": 139,
+   "14": 133,
+   "15": 109,
+   "16": 115,
+   "17": 93,
+   "18": 100,
+   "19": 108,
+   "20": 117,
+   "21": 79,
+   "22": 126,
+   "23": 59
+  },
+  "peak_hour": [
+   7,
+   248
+  ],
+  "share_before_9am": 0.269,
+  "share_weekend": 0.282,
+  "likes_midnight_to_4am": 34,
+  "likes_with_links_entries": 1276,
+  "likes_with_links_share": 0.55,
+  "likes_with_own_link": 964
+ },
+ "self_likes_2026": 0,
+ "accounts": {
+  "distinct_accounts_2026": 943,
+  "accounts_liked_once": 664,
+  "share_from_top10": 0.172,
+  "new_accounts_2026": 676,
+  "liked_posts_from_new_accounts": 974,
+  "top_2026": [
+   {
+    "handle": "davidcrespo.bsky.social",
+    "did": "did:plc:ctphcgyhnllfluywokibtrgb",
+    "likes_2026": 69,
+    "likes_before_2026": 26,
+    "other_handles": []
+   },
+   {
+    "handle": "gracekind.net",
+    "did": "did:plc:p572wxnsuoogcrhlfrlizlrb",
+    "likes_2026": 55,
+    "likes_before_2026": 25,
+    "other_handles": []
+   },
+   {
+    "handle": "simonwillison.net",
+    "did": "did:plc:kft6lu4trxowqmter2b6vg6z",
+    "likes_2026": 41,
+    "likes_before_2026": 35,
+    "other_handles": []
+   },
+   {
+    "handle": "emollick.bsky.social",
+    "did": "did:plc:flxq4uyjfotciovpw3x3fxnu",
+    "likes_2026": 41,
+    "likes_before_2026": 19,
+    "other_handles": []
+   },
+   {
+    "handle": "tedunderwood.com",
+    "did": "did:plc:565ebob5f6hw33hjdkxty6qj",
+    "likes_2026": 39,
+    "likes_before_2026": 64,
+    "other_handles": []
+   },
+   {
+    "handle": "whstancil.bsky.social",
+    "did": "did:plc:7umvpuxe2vbrc3zrzuquzniu",
+    "likes_2026": 38,
+    "likes_before_2026": 101,
+    "other_handles": []
+   },
+   {
+    "handle": "eugenevinitsky.bsky.social",
+    "did": "did:plc:5wm25vgenhgut3iqfjf4ozj5",
+    "likes_2026": 37,
+    "likes_before_2026": 44,
+    "other_handles": []
+   },
+   {
+    "handle": "colin-fraser.net",
+    "did": "did:plc:6rdthm3ihpqfd7vn2q2ktjrz",
+    "likes_2026": 30,
+    "likes_before_2026": 1,
+    "other_handles": []
+   },
+   {
+    "handle": "moultano.bsky.social",
+    "did": "did:plc:h25avmes6g7fgcddc3xj7qmg",
+    "likes_2026": 28,
+    "likes_before_2026": 6,
+    "other_handles": []
+   },
+   {
+    "handle": "eriskii.net",
+    "did": "did:plc:allu5vs3gnm2wm7jzf4rad3r",
+    "likes_2026": 28,
+    "likes_before_2026": 0,
+    "other_handles": [
+     "isolyth.dev"
+    ]
+   },
+   {
+    "handle": "lauren.rotatingsandwiches.com",
+    "did": "did:plc:3vyl2i7k2fuk7lbnmlxh3vof",
+    "likes_2026": 27,
+    "likes_before_2026": 26,
+    "other_handles": []
+   },
+   {
+    "handle": "segyges.bsky.social",
+    "did": "did:plc:vszw3ess46odfhnzdsy4huae",
+    "likes_2026": 26,
+    "likes_before_2026": 26,
+    "other_handles": []
+   },
+   {
+    "handle": "timkellogg.me",
+    "did": "did:plc:ckaz32jwl6t2cno6fmuw2nhn",
+    "likes_2026": 26,
+    "likes_before_2026": 16,
+    "other_handles": []
+   },
+   {
+    "handle": "zachweinersmith.bsky.social",
+    "did": "did:plc:o72ypk5c474zqklkukaphuy3",
+    "likes_2026": 25,
+    "likes_before_2026": 20,
+    "other_handles": []
+   },
+   {
+    "handle": "mariaa.bsky.social",
+    "did": "did:plc:y32vdst3y7r4f4pkrveb7jhi",
+    "likes_2026": 21,
+    "likes_before_2026": 31,
+    "other_handles": []
+   }
+  ],
+  "top_all_time": [
+   {
+    "handle": "whstancil.bsky.social",
+    "likes": 139,
+    "likes_2026": 38
+   },
+   {
+    "handle": "tedunderwood.com",
+    "likes": 103,
+    "likes_2026": 39
+   },
+   {
+    "handle": "davidcrespo.bsky.social",
+    "likes": 95,
+    "likes_2026": 69
+   },
+   {
+    "handle": "eugenevinitsky.bsky.social",
+    "likes": 81,
+    "likes_2026": 37
+   },
+   {
+    "handle": "gracekind.net",
+    "likes": 80,
+    "likes_2026": 55
+   },
+   {
+    "handle": "opinionhaver.bsky.social",
+    "likes": 76,
+    "likes_2026": 20
+   },
+   {
+    "handle": "simonwillison.net",
+    "likes": 76,
+    "likes_2026": 41
+   },
+   {
+    "handle": "emollick.bsky.social",
+    "likes": 60,
+    "likes_2026": 41
+   },
+   {
+    "handle": "lastpositivist.bsky.social",
+    "likes": 56,
+    "likes_2026": 11
+   },
+   {
+    "handle": "mtsw.bsky.social",
+    "likes": 55,
+    "likes_2026": 14
+   }
+  ],
+  "top_before_2026": [
+   {
+    "handle": "whstancil.bsky.social",
+    "likes": 101,
+    "likes_2026": 38
+   },
+   {
+    "handle": "tedunderwood.com",
+    "likes": 64,
+    "likes_2026": 39
+   },
+   {
+    "handle": "opinionhaver.bsky.social",
+    "likes": 56,
+    "likes_2026": 20
+   },
+   {
+    "handle": "lastpositivist.bsky.social",
+    "likes": 45,
+    "likes_2026": 11
+   },
+   {
+    "handle": "eugenevinitsky.bsky.social",
+    "likes": 44,
+    "likes_2026": 37
+   },
+   {
+    "handle": "mtsw.bsky.social",
+    "likes": 41,
+    "likes_2026": 14
+   },
+   {
+    "handle": "nsaphra.bsky.social",
+    "likes": 40,
+    "likes_2026": 14
+   },
+   {
+    "handle": "simonwillison.net",
+    "likes": 35,
+    "likes_2026": 41
+   },
+   {
+    "handle": "dingdingpeng.the100.ci",
+    "likes": 33,
+    "likes_2026": 14
+   },
+   {
+    "handle": "mariaa.bsky.social",
+    "likes": 31,
+    "likes_2026": 21
+   }
+  ],
+  "newcomers": [
+   {
+    "handle": "colin-fraser.net",
+    "likes_2026": 30,
+    "likes_before_2026": 1,
+    "other_handles": []
+   },
+   {
+    "handle": "eriskii.net",
+    "likes_2026": 28,
+    "likes_before_2026": 0,
+    "other_handles": [
+     "isolyth.dev"
+    ]
+   },
+   {
+    "handle": "dollspace.gay",
+    "likes_2026": 17,
+    "likes_before_2026": 0,
+    "other_handles": []
+   },
+   {
+    "handle": "besttrousers.bsky.social",
+    "likes_2026": 13,
+    "likes_before_2026": 2,
+    "other_handles": []
+   },
+   {
+    "handle": "vcarchidi.bsky.social",
+    "likes_2026": 13,
+    "likes_before_2026": 0,
+    "other_handles": []
+   },
+   {
+    "handle": "norvid-studies.bsky.social",
+    "likes_2026": 12,
+    "likes_before_2026": 2,
+    "other_handles": []
+   },
+   {
+    "handle": "beetlemoses.bsky.social",
+    "likes_2026": 11,
+    "likes_before_2026": 0,
+    "other_handles": []
+   }
+  ],
+  "biggest_fallers": [
+   {
+    "handle": "swiftonsecurity.com",
+    "likes_before_2026": 30,
+    "likes_2026": 2
+   },
+   {
+    "handle": "whstancil.bsky.social",
+    "likes_before_2026": 101,
+    "likes_2026": 38
+   },
+   {
+    "handle": "lastpositivist.bsky.social",
+    "likes_before_2026": 45,
+    "likes_2026": 11
+   },
+   {
+    "handle": "carlbergstrom.com",
+    "likes_before_2026": 17,
+    "likes_2026": 0
+   },
+   {
+    "handle": "beenwrekt.bsky.social",
+    "likes_before_2026": 30,
+    "likes_2026": 7
+   },
+   {
+    "handle": "opinionhaver.bsky.social",
+    "likes_before_2026": 56,
+    "likes_2026": 20
+   }
+  ]
+ },
+ "max_one_author_one_day": {
+  "handle": "davidcrespo.bsky.social",
+  "date": "2026-11-22",
+  "likes": 3,
+  "runners_up": [
+   [
+    "colin-fraser.net",
+    "2026-09-30",
+    3
+   ],
+   [
+    "lauren.rotatingsandwiches.com",
+    "2026-08-09",
+    3
+   ],
+   [
+    "eugenevinitsky.bsky.social",
+    "2026-07-07",
+    3
+   ],
+   [
+    "nsaphra.bsky.social",
+    "2026-01-16",
+    3
+   ]
+  ]
+ },
+ "links": {
+  "unique_links": 1484,
+  "unique_domains": 687,
+  "top_domains": [
+   [
+    "substack.com",
+    97
+   ],
+   [
+    "github.com",
+    65
+   ],
+   [
+    "arxiv.org",
+    62
+   ],
+   [
+    "youtube.com",
+    39
+   ],
+   [
+    "simonwillison.net",
+    36
+   ],
+   [
+    "github.io",
+    34
+   ],
+   [
+    "x.com",
+    25
+   ],
+   [
+    "huggingface.co",
+    24
+   ],
+   [
+    "anthropic.com",
+    19
+   ],
+   [
+    "wikipedia.org",
+    18
+   ],
+   [
+    "wordpress.com",
+    16
+   ],
+   [
+    "doi.org",
+    16
+   ],
+   [
+    "osf.io",
+    13
+   ],
+   [
+    "medium.com",
+    12
+   ],
+   [
+    "nature.com",
+    11
+   ]
+  ],
+  "arxiv_unique_papers": 61,
+  "links_from_thread_context": 308,
+  "type_breakdown_links": {
+   "other web pages": 511,
+   "blog posts": 453,
+   "papers": 223,
+   "news": 136,
+   "code": 91,
+   "video": 40,
+   "social/other": 30
+  },
+  "type_shares": {
+   "other web pages": 0.344,
+   "blog posts": 0.305,
+   "papers": 0.15,
+   "news": 0.092,
+   "code": 0.061,
+   "video": 0.027,
+   "social/other": 0.02
+  },
+  "recurring_links": [
+   [
+    4,
+    "SMBC",
+    "https://smbc-store.myshopify.com/"
+   ],
+   [
+    4,
+    "Get more from Zach Weinersmith on Patreon",
+    "https://www.patreon.com/ZachWeinersmith"
+   ],
+   [
+    3,
+    "A recent experience with ChatGPT 5.5 Pro",
+    "https://gowers.wordpress.com/2026/05/08/a-recent-experience-with-chatgpt-5-5-pro/#more-6666"
+   ],
+   [
+    2,
+    "“The Problem of AI”: Remarks, 3/26/26 – Nathan K. Hensley",
+    "https://nathankhensley.net/uncategorized/the-problem-of-ai-remarks-3-26-26/"
+   ],
+   [
+    2,
+    "unsloth/Qwen3.8-27B-GGUF · Hugging Face",
+    "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF"
+   ],
+   [
+    2,
+    "unsloth/Inkling-2-Mini-GGUF · Hugging Face",
+    "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF"
+   ],
+   [
+    2,
+    "rmcelreath/stat_rethinking_2026",
+    "https://github.com/rmcelreath/stat_rethinking_2026"
+   ],
+   [
+    2,
+    "Yes, you should panic about AI",
+    "https://rutgerbregman.substack.com/p/yes-you-should-panic-about-ai"
+   ],
+   [
+    2,
+    "Writing a paper is no longer a signal",
+    "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/"
+   ],
+   [
+    2,
+    "We Still Don’t Know if Robotaxis Are Safer Than Human Drivers",
+    "https://www.bloomberg.com/news/features/2026-01-06/are-autonomous-vehicles-safer-than-human-drivers-we-don-t-know-yet"
+   ],
+   [
+    2,
+    "Verification-Driven Development (VDD) via Iterative Adversarial Refinement",
+    "https://gist.github.com/dollspace-gay/45c95ebfb5a3a3bae84d8bebd662cc25"
+   ],
+   [
+    2,
+    "The assistant axis: situating and stabilizing the character of large language models",
+    "https://www.anthropic.com/research/assistant-axis"
+   ],
+   [
+    2,
+    "The Serpent in the Grove",
+    "https://granta.com/the-serpent-in-the-grove/"
+   ],
+   [
+    2,
+    "The Persona Selection Model: Why AI Assistants might Behave like Humans",
+    "https://alignment.anthropic.com/2026/psm/"
+   ],
+   [
+    2,
+    "The New Politics of the AI Apocalypse",
+    "https://nymag.com/intelligencer/article/dario-amodeis-warnings-about-ai-are-about-politics-too.html"
+   ],
+   [
+    2,
+    "The Dot and the Swarm",
+    "https://open.substack.com/pub/oneusefulthing/p/the-dot-and-the-swarm"
+   ],
+   [
+    2,
+    "The AI Compass",
+    "https://bambamramfan.github.io/ai-compass/"
+   ],
+   [
+    2,
+    "Statements",
+    "https://www.ahmath.org/statements"
+   ],
+   [
+    2,
+    "Second Summer",
+    "https://andymasley.com/games/second-summer/"
+   ],
+   [
+    2,
+    "Reality Is Breaking The \"AI Revolution\"",
+    "https://www.planetearthandbeyond.co/p/reality-is-breaking-the-ai-revolution"
+   ]
+  ],
+  "github_io_sites": [
+   [
+    "bambamramfan.github.io",
+    3
+   ],
+   [
+    "mastrojs.github.io",
+    2
+   ],
+   [
+    "zou-group.github.io",
+    1
+   ],
+   [
+    "rikiyat.github.io",
+    1
+   ],
+   [
+    "teorth.github.io",
+    1
+   ],
+   [
+    "core-cognition.github.io",
+    1
+   ],
+   [
+    "pmaronow.github.io",
+    1
+   ],
+   [
+    "gesistsa.github.io",
+    1
+   ],
+   [
+    "historical-ai-lab.github.io",
+    1
+   ],
+   [
+    "franktisellano.github.io",
+    1
+   ]
+  ],
+  "substack_hosts": [
+   [
+    "open.substack.com",
+    24
+   ],
+   [
+    "mikecaulfield.substack.com",
+    4
+   ],
+   [
+    "substack.com",
+    3
+   ],
+   [
+    "tuhinchakrabarty.substack.com",
+    2
+   ],
+   [
+    "rutgerbregman.substack.com",
+    2
+   ],
+   [
+    "vincentcarchidi.substack.com",
+    2
+   ],
+   [
+    "paulkrugman.substack.com",
+    2
+   ],
+   [
+    "themomoftheyear.substack.com",
+    2
+   ],
+   [
+    "resobscura.substack.com",
+    2
+   ],
+   [
+    "yougovamerica.substack.com",
+    2
+   ]
+  ],
+  "arxiv_titles_sample": [
+   [
+    2,
+    "Are LLMs Smarter Than Chimpanzees? An Evaluation on Perspective Taking and Knowledge State Estimation"
+   ],
+   [
+    1,
+    "When Retrieval Is Not Enough: Obsolete Facts in Agent Memory"
+   ],
+   [
+    1,
+    "What Does AI Do for Cultural Interpretation? A Randomized Experiment on Close Reading Poems with Exposure to AI Interpretation"
+   ],
+   [
+    1,
+    "Truly Subquadratic 3SUM and Truly Subcubic APSP via Triangles in Sparse Lopsided Graphs"
+   ],
+   [
+    1,
+    "Towards Breaking the Learning System Wall Using Multimodal Tutoring Transcriptions"
+   ],
+   [
+    1,
+    "Time Machine Experiments: Using Historically-Bounded AI for Inquiry into the Human Mind"
+   ],
+   [
+    1,
+    "The Fair Lending Model: How the Longest-Running Algorithmic Fairness Programs Work in Practice"
+   ],
+   [
+    1,
+    "The Difference Between \"Replicable\" and \"Not replicable\" is not Itself Scientifically Replicable"
+   ],
+   [
+    1,
+    "Ten simple rules for teaching data science"
+   ],
+   [
+    1,
+    "TRINITY: An Evolved LLM Coordinator"
+   ],
+   [
+    1,
+    "Systemic Methodological Dysfunction in Statistical Research for Clinical Decisions"
+   ],
+   [
+    1,
+    "Subliminal Effects in Your Data: A General Mechanism via Log-Linearity"
+   ]
+  ]
+ },
+ "themes": {
+  "method": "regex keyword classifier over post_text + link titles/descriptions; first matching theme in priority order wins (primary); 'any' is multi-label",
+  "primary_counts_entries": {
+   "other": 759,
+   "model_watch": 333,
+   "ai_academy": 288,
+   "research_methods": 265,
+   "ai_coding": 200,
+   "politics_discourse": 169,
+   "schools": 125,
+   "tech_web": 111,
+   "model_minds": 70
+  },
+  "primary_shares": {
+   "other": 0.327,
+   "model_watch": 0.144,
+   "ai_academy": 0.124,
+   "research_methods": 0.114,
+   "ai_coding": 0.086,
+   "politics_discourse": 0.073,
+   "schools": 0.054,
+   "tech_web": 0.048,
+   "model_minds": 0.03
+  },
+  "any_match_shares": {
+   "ai_anywhere": 0.405
+  },
+  "ai_by_month_share": {
+   "2026-01": 0.377,
+   "2026-02": 0.45,
+   "2026-03": 0.468,
+   "2026-04": 0.388,
+   "2026-05": 0.357,
+   "2026-06": 0.5,
+   "2026-07": 0.391,
+   "2026-08": 0.294,
+   "2026-09": 0.407,
+   "2026-10": 0.414,
+   "2026-11": 0.413,
+   "2026-12": 0.412
+  },
+  "ai_anywhere_share": 0.405,
+  "by_month_primary_share": {
+   "2026-01": {
+    "other": 0.314,
+    "politics_discourse": 0.131,
+    "ai_coding": 0.123,
+    "research_methods": 0.119,
+    "ai_academy": 0.114,
+    "model_watch": 0.106,
+    "tech_web": 0.038,
+    "schools": 0.038,
+    "model_minds": 0.017
+   },
+   "2026-02": {
+    "other": 0.273,
+    "ai_coding": 0.15,
+    "model_watch": 0.145,
+    "research_methods": 0.132,
+    "ai_academy": 0.109,
+    "politics_discourse": 0.073,
+    "schools": 0.064,
+    "tech_web": 0.036,
+    "model_minds": 0.018
+   },
+   "2026-03": {
+    "other": 0.263,
+    "model_watch": 0.161,
+    "ai_academy": 0.141,
+    "ai_coding": 0.117,
+    "research_methods": 0.093,
+    "politics_discourse": 0.083,
+    "tech_web": 0.068,
+    "schools": 0.039,
+    "model_minds": 0.034
+   },
+   "2026-04": {
+    "other": 0.318,
+    "model_watch": 0.147,
+    "ai_academy": 0.135,
+    "research_methods": 0.112,
+    "politics_discourse": 0.094,
+    "ai_coding": 0.076,
+    "tech_web": 0.059,
+    "schools": 0.035,
+    "model_minds": 0.024
+   },
+   "2026-05": {
+    "other": 0.338,
+    "ai_academy": 0.127,
+    "research_methods": 0.115,
+    "model_watch": 0.102,
+    "schools": 0.102,
+    "tech_web": 0.07,
+    "ai_coding": 0.07,
+    "politics_discourse": 0.07,
+    "model_minds": 0.006
+   },
+   "2026-06": {
+    "model_watch": 0.236,
+    "other": 0.224,
+    "research_methods": 0.138,
+    "ai_academy": 0.126,
+    "ai_coding": 0.092,
+    "schools": 0.075,
+    "tech_web": 0.046,
+    "politics_discourse": 0.034,
+    "model_minds": 0.029
+   },
+   "2026-07": {
+    "other": 0.363,
+    "model_watch": 0.149,
+    "ai_academy": 0.144,
+    "research_methods": 0.135,
+    "ai_coding": 0.07,
+    "politics_discourse": 0.047,
+    "schools": 0.042,
+    "tech_web": 0.037,
+    "model_minds": 0.014
+   },
+   "2026-08": {
+    "other": 0.435,
+    "model_watch": 0.117,
+    "research_methods": 0.103,
+    "politics_discourse": 0.089,
+    "ai_academy": 0.075,
+    "schools": 0.056,
+    "ai_coding": 0.047,
+    "tech_web": 0.042,
+    "model_minds": 0.037
+   },
+   "2026-09": {
+    "other": 0.38,
+    "model_watch": 0.167,
+    "ai_academy": 0.106,
+    "research_methods": 0.088,
+    "ai_coding": 0.06,
+    "schools": 0.056,
+    "politics_discourse": 0.056,
+    "model_minds": 0.051,
+    "tech_web": 0.037
+   },
+   "2026-10": {
+    "other": 0.313,
+    "research_methods": 0.137,
+    "model_watch": 0.133,
+    "ai_academy": 0.126,
+    "ai_coding": 0.076,
+    "schools": 0.065,
+    "politics_discourse": 0.058,
+    "tech_web": 0.047,
+    "model_minds": 0.047
+   },
+   "2026-11": {
+    "other": 0.372,
+    "ai_academy": 0.156,
+    "model_watch": 0.138,
+    "research_methods": 0.078,
+    "ai_coding": 0.069,
+    "politics_discourse": 0.064,
+    "tech_web": 0.05,
+    "model_minds": 0.041,
+    "schools": 0.032
+   },
+   "2026-12": {
+    "other": 0.235,
+    "ai_academy": 0.235,
+    "research_methods": 0.176,
+    "tech_web": 0.118,
+    "model_watch": 0.059,
+    "politics_discourse": 0.059,
+    "model_minds": 0.059,
+    "schools": 0.059
+   }
+  }
+ },
+ "term_counts_entries": {
+  "Claude": 91,
+  "ChatGPT/GPT/OpenAI": 49,
+  "Gemini/Google AI": 12,
+  "Fable": 18,
+  "Mythos": 6,
+  "Pangram": 9,
+  "pelican": 6,
+  "Erdős": 3,
+  "slop": 28,
+  "vibe coding": 7,
+  "Claude Code": 21,
+  "Bluesky (meta)": 132,
+  "data center": 17
+ },
+ "term_counts_by_month": {
+  "Claude": {
+   "01": 12,
+   "02": 17,
+   "03": 10,
+   "04": 4,
+   "05": 9,
+   "06": 9,
+   "07": 4,
+   "08": 3,
+   "09": 9,
+   "10": 7,
+   "11": 7
+  },
+  "ChatGPT/GPT/OpenAI": {
+   "01": 5,
+   "02": 3,
+   "03": 5,
+   "04": 2,
+   "05": 6,
+   "06": 1,
+   "07": 9,
+   "08": 3,
+   "09": 7,
+   "10": 4,
+   "11": 4
+  },
+  "Gemini/Google AI": {
+   "02": 2,
+   "03": 2,
+   "05": 3,
+   "07": 2,
+   "08": 1,
+   "10": 1,
+   "11": 1
+  },
+  "Fable": {
+   "06": 6,
+   "07": 6,
+   "08": 1,
+   "09": 4,
+   "11": 1
+  },
+  "Mythos": {
+   "05": 3,
+   "06": 2,
+   "08": 1
+  },
+  "Pangram": {
+   "11": 6,
+   "12": 3
+  },
+  "pelican": {
+   "04": 3,
+   "07": 1,
+   "09": 2
+  },
+  "Erdős": {
+   "02": 1,
+   "08": 1,
+   "09": 1
+  },
+  "slop": {
+   "01": 2,
+   "02": 6,
+   "03": 3,
+   "05": 2,
+   "06": 3,
+   "07": 1,
+   "08": 3,
+   "09": 1,
+   "10": 2,
+   "11": 5
+  },
+  "vibe coding": {
+   "01": 1,
+   "03": 2,
+   "04": 1,
+   "10": 1,
+   "11": 2
+  },
+  "Claude Code": {
+   "01": 6,
+   "02": 9,
+   "03": 2,
+   "04": 1,
+   "06": 1,
+   "07": 1,
+   "10": 1
+  },
+  "Bluesky (meta)": {
+   "01": 16,
+   "02": 17,
+   "03": 17,
+   "04": 9,
+   "05": 7,
+   "06": 12,
+   "07": 7,
+   "08": 12,
+   "09": 12,
+   "10": 9,
+   "11": 12,
+   "12": 2
+  },
+  "data center": {
+   "02": 1,
+   "04": 2,
+   "05": 1,
+   "06": 6,
+   "08": 3,
+   "09": 1,
+   "10": 2,
+   "11": 1
+  }
+ },
+ "fun": {
+  "fastest_like": {
+   "seconds": 18.3,
+   "handle": "stephenjwild.bsky.social",
+   "text": "I did not know this.",
+   "url": "https://bsky.app/profile/did:plc:sz6lf2qphcdgxtoh67sky5ul/post/3mkppiru2pk2u",
+   "next_fastest_seconds": [
+    31.7,
+    37.1,
+    42.9,
+    152.9
+   ]
+  },
+  "liked_within_60s": 4,
+  "liked_within_1h_share": 0.123,
+  "median_delay_hours": 4.14,
+  "oldest_post_liked": {
+   "post_date": "2024-08-13T21:58:54.697Z",
+   "liked_at": "2026-01-21T17:19:48.800461+00:00",
+   "handle": "jcsalterego.bsky.social",
+   "text": "this is great for bluesky but how do i turn off UK localization",
+   "url": "https://bsky.app/profile/did:plc:vc7f4oafdgxsihk4cry2xpze/post/3kzmyvnof5j2b",
+   "days_old": 525.8
+  },
+  "older_than_year": 3,
+  "negative_delay_entries": 0,
+  "empty_text_entries": 79,
+  "latest_night_likes": [
+   [
+    "2026-11-28 03:57",
+    "voltageanddoltage.bsky.social",
+    "Every post-PM trudeau pic just has this crazy vibe, dude's just on the Orient Express playing cards with Katy, I don't e"
+   ],
+   [
+    "2026-11-24 03:40",
+    "joshhmcdermott.bsky.social",
+    "New pre-print with a striking result: when tested on degraded speech, industry speech recognition systems are substantia"
+   ],
+   [
+    "2026-11-24 03:07",
+    "emollick.bsky.social",
+    "Two big points from this new Anthropic paper:\n1) The most AI value comes from changing the organization & roles\n2) There"
+   ],
+   [
+    "2026-10-24 03:29",
+    "waow.tech",
+    ""
+   ],
+   [
+    "2026-10-24 03:12",
+    "neutral.zone",
+    "Good night, Claude. Good work. Sleep well. I'll most likely /clear you in the morning."
+   ],
+   [
+    "2026-10-11 03:57",
+    "jdcmedlock.bsky.social",
+    "Turns out the friction of having to learn photoshop was a crucial firewall protecting society from the terrible taste of"
+   ],
+   [
+    "2026-10-09 03:42",
+    "opinionhaver.bsky.social",
+    "the super intelligence shit is a humiliation ritual for openAI and the sector more broadly, to see if they change their "
+   ],
+   [
+    "2026-10-09 03:39",
+    "gracekind.net",
+    "Everything is computer, except computer, which is power"
+   ],
+   [
+    "2026-10-09 03:30",
+    "whstancil.bsky.social",
+    "Ten years ago “they have public executions” was regularly cited as proof of the barbarism of countries like Saudi Arabia"
+   ],
+   [
+    "2026-08-13 03:20",
+    "rincewind.run",
+    "one day Denny posted this tweet and every day since every wide receiver in the NFL has made it their personal mission to"
+   ],
+   [
+    "2026-08-13 03:10",
+    "maxdubler.com",
+    "Yes."
+   ],
+   [
+    "2026-08-11 03:38",
+    "museum-of-twitter.bsky.social",
+    ""
+   ],
+   [
+    "2026-08-08 03:54",
+    "slothropsmap.bsky.social",
+    "Just learned of Harry R Truman, a businessman so certain “geologists with hair down to their butts” were wrong about Mou"
+   ],
+   [
+    "2026-05-15 02:59",
+    "xkcd.com",
+    "Results Age\n\nxkcd.com/3245/"
+   ],
+   [
+    "2026-04-14 03:32",
+    "robert-m-ross.bsky.social",
+    "Survey research is often interpreted as showing that belief in conspiracy theories can be surprisingly widespread, inclu"
+   ],
+   [
+    "2026-04-14 03:11",
+    "foddy.net",
+    "amazing run. I was authentically astonished!\nwww.youtube.com/watch?v=gQx_..."
+   ],
+   [
+    "2026-02-14 01:11",
+    "pixelatedboat.bsky.social",
+    "Hate to say it but I believe most, if not all, of my followers can be replaced by AI in 12-18 months"
+   ],
+   [
+    "2026-01-02 02:13",
+    "pfrazee.com",
+    "Time for my big year end blogpost about the Atmosphere.\n\nFrom the personal computing perspective, the cloud has been a d"
+   ],
+   [
+    "2026-01-01 03:34",
+    "molleindustria.org",
+    "5. Postmodern pastiche, what generative AI truly excels at, has been a dominant mode for decades. Mashing up pop culture"
+   ],
+   [
+    "2026-01-01 03:12",
+    "dhmontgomery.com",
+    "You might enjoy this survey, with lots of questions about WWII historical fiction:"
+   ]
+  ],
+  "longest_text_liked_chars_cap": 280,
+  "question_posts": 49,
+  "first_like_of_year": {
+   "at": "2026-01-01T01:39:03.228439-08:00",
+   "handle": "emd.wa.gov",
+   "text": "Just checked with the experts and the Space Needle has not disappeared. It really is still there. \n\nHappy New Year!\n\n(Yes. We said the same thing in 2024)"
+  }
+ },
+ "busiest_day_detail": {
+  "date": "2026-08-05",
+  "authors": [
+   [
+    "ceej.online",
+    2
+   ],
+   [
+    "whstancil.bsky.social",
+    2
+   ],
+   [
+    "onekade.bsky.social",
+    1
+   ],
+   [
+    "lauren.rotatingsandwiches.com",
+    1
+   ],
+   [
+    "pfrazee.com",
+    1
+   ]
+  ],
+  "themes": [
+   [
+    "other",
+    7
+   ],
+   [
+    "ai_coding",
+    3
+   ],
+   [
+    "schools",
+    3
+   ],
+   [
+    "tech_web",
+    2
+   ],
+   [
+    "research_methods",
+    2
+   ],
+   [
+    "politics_discourse",
+    1
+   ],
+   [
+    "model_watch",
+    1
+   ],
+   [
+    "ai_academy",
+    1
+   ]
+  ],
+  "hours": {
+   "5": 1,
+   "6": 2,
+   "8": 1,
+   "9": 6,
+   "15": 3,
+   "16": 6,
+   "19": 1
+  }
+ }
+}

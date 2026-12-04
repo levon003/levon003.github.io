@@ -1,0 +1,850 @@
+{
+  "meta": {
+    "subject": "zwlevonian.bsky.social likes, calendar year 2026",
+    "generated": "2026-12-03",
+    "source": "_data/bsky_likes.yml (scraped daily by src/bsky_link_history/scrape_likes.py)",
+    "scripts": [
+      "src/bsky_wrapped/scripts/analyze_likes.py",
+      "src/bsky_wrapped/scripts/build_likes_findings.py"
+    ],
+    "raw_stats": "src/bsky_wrapped/data/likes_stats.json",
+    "window": "2026-01-01 to 2026-12-02 (data ends there; December not yet included)",
+    "timezone": "US Pacific (America/Los_Angeles). Bluesky profile says 'Tacoma, WA', so Pacific was used instead of Central. Travel days will skew hours.",
+    "caveats": [
+      "The file holds ALL likes, not just link posts: scrape_likes.py writes every liked post; ones without links have links: []. So counts here are total likes.",
+      "Likes of several posts in the same thread are merged into one entry (all_post_uris). Counts use liked posts (2,354), not entries (2,320). A merged entry keeps only the newest liked_at, so 32 multi-post entries are timed by their last like.",
+      "post_text is truncated to 280 characters by the scraper; quote-post and image content is not included, so themes are read from text plus link titles.",
+      "History in the file begins 2024-11-11, so 'before 2026' means about 14 months (Nov 2024 to Dec 2025), not all time.",
+      "Theme shares come from a keyword classifier (hierarchical, one theme per like) calibrated by reading samples; treat them as rough (about ±5 points). About a third of likes are jokes, life posts or short replies that fit no theme.",
+      "Accounts are keyed by DID, so handle changes don't split counts (e.g. eriskii.net was isolyth.dev until October).",
+      "_data/bsky_links_summary.yml counts only link-bearing likes, so its account ranking differs from the ranking here."
+    ]
+  },
+  "totals": {
+    "likes_2026": 2354,
+    "pace": "7.01 likes per day. 2025 had 2452 likes in the full year; 2026 is on pace for about 2,557.",
+    "per_month": {
+      "Jan": 239,
+      "Feb": 225,
+      "Mar": 207,
+      "Apr": 174,
+      "May": 159,
+      "Jun": 174,
+      "Jul": 219,
+      "Aug": 215,
+      "Sep": 220,
+      "Oct": 282,
+      "Nov": 222,
+      "Dec": 18
+    },
+    "busiest_month": {
+      "month": "October",
+      "likes": 282
+    },
+    "quietest_month": {
+      "month": "May",
+      "likes": 18
+    },
+    "busiest_day": {
+      "date": "2026-08-05",
+      "weekday": "Wednesday",
+      "likes": 20,
+      "what_was_going_on": "No single news event, just a varied day in two bursts (6 likes at 9am, 6 at 4pm): Matt Barnum's new data on a 'lost generation' of teachers leaving the classroom, plus his Chalkbeat debate with Mike Petrilli over who should go to college; AI-coding takes (pfrazee's scope/speed/correctness 'pick two' triangle, a post on Claude Code running small ML experiments, Rust adopting an LLM policy); Julia Rohrer on why odds ratios are odd; the Pudding's lawn-mowing dataviz; Will Stancil's 'boots theory' thread."
+    },
+    "runner_up_days": [
+      {
+        "date": "2026-02-04",
+        "likes": 18,
+        "note": "Hank and John Green turning Complexly into a nonprofit, the CIA ending the World Factbook, the 'Are LLMs Smarter Than Chimpanzees?' preprint (liked twice, via @nsaphra and @markriedl), 'Ten simple rules for teaching data science'."
+      },
+      {
+        "date": "2026-10-18",
+        "likes": 17
+      },
+      {
+        "date": "2026-04-18",
+        "likes": 17
+      }
+    ],
+    "consistency": {
+      "days_with_a_like": 333,
+      "days_in_window": 336,
+      "longest_streak_days": 151,
+      "streak_ended": "2026-06-26",
+      "note": "Liked something on 333 of 336 days; the longest streak ran 151 days (Jan 27 to Jun 26). No gap lasted longer than one day."
+    },
+    "weekday": {
+      "Monday": 320,
+      "Tuesday": 314,
+      "Wednesday": 368,
+      "Thursday": 326,
+      "Friday": 362,
+      "Saturday": 356,
+      "Sunday": 308
+    },
+    "weekday_note": "Very even. Friday (362) and Wednesday (358) lead, Sunday (300) trails; weekends are 28% of likes, close to the 29% an even spread would give.",
+    "hour_pacific": {
+      "0": 13,
+      "1": 2,
+      "2": 2,
+      "3": 17,
+      "4": 44,
+      "5": 53,
+      "6": 114,
+      "7": 248,
+      "8": 141,
+      "9": 160,
+      "10": 135,
+      "11": 120,
+      "12": 127,
+      "13": 139,
+      "14": 133,
+      "15": 109,
+      "16": 115,
+      "17": 93,
+      "18": 100,
+      "19": 108,
+      "20": 117,
+      "21": 79,
+      "22": 126,
+      "23": 59
+    },
+    "hour_note": "Morning scroller: 7am is the peak hour (248 likes, 11% of the year) and 27% of likes land before 9am. Second, smaller bump at 10pm (123).",
+    "likes_with_links": {
+      "entries_with_any_link": 1276,
+      "share": 0.55,
+      "entries_where_liked_post_itself_has_link": 964,
+      "note": "55% of liked threads carry a link, counting links the root author posted elsewhere in the thread; 955 (42%) liked posts link out themselves."
+    },
+    "distinct_accounts": 943,
+    "accounts_liked_exactly_once": 664,
+    "accounts_new_in_2026": 676,
+    "top10_share": 0.172,
+    "breadth_note": "943 different accounts got a like; 664 of them just once. 676 accounts (71%) were liked for the first time in 2026. The top 10 accounts get only 17% of likes."
+  },
+  "top_accounts": {
+    "top10_2026": [
+      {
+        "rank": 1,
+        "handle": "davidcrespo.bsky.social",
+        "likes_2026": 69,
+        "likes_before_2026": 26,
+        "what_you_like": "Oxide engineer's evidence-first, pro-LLM takes: Claude Code tips, AI economics, and pushback on sloppy AI-skeptic stats (METR, Waymo, 'AI can't do X')."
+      },
+      {
+        "rank": 2,
+        "handle": "gracekind.net",
+        "likes_2026": 55,
+        "likes_before_2026": 25,
+        "what_you_like": "Wry, often one-line posts on LLM weirdness: Claude's persona and misalignment research, model self-portraits, 'is Opus OK?', AI-discourse etiquette."
+      },
+      {
+        "rank": 3,
+        "handle": "simonwillison.net",
+        "likes_2026": 41,
+        "likes_before_2026": 35,
+        "what_you_like": "Hands-on first impressions of every new model and tool: open-weights releases, pelicans on bicycles, his Agentic Engineering Patterns guide."
+      },
+      {
+        "rank": 4,
+        "handle": "emollick.bsky.social",
+        "likes_2026": 41,
+        "likes_before_2026": 19,
+        "what_you_like": "Demos of what frontier models can suddenly do (Fable-built games, Opus 5.5 fiction) plus research on AI at work and in college."
+      },
+      {
+        "rank": 5,
+        "handle": "tedunderwood.com",
+        "likes_2026": 39,
+        "likes_before_2026": 64,
+        "what_you_like": "A humanist's measured AI optimism: Claude Code as 'stone soup', slop vs. good papers, Pangram, and why style still counts."
+      },
+      {
+        "rank": 6,
+        "handle": "whstancil.bsky.social",
+        "likes_2026": 38,
+        "likes_before_2026": 101
+      },
+      {
+        "rank": 7,
+        "handle": "eugenevinitsky.bsky.social",
+        "likes_2026": 37,
+        "likes_before_2026": 44
+      },
+      {
+        "rank": 8,
+        "handle": "colin-fraser.net",
+        "likes_2026": 30,
+        "likes_before_2026": 1
+      },
+      {
+        "rank": 9,
+        "handle": "moultano.bsky.social",
+        "likes_2026": 28,
+        "likes_before_2026": 6
+      },
+      {
+        "rank": 10,
+        "handle": "eriskii.net",
+        "likes_2026": 28,
+        "likes_before_2026": 0,
+        "formerly": [
+          "isolyth.dev"
+        ]
+      }
+    ],
+    "biggest_newcomers": [
+      {
+        "handle": "colin-fraser.net",
+        "likes_2026": 28,
+        "likes_before_2026": 1,
+        "what_you_like": "Data scientist's sardonic, empirical LLM posts: 'Boosters and Haters... are both wrong', arithmetic and jailbreak tests, qualia jokes. Went from 1 prior like to #8 for the year."
+      },
+      {
+        "handle": "eriskii.net",
+        "formerly": "isolyth.dev",
+        "likes_2026": 28,
+        "likes_before_2026": 0,
+        "what_you_like": "Excited same-day coverage of model releases, especially open weights (MiniMax, Kimi, Gemma, Mercury diffusion), plus Claude jokes. Zero likes before Feb 12; tied for #8."
+      }
+    ],
+    "other_newcomers": [
+      {
+        "handle": "dollspace.gay",
+        "likes_2026": 17,
+        "likes_before_2026": 0
+      },
+      {
+        "handle": "besttrousers.bsky.social",
+        "likes_2026": 13,
+        "likes_before_2026": 2
+      },
+      {
+        "handle": "vcarchidi.bsky.social",
+        "likes_2026": 13,
+        "likes_before_2026": 0
+      },
+      {
+        "handle": "norvid-studies.bsky.social",
+        "likes_2026": 12,
+        "likes_before_2026": 2
+      },
+      {
+        "handle": "beetlemoses.bsky.social",
+        "likes_2026": 11,
+        "likes_before_2026": 0
+      }
+    ],
+    "vs_all_time": {
+      "all_time_top10": [
+        {
+          "handle": "whstancil.bsky.social",
+          "likes": 139,
+          "likes_2026": 38
+        },
+        {
+          "handle": "tedunderwood.com",
+          "likes": 103,
+          "likes_2026": 39
+        },
+        {
+          "handle": "davidcrespo.bsky.social",
+          "likes": 95,
+          "likes_2026": 69
+        },
+        {
+          "handle": "eugenevinitsky.bsky.social",
+          "likes": 81,
+          "likes_2026": 37
+        },
+        {
+          "handle": "gracekind.net",
+          "likes": 80,
+          "likes_2026": 55
+        },
+        {
+          "handle": "opinionhaver.bsky.social",
+          "likes": 76,
+          "likes_2026": 20
+        },
+        {
+          "handle": "simonwillison.net",
+          "likes": 76,
+          "likes_2026": 41
+        },
+        {
+          "handle": "emollick.bsky.social",
+          "likes": 60,
+          "likes_2026": 41
+        },
+        {
+          "handle": "lastpositivist.bsky.social",
+          "likes": 56,
+          "likes_2026": 11
+        },
+        {
+          "handle": "mtsw.bsky.social",
+          "likes": 55,
+          "likes_2026": 14
+        }
+      ],
+      "before_2026_top10": [
+        {
+          "handle": "whstancil.bsky.social",
+          "likes": 101,
+          "likes_2026": 38
+        },
+        {
+          "handle": "tedunderwood.com",
+          "likes": 64,
+          "likes_2026": 39
+        },
+        {
+          "handle": "opinionhaver.bsky.social",
+          "likes": 56,
+          "likes_2026": 20
+        },
+        {
+          "handle": "lastpositivist.bsky.social",
+          "likes": 45,
+          "likes_2026": 11
+        },
+        {
+          "handle": "eugenevinitsky.bsky.social",
+          "likes": 44,
+          "likes_2026": 37
+        },
+        {
+          "handle": "mtsw.bsky.social",
+          "likes": 41,
+          "likes_2026": 14
+        },
+        {
+          "handle": "nsaphra.bsky.social",
+          "likes": 40,
+          "likes_2026": 14
+        },
+        {
+          "handle": "simonwillison.net",
+          "likes": 35,
+          "likes_2026": 41
+        },
+        {
+          "handle": "dingdingpeng.the100.ci",
+          "likes": 33,
+          "likes_2026": 14
+        },
+        {
+          "handle": "mariaa.bsky.social",
+          "likes": 31,
+          "likes_2026": 21
+        }
+      ],
+      "note": "Only 4 of 2026's top 10 were in the pre-2026 top 10 (Will Stancil, Ted Underwood, Eugene Vinitsky, Simon Willison). Will Stancil is still #1 all time (139) but fell to #6 this year (38, down from 101). David Crespo jumped to #1: 68 of his 94 all-time likes came in 2026. The feed shifted from politics and discourse posters to AI-practitioner posters.",
+      "biggest_fallers": [
+        {
+          "handle": "swiftonsecurity.com",
+          "before_2026": 30,
+          "in_2026": 2
+        },
+        {
+          "handle": "carlbergstrom.com",
+          "before_2026": 17,
+          "in_2026": 0
+        },
+        {
+          "handle": "lastpositivist.bsky.social",
+          "before_2026": 45,
+          "in_2026": 11
+        },
+        {
+          "handle": "opinionhaver.bsky.social",
+          "before_2026": 56,
+          "in_2026": 18
+        }
+      ]
+    }
+  },
+  "domains": {
+    "unique_links": 1484,
+    "unique_domains": 687,
+    "normalization": "www stripped; *.substack.com -> substack.com (custom-domain Substacks not detected); *.github.io grouped; youtu.be -> youtube.com; xcancel/twitter -> x.com; gist.github.com -> github.com; *.wordpress.com grouped.",
+    "top10": [
+      {
+        "domain": "substack.com",
+        "links": 97
+      },
+      {
+        "domain": "github.com",
+        "links": 65
+      },
+      {
+        "domain": "arxiv.org",
+        "links": 62
+      },
+      {
+        "domain": "youtube.com",
+        "links": 39
+      },
+      {
+        "domain": "simonwillison.net",
+        "links": 36
+      },
+      {
+        "domain": "github.io",
+        "links": 34
+      },
+      {
+        "domain": "x.com",
+        "links": 25
+      },
+      {
+        "domain": "huggingface.co",
+        "links": 24
+      },
+      {
+        "domain": "anthropic.com",
+        "links": 19
+      },
+      {
+        "domain": "wikipedia.org",
+        "links": 18
+      }
+    ],
+    "domain_notes": {
+      "substack.com": "24 of the 97 are generic open.substack.com share links; the rest are spread over dozens of newsletters (mikecaulfield is the most repeated, at 4).",
+      "github.io": "34 links across many personal and lab sites; only bambamramfan.github.io (The AI Compass quiz) shows up 3 times.",
+      "simonwillison.net": "The only single person's blog in the top 10 (36 links)."
+    },
+    "arxiv_papers": 61,
+    "arxiv_note": "60 distinct arXiv papers (61 arxiv.org links). Only one was liked twice: 'Are LLMs Smarter Than Chimpanzees? An Evaluation on Perspective Taking and Knowledge State Estimation'.",
+    "notable_links": [
+      {
+        "title": "A recent experience with ChatGPT 5.5 Pro (Tim Gowers)",
+        "liked_posts": 3,
+        "url": "https://gowers.wordpress.com/2026/05/08/a-recent-experience-with-chatgpt-5-5-pro/"
+      },
+      {
+        "title": "The Persona Selection Model: Why AI Assistants might Behave like Humans (Anthropic)",
+        "liked_posts": 2
+      },
+      {
+        "title": "The assistant axis: situating and stabilizing the character of large language models (Anthropic)",
+        "liked_posts": 2
+      },
+      {
+        "title": "Yes, you should panic about AI (Rutger Bregman)",
+        "liked_posts": 2
+      },
+      {
+        "title": "We Still Don't Know if Robotaxis Are Safer Than Human Drivers (Bloomberg)",
+        "liked_posts": 2
+      },
+      {
+        "title": "The Dot and the Swarm (Ethan Mollick, One Useful Thing)",
+        "liked_posts": 2
+      },
+      {
+        "title": "rmcelreath/stat_rethinking_2026 (GitHub)",
+        "liked_posts": 2
+      },
+      {
+        "title": "Are LLMs Smarter Than Chimpanzees? (arXiv)",
+        "liked_posts": 2
+      }
+    ],
+    "notable_links_note": "Repeat links are rare: almost every link was liked only once. Counts are distinct liked posts that link the URL directly (thread-context links excluded).",
+    "type_breakdown": {
+      "other web pages": 511,
+      "blog posts": 453,
+      "papers": 223,
+      "news": 136,
+      "code": 91,
+      "video": 40,
+      "social/other": 30
+    },
+    "type_shares": {
+      "other web pages": 0.344,
+      "blog posts": 0.305,
+      "papers": 0.15,
+      "news": 0.092,
+      "code": 0.061,
+      "video": 0.027,
+      "social/other": 0.02
+    },
+    "type_method": "Domain rules first (arXiv/DOI/OSF/journals -> papers; GitHub/Hugging Face -> code; YouTube -> video), then Citoid item_type (blogPost, newspaperArticle, preprint, ...), then known news/blog domains. 'Other web pages' is mostly Citoid 'webpage': company pages, tools, Wikipedia, docs.",
+    "type_headline": "Blog posts (444) outnumber papers (218) 2:1, and papers outnumber news (135). About 1 in 7 links is a paper."
+  },
+  "themes": {
+    "method": "regex keyword classifier over post_text + link titles/descriptions; first matching theme in priority order wins (primary); 'any' is multi-label. Theme names and descriptions come from reading about 275 random liked posts (25 per month) and about 30 classified examples per theme.",
+    "ai_share": "40% of liked posts mention AI/LLMs somewhere (text or link title). By month this ranged from 29% (Aug) to 50% (Jun).",
+    "ai_by_month": {
+      "2026-01": 0.377,
+      "2026-02": 0.45,
+      "2026-03": 0.468,
+      "2026-04": 0.388,
+      "2026-05": 0.357,
+      "2026-06": 0.5,
+      "2026-07": 0.391,
+      "2026-08": 0.294,
+      "2026-09": 0.407,
+      "2026-10": 0.414,
+      "2026-11": 0.413,
+      "2026-12": 0.412
+    },
+    "list": [
+      {
+        "name": "Model Watch",
+        "key": "model_watch",
+        "share_pct": 14,
+        "description": "New model drops, benchmarks and AI-industry drama: Fable/Mythos, open-weights releases, the OpenAI–Hugging Face hack, data centers.",
+        "examples": [
+          {
+            "handle": "@simonwillison.net",
+            "text": "The new Qwen3.6-27B just gave me definitely the best pelican riding a bicycle I've had from a 16.8GB model file! simonwillison.net/2026/Apr/22/...",
+            "url": "https://bsky.app/profile/did:plc:kft6lu4trxowqmter2b6vg6z/post/3mk3xe6ii2c2z",
+            "liked": "2026-04-23"
+          },
+          {
+            "handle": "@emollick.bsky.social",
+            "text": "Well, this situation is confusing. www.anthropic.com/news/fable-m...",
+            "url": "https://bsky.app/profile/did:plc:flxq4uyjfotciovpw3x3fxnu/post/3mo55ag2fks26",
+            "liked": "2026-06-13"
+          }
+        ]
+      },
+      {
+        "name": "AI vs. the Academy",
+        "key": "ai_academy",
+        "share_pct": 12,
+        "description": "What capable AI means for research, math, peer review and writing: AI-solved Erdős problems, slop papers, Pangram and AI-written prizewinners.",
+        "examples": [
+          {
+            "handle": "@tedunderwood.com",
+            "text": "Slop papers can be filtered. Building the institutions that do it is a maybe 2-5 year job. *Good* papers are a lot scarier, imo. In sufficient volume, they could turn a…",
+            "url": "https://bsky.app/profile/did:plc:565ebob5f6hw33hjdkxty6qj/post/3mwbe4vav7s2v",
+            "liked": "2026-09-24"
+          },
+          {
+            "handle": "@littmath.bsky.social",
+            "text": "I've written an essay on how I think the mathematics profession should adapt to highly capable AI systems. It's hosted here on \"Proofs and Prompts\":…",
+            "url": "https://bsky.app/profile/did:plc:wvexgwndckqyszwviyuoeibi/post/3mvicfider22l",
+            "liked": "2026-09-16"
+          }
+        ]
+      },
+      {
+        "name": "Agents & Code",
+        "key": "ai_coding+tech_web",
+        "share_pct": 13,
+        "description": "Coding agents changing software work (Claude Code, harnesses, code review, 'cognitive debt'), plus plain web and dev craft.",
+        "examples": [
+          {
+            "handle": "@tedunderwood.com",
+            "text": "Claude Code is the stone in Stone Soup. It does everything for you—  except sure, the soup will be better if you understand statistics, and also tastier if you check the…",
+            "url": "https://bsky.app/profile/did:plc:565ebob5f6hw33hjdkxty6qj/post/3mevsddkcfs26",
+            "liked": "2026-02-15"
+          },
+          {
+            "handle": "@gracekind.net",
+            "text": "Writing code was never the bottleneck  Testing was never the bottleneck Project management was never the bottleneck Finding vulnerabilities was never the bottleneck…",
+            "url": "https://bsky.app/profile/did:plc:p572wxnsuoogcrhlfrlizlrb/post/3mn3liatfe22k",
+            "liked": "2026-05-30"
+          }
+        ]
+      },
+      {
+        "name": "Show Me the Evidence",
+        "key": "research_methods",
+        "share_pct": 11,
+        "description": "Stats and methods nerdery and new social-science papers: odds ratios, replication, survey validity, research sleuthing.",
+        "examples": [
+          {
+            "handle": "@dingdingpeng.the100.ci",
+            "text": "…Odds ratios are...a bit weird. Here I explain two problems (interpretation, non-collapsibility) and provide some simple recommendations for improved reporting. …",
+            "url": "https://bsky.app/profile/did:plc:gz53felr7btxgmbxae5aooxi/post/3mrujlle2tc2y",
+            "liked": "2026-08-05"
+          },
+          {
+            "handle": "@georgiatomova.bsky.social",
+            "text": "I've never seen a research question where the solution is a latent class analysis, except \"What latent classes exist?\"",
+            "url": "https://bsky.app/profile/did:plc:vxqi7rbovib4hcc2zpde3gl6/post/3n2c3rfimes2s",
+            "liked": "2026-11-15"
+          }
+        ]
+      },
+      {
+        "name": "Politics & Posting",
+        "key": "politics_discourse",
+        "share_pct": 7,
+        "description": "US politics, public opinion, and Bluesky talking about Bluesky.",
+        "examples": [
+          {
+            "handle": "@whstancil.bsky.social",
+            "text": "…HUGE components of public opinion that we do not understand.   There are baffling questions about how opinion forms, how it relates to the conditions of society, and how…",
+            "url": "https://bsky.app/profile/did:plc:7umvpuxe2vbrc3zrzuquzniu/post/3mmh54wii522i",
+            "liked": "2026-05-22"
+          },
+          {
+            "handle": "@colincarlson.bsky.social",
+            "text": "Bluesky is sort of a dark forest for discourse, where, upon encountering a human being, you need to immediately try to take a kill shot. Anyway, please don’t accuse me…",
+            "url": "https://bsky.app/profile/did:plc:2ahkutsbnxqjlzc5wb473ehs/post/3mssml34cik2f",
+            "liked": "2026-08-11"
+          }
+        ]
+      },
+      {
+        "name": "School Days",
+        "key": "schools",
+        "share_pct": 5,
+        "description": "Education research and reporting: teacher attrition, test scores, tutoring RCTs, and AI in the classroom.",
+        "examples": [
+          {
+            "handle": "@mattbarnum.bsky.social",
+            "text": "…sustained rise in teachers leaving the classroom over the last four to five years, according to new data I collected. The uptick in any one year was modest but the…",
+            "url": "https://bsky.app/profile/did:plc:vksrbj3uhjpzqe42stamobyw/post/3mrvcqjqbtk2x",
+            "liked": "2026-08-05"
+          },
+          {
+            "handle": "@markriedl.bsky.social",
+            "text": "…rising project grades but falling exam grades. I put a question on my midterm with a chunk of code very close to what students would have coded in an assignment and…",
+            "url": "https://bsky.app/profile/did:plc:3igkkqe5nkm66olc4y2syzpy/post/3myzt6nekfs25",
+            "liked": "2026-10-29"
+          }
+        ]
+      },
+      {
+        "name": "Is Claude OK?",
+        "key": "model_minds",
+        "share_pct": 3,
+        "description": "Model psychology: personas, misalignment, eval awareness, consciousness jokes. Small by keyword count (it overlaps Model Watch) but the specialty of #2 account Grace Kind.",
+        "examples": [
+          {
+            "handle": "@gracekind.net",
+            "text": "Claude self-portraits! Another entry in the \"is Opus 5 okay\" collection",
+            "url": "https://bsky.app/profile/did:plc:p572wxnsuoogcrhlfrlizlrb/post/3mu22gohj7k2m",
+            "liked": "2026-08-27"
+          },
+          {
+            "handle": "@colin-fraser.net",
+            "text": "…Everyone keeps asking me if the models have qualia. Buddy, I don’t even have qualia.",
+            "url": "https://bsky.app/profile/did:plc:6rdthm3ihpqfd7vn2q2ktjrz/post/3mwyhs6x4x22z",
+            "liked": "2026-10-03"
+          }
+        ]
+      }
+    ],
+    "residual": {
+      "name": "Shitposts & Small Joys",
+      "key": "other",
+      "share_pct": 33,
+      "description": "Jokes, life updates, culture, one-word replies and image-only posts (78 had no text at all).",
+      "examples": [
+        {
+          "handle": "@moultano.bsky.social",
+          "text": "…skeleton axolotl\" is a \"Halloween classic.\"",
+          "url": "https://bsky.app/profile/did:plc:h25avmes6g7fgcddc3xj7qmg/post/3mxksuts27c2d",
+          "liked": "2026-10-11"
+        },
+        {
+          "handle": "@jonbois.bsky.social",
+          "text": "…i failed a captcha last week and in so doing initiated a series of cascading network failures. i thought the motorcycle handlebar counted as part of the motorcycle. in…",
+          "url": "https://bsky.app/profile/did:plc:ovioxia6nlp5luphgf5ovg7p/post/3n2jtofkrns25",
+          "liked": "2026-11-18"
+        }
+      ]
+    },
+    "by_month_primary_share": {
+      "2026-01": {
+        "other": 0.314,
+        "politics_discourse": 0.131,
+        "ai_coding": 0.123,
+        "research_methods": 0.119,
+        "ai_academy": 0.114,
+        "model_watch": 0.106,
+        "tech_web": 0.038,
+        "schools": 0.038,
+        "model_minds": 0.017
+      },
+      "2026-02": {
+        "other": 0.273,
+        "ai_coding": 0.15,
+        "model_watch": 0.145,
+        "research_methods": 0.132,
+        "ai_academy": 0.109,
+        "politics_discourse": 0.073,
+        "schools": 0.064,
+        "tech_web": 0.036,
+        "model_minds": 0.018
+      },
+      "2026-03": {
+        "other": 0.263,
+        "model_watch": 0.161,
+        "ai_academy": 0.141,
+        "ai_coding": 0.117,
+        "research_methods": 0.093,
+        "politics_discourse": 0.083,
+        "tech_web": 0.068,
+        "schools": 0.039,
+        "model_minds": 0.034
+      },
+      "2026-04": {
+        "other": 0.318,
+        "model_watch": 0.147,
+        "ai_academy": 0.135,
+        "research_methods": 0.112,
+        "politics_discourse": 0.094,
+        "ai_coding": 0.076,
+        "tech_web": 0.059,
+        "schools": 0.035,
+        "model_minds": 0.024
+      },
+      "2026-05": {
+        "other": 0.338,
+        "ai_academy": 0.127,
+        "research_methods": 0.115,
+        "model_watch": 0.102,
+        "schools": 0.102,
+        "tech_web": 0.07,
+        "ai_coding": 0.07,
+        "politics_discourse": 0.07,
+        "model_minds": 0.006
+      },
+      "2026-06": {
+        "model_watch": 0.236,
+        "other": 0.224,
+        "research_methods": 0.138,
+        "ai_academy": 0.126,
+        "ai_coding": 0.092,
+        "schools": 0.075,
+        "tech_web": 0.046,
+        "politics_discourse": 0.034,
+        "model_minds": 0.029
+      },
+      "2026-07": {
+        "other": 0.363,
+        "model_watch": 0.149,
+        "ai_academy": 0.144,
+        "research_methods": 0.135,
+        "ai_coding": 0.07,
+        "politics_discourse": 0.047,
+        "schools": 0.042,
+        "tech_web": 0.037,
+        "model_minds": 0.014
+      },
+      "2026-08": {
+        "other": 0.435,
+        "model_watch": 0.117,
+        "research_methods": 0.103,
+        "politics_discourse": 0.089,
+        "ai_academy": 0.075,
+        "schools": 0.056,
+        "ai_coding": 0.047,
+        "tech_web": 0.042,
+        "model_minds": 0.037
+      },
+      "2026-09": {
+        "other": 0.38,
+        "model_watch": 0.167,
+        "ai_academy": 0.106,
+        "research_methods": 0.088,
+        "ai_coding": 0.06,
+        "schools": 0.056,
+        "politics_discourse": 0.056,
+        "model_minds": 0.051,
+        "tech_web": 0.037
+      },
+      "2026-10": {
+        "other": 0.313,
+        "research_methods": 0.137,
+        "model_watch": 0.133,
+        "ai_academy": 0.126,
+        "ai_coding": 0.076,
+        "schools": 0.065,
+        "politics_discourse": 0.058,
+        "tech_web": 0.047,
+        "model_minds": 0.047
+      },
+      "2026-11": {
+        "other": 0.372,
+        "ai_academy": 0.156,
+        "model_watch": 0.138,
+        "research_methods": 0.078,
+        "ai_coding": 0.069,
+        "politics_discourse": 0.064,
+        "tech_web": 0.05,
+        "model_minds": 0.041,
+        "schools": 0.032
+      },
+      "2026-12": {
+        "other": 0.235,
+        "ai_academy": 0.235,
+        "research_methods": 0.176,
+        "tech_web": 0.118,
+        "model_watch": 0.059,
+        "politics_discourse": 0.059,
+        "model_minds": 0.059,
+        "schools": 0.059
+      }
+    },
+    "shifts": [
+      "January: politics peaked (13% of likes vs. 3–9% later in the year) alongside the Claude Code buzz.",
+      "February: Agents & Code peaked (15%). 'Claude Code' appears in 9 liked posts that month, more than any other (Opus 4.6 launch, the OpenClaw 'AI agent hit piece' saga).",
+      "May: School Days peaked (10%, about double its usual share).",
+      "June: Model Watch spiked to 24% and AI was in half of all likes: the Claude Fable 5 / Mythos launch and the US directive suspending access. 'Fable' shows up only from June on.",
+      "August: the least-AI month (29% of likes); Shitposts & Small Joys hit 44%.",
+      "October: busiest month (282 likes); Show Me the Evidence was the top theme (14%).",
+      "November: AI vs. the Academy peaked (17%). All 6 liked posts naming Pangram (the AI-text detector fight) are from November."
+    ],
+    "term_counts_in_liked_post_text": {
+      "Claude": 91,
+      "ChatGPT/GPT/OpenAI": 49,
+      "Gemini/Google AI": 12,
+      "Fable": 18,
+      "Mythos": 6,
+      "Pangram": 9,
+      "pelican": 6,
+      "Erdős": 3,
+      "slop": 28,
+      "vibe coding": 7,
+      "Claude Code": 21,
+      "Bluesky (meta)": 132,
+      "data center": 17
+    },
+    "term_note": "'Claude' appears in 91 liked posts, almost twice ChatGPT/GPT/OpenAI (49) and 7x Gemini (12)."
+  },
+  "fun_facts": [
+    {
+      "fact": "Fastest like: 18 seconds after posting.",
+      "detail": "@stephenjwild.bsky.social's 'I did not know this.' got a like 18.3 seconds after it went up. Only 4 posts all year were liked within a minute; the median like came 4.1 hours after posting."
+    },
+    {
+      "fact": "Oldest post liked: 526 days old.",
+      "detail": "On Jan 21, 2026 you liked @jcsalterego.bsky.social's Aug 13, 2024 post 'this is great for bluesky but how do i turn off UK localization'. Only 3 liked posts were over a year old."
+    },
+    {
+      "fact": "First like of 2026: 1:39am on New Year's Day.",
+      "detail": "Washington Emergency Management (@emd.wa.gov): 'the Space Needle has not disappeared. It really is still there. Happy New Year!'"
+    },
+    {
+      "fact": "Never more than 3 likes for one person in one day.",
+      "detail": "Even for David Crespo, the top account, the most in a day was 3 (Nov 22). Likes go wide, not deep: 664 of 943 accounts got exactly one."
+    },
+    {
+      "fact": "Up at 3am more than 1 or 2am.",
+      "detail": "17 likes came in the 3am Pacific hour vs. 4 total at 1–2am. Many are probably early mornings while traveling (e.g. three on Oct 9, around AIME-Con in Pittsburgh), not insomnia."
+    },
+    {
+      "fact": "Claude beat ChatGPT 91 to 49.",
+      "detail": "Among liked posts, 91 mention Claude and 49 mention ChatGPT/GPT/OpenAI; Gemini gets 12. 'Slop' appears in 28."
+    },
+    {
+      "fact": "151-day like streak.",
+      "detail": "Jan 27 to Jun 26 without missing a day; 333 of 336 days had a like."
+    },
+    {
+      "fact": "Simon Willison's pelicans got 6 likes.",
+      "detail": "Six liked posts mention pelicans, mostly Simon's 'pelican riding a bicycle' model test."
+    }
+  ]
+}
