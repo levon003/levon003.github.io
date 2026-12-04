@@ -1,9 +1,9 @@
-entries_with_links: 2685
-total_links: 3274
-unique_domains: 1075
+entries_with_links: 2693
+total_links: 3284
+unique_domains: 1079
 top_domains:
 - domain: arxiv.org
-  count: 254
+  count: 256
 - domain: substack.com
   count: 190
 - domain: github.com
@@ -17,15 +17,15 @@ top_domains:
 - domain: doi.org
   count: 55
 - domain: huggingface.co
-  count: 51
+  count: 53
 - domain: nytimes.com
   count: 44
-- domain: youtu.be
+- domain: youtube.com
   count: 42
 top_accounts:
 - handle: davidcrespo.bsky.social
   did: did:plc:ctphcgyhnllfluywokibtrgb
-  count: 77
+  count: 79
 - handle: simonwillison.net
   did: did:plc:kft6lu4trxowqmter2b6vg6z
   count: 75
@@ -52,4 +52,4 @@ top_accounts:
   count: 28
 - handle: sungkim.bsky.social
   did: did:plc:cq4gg3odxz2pzmkx2fuac3u3
-  count: 26
+  count: 27

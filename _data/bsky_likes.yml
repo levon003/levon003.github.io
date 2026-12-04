@@ -1,3 +1,548 @@
+- post_uri: at://did:plc:ctphcgyhnllfluywokibtrgb/app.bsky.feed.post/3n3sw2umsk22r
+  thread_root_uri: at://did:plc:ctphcgyhnllfluywokibtrgb/app.bsky.feed.post/3n3sw2umsk22r
+  post_url: https://bsky.app/profile/did:plc:ctphcgyhnllfluywokibtrgb/post/3n3sw2umsk22r
+  post_date: '2026-12-04T04:06:54.517Z'
+  liked_at: '2026-12-04T05:06:19.026652+00:00'
+  author_handle: davidcrespo.bsky.social
+  author_did: did:plc:ctphcgyhnllfluywokibtrgb
+  post_text: 'I don’t agree with the speaker’s accelerationist conclusion but this
+    is very me: “if there is never an explicit conversation that has the correct factual
+    premises about what’s going to happen, then we will just not be in control of
+    the situation.”
+
+    www.dwarkesh.com/p/daniel-kok...'
+  links:
+  - url: https://www.dwarkesh.com/p/daniel-kokotajlo-ege-erdil
+    source: facet
+    card_title: null
+    card_description: null
+    citoid:
+      raw:
+        key: BD5B7XCD
+        version: 0
+        itemType: webpage
+        creators:
+        - firstName: Dwarkesh
+          lastName: Patel
+          creatorType: author
+        tags: []
+        title: AI researchers debate what we should do next – Daniel Kokotajlo and
+          Ege Erdil
+        url: https://www.dwarkesh.com/p/daniel-kokotajlo-ege-erdil
+        abstractNote: '"If we pause now, people still won''t understand what''s at
+          stake."'
+        date: '2026-11-27'
+        language: en
+        accessDate: '2026-12-04'
+        websiteTitle: www.dwarkesh.com
+      title: AI researchers debate what we should do next – Daniel Kokotajlo and Ege
+        Erdil
+      authors:
+      - last: Patel
+        first: Dwarkesh
+      date: '2026-11-27'
+      item_type: webpage
+      abstract: '"If we pause now, people still won''t understand what''s at stake."'
+  all_post_uris:
+  - at://did:plc:ctphcgyhnllfluywokibtrgb/app.bsky.feed.post/3n3sw2umsk22r
+- post_uri: at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n3s76t37ts2q
+  thread_root_uri: at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n3s76t37ts2q
+  post_url: https://bsky.app/profile/did:plc:yeplumkwwcfqh5gr7burql3e/post/3n3s76t37ts2q
+  post_date: '2026-12-03T21:17:31.058Z'
+  liked_at: '2026-12-04T04:16:54.470709+00:00'
+  author_handle: digthatdata.bsky.social
+  author_did: did:plc:yeplumkwwcfqh5gr7burql3e
+  post_text: With a strong enough model, the most capable harness is to remove the
+    harness and just give the model a shell.
+  links:
+  - url: https://arxiv.org/abs/2612.02442
+    source: card
+    card_title: 'Freehand: The Bitter Lesson Comes to Agent Harnesses'
+    card_description: The Bitter Lesson holds that knowledge we build into AI systems
+      helps at first and is eventually outgrown by general methods. We show that this
+      lesson has now come to agent harnesses. Mainstream harne...
+    citoid:
+      raw:
+        key: LGFC4ZIW
+        version: 0
+        itemType: preprint
+        creators:
+        - firstName: Zezi
+          lastName: Zeng
+          creatorType: author
+        - firstName: Yuke
+          lastName: Zhao
+          creatorType: author
+        - firstName: Muzhao
+          lastName: Tian
+          creatorType: author
+        - firstName: Yifan
+          lastName: Yang
+          creatorType: author
+        - firstName: Qi
+          lastName: Dai
+          creatorType: author
+        - firstName: Bei
+          lastName: Liu
+          creatorType: author
+        - firstName: Kai
+          lastName: Qiu
+          creatorType: author
+        - firstName: Bohan
+          lastName: Zhuang
+          creatorType: author
+        - firstName: Jihua
+          lastName: Zhu
+          creatorType: author
+        - firstName: Chong
+          lastName: Luo
+          creatorType: author
+        tags:
+        - tag: Artificial Intelligence (cs.AI)
+          type: 1
+        - tag: Computation and Language (cs.CL)
+          type: 1
+        - tag: Software Engineering (cs.SE)
+          type: 1
+        - tag: 'FOS: Computer and information sciences'
+          type: 1
+        title: 'Freehand: The Bitter Lesson Comes to Agent Harnesses'
+        repository: arXiv
+        date: '2026-12-02'
+        DOI: 10.48550/ARXIV.2612.02442
+        url: https://arxiv.org/abs/2612.02442
+        rights: arXiv.org perpetual, non-exclusive license
+        abstractNote: 'The Bitter Lesson holds that knowledge we build into AI systems
+          helps at first and is eventually outgrown by general methods. We show that
+          this lesson has now come to agent harnesses. Mainstream harnesses decide
+          a great deal on the model''s behalf -- prompts prescribe how to approach
+          a task, tool suites and timeouts fix how to act, and threshold compaction
+          decides what to remember -- and every such decision is fixed before the
+          model has seen the task. For weaker models these presets are a crutch; for
+          frontier models they become a cage. We introduce Freehand, a general-purpose
+          harness built on one rule: give the model a shell, its own memory, and a
+          meter -- and let it decide everything else. Across five domains and three
+          frontier model families, Freehand is better, cheaper, and faster at the
+          same time. It outscores the first-party harness of every model (Codex, Claude
+          Code, and Gemini CLI) in all 11 settings, by 5.1 points on average at 49%
+          lower cost, and runs fastest on average: in a controlled side-by-side rerun,
+          each of the other harnesses takes 17-62% longer. It also outperforms OpenCode,
+          Pi, DeepSeek Harness, and a bash-only harness that still fixes its workflow
+          and timeouts, while with lower-tier models the first-party harnesses win
+          again. As models grow stronger, the best harness is the one that decides
+          the least. Code: https://github.com/microsoft/FreeHand'
+        libraryCatalog: DOI.org (Datacite)
+        accessDate: '2026-12-04'
+        shortTitle: Freehand
+      title: 'Freehand: The Bitter Lesson Comes to Agent Harnesses'
+      authors:
+      - last: Zeng
+        first: Zezi
+      - last: Zhao
+        first: Yuke
+      - last: Tian
+        first: Muzhao
+      - last: Yang
+        first: Yifan
+      - last: Dai
+        first: Qi
+      - last: Liu
+        first: Bei
+      - last: Qiu
+        first: Kai
+      - last: Zhuang
+        first: Bohan
+      - last: Zhu
+        first: Jihua
+      - last: Luo
+        first: Chong
+      date: '2026-12-02'
+      item_type: preprint
+      doi: 10.48550/ARXIV.2612.02442
+      publisher: arXiv
+      abstract: 'The Bitter Lesson holds that knowledge we build into AI systems helps
+        at first and is eventually outgrown by general methods. We show that this
+        lesson has now come to agent harnesses. Mainstream harnesses decide a great
+        deal on the model''s behalf -- prompts prescribe how to approach a task, tool
+        suites and timeouts fix how to act, and threshold compaction decides what
+        to remember -- and every such decision is fixed before the model has seen
+        the task. For weaker models these presets are a crutch; for frontier models
+        they become a cage. We introduce Freehand, a general-purpose harness built
+        on one rule: give the model a shell, its own memory, and a meter -- and let
+        it decide everything else. Across five domains and three frontier model families,
+        Freehand is better, cheaper, and faster at the same time. It outscores the
+        first-party harness of every model (Codex, Claude Code, and Gemini CLI) in
+        all 11 settings, by 5.1 points on average at 49% lower cost, and runs fastest
+        on average: in a controlled side-by-side rerun, each of the other harnesses
+        takes 17-62% longer. It also outperforms OpenCode, Pi, DeepSeek Harness, and
+        a bash-only harness that still fixes its workflow and timeouts, while with
+        lower-tier models the first-party harnesses win again. As models grow stronger,
+        the best harness is the one that decides the least. Code: https://github.com/microsoft/FreeHand'
+  all_post_uris:
+  - at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n3s76t37ts2q
+- post_uri: at://did:plc:xfbmksnykel6qbq7cs4geveg/app.bsky.feed.post/3n3spbqhau222
+  thread_root_uri: at://did:plc:xfbmksnykel6qbq7cs4geveg/app.bsky.feed.post/3n3spbqhau222
+  post_url: https://bsky.app/profile/did:plc:xfbmksnykel6qbq7cs4geveg/post/3n3spbqhau222
+  post_date: '2026-12-04T02:05:28.834Z'
+  liked_at: '2026-12-04T03:45:47.206704+00:00'
+  author_handle: unsloth.ai
+  author_did: did:plc:xfbmksnykel6qbq7cs4geveg
+  post_text: 'Qwen4 35B-A3B is out now! ✨
+
+    Run on 18GB RAM via Unsloth Dynamic GGUFs.
+
+
+    Qwen4-35B is by far the strongest model for its size. We also uploaded MLX quants.
+
+
+    GGUF: huggingface.co/unsloth/Qwen...
+
+    Guide: unsloth.ai/docs/models/...'
+  links:
+  - url: https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF
+    source: facet
+    card_title: null
+    card_description: null
+    citoid:
+      raw:
+        key: PYXP5QHM
+        version: 0
+        itemType: webpage
+        creators: []
+        tags: []
+        title: unsloth/Qwen4-35B-A3B-GGUF · Hugging Face
+        url: https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF
+        abstractNote: Image-Text-to-Text model with 56B parameters. Download, explore
+          files and run it on Hugging Face.
+        date: '2026-12-04'
+        accessDate: '2026-12-04'
+        websiteTitle: huggingface.co
+      title: unsloth/Qwen4-35B-A3B-GGUF · Hugging Face
+      date: '2026-12-04'
+      item_type: webpage
+      abstract: Image-Text-to-Text model with 56B parameters. Download, explore files
+        and run it on Hugging Face.
+  - url: https://unsloth.ai/docs/models/qwen4
+    source: facet
+    card_title: null
+    card_description: null
+    citoid:
+      raw:
+        key: MJSHNPQI
+        version: 0
+        itemType: webpage
+        creators: []
+        tags: []
+        title: 'Qwen4 35B-A3B: How to Run Locally | Unsloth Documentation'
+        url: https://unsloth.ai/docs/models/qwen4
+        abstractNote: Guide to running Qwen4-35B-A3B locally with Unsloth.
+        date: '2026-12-04'
+        language: en
+        accessDate: '2026-12-04'
+        shortTitle: Qwen4 35B-A3B
+        websiteTitle: unsloth.ai
+      title: 'Qwen4 35B-A3B: How to Run Locally | Unsloth Documentation'
+      date: '2026-12-04'
+      item_type: webpage
+      abstract: Guide to running Qwen4-35B-A3B locally with Unsloth.
+  all_post_uris:
+  - at://did:plc:xfbmksnykel6qbq7cs4geveg/app.bsky.feed.post/3n3spbqhau222
+- post_uri: at://did:plc:cq4gg3odxz2pzmkx2fuac3u3/app.bsky.feed.post/3n3sqp5suyk2j
+  thread_root_uri: at://did:plc:cq4gg3odxz2pzmkx2fuac3u3/app.bsky.feed.post/3n3sqp5suyk2j
+  post_url: https://bsky.app/profile/did:plc:cq4gg3odxz2pzmkx2fuac3u3/post/3n3sqp5suyk2j
+  post_date: '2026-12-04T02:30:52.801Z'
+  liked_at: '2026-12-04T03:45:42.922724+00:00'
+  author_handle: sungkim.bsky.social
+  author_did: did:plc:cq4gg3odxz2pzmkx2fuac3u3
+  post_text: 'Alibaba''s Qwen4-35B-A3B
+
+
+    - A native multimodal MoE model (35B total, 3B activated), 1M-token native context.
+
+    - Outperforms dense Qwen3.8-27B, and matches Qwen3.8-Flash-Next at ~1/3 the size.
+
+
+    - Hugging Face: huggingface.co/Qwen/Qwen4-3...
+
+    - ModelScope: modelscope.cn/models/Qwen/.'
+  links:
+  - url: https://huggingface.co/Qwen/Qwen4-35B-A3B
+    source: facet
+    card_title: null
+    card_description: null
+    citoid:
+      raw:
+        key: BR8R3IAQ
+        version: 0
+        itemType: webpage
+        creators: []
+        tags: []
+        title: Qwen/Qwen4-35B-A3B · Hugging Face
+        url: https://huggingface.co/Qwen/Qwen4-35B-A3B
+        abstractNote: Image-Text-to-Text model with 57B parameters. Download, explore
+          files and run it on Hugging Face.
+        date: '2026-12-04'
+        accessDate: '2026-12-04'
+        websiteTitle: huggingface.co
+      title: Qwen/Qwen4-35B-A3B · Hugging Face
+      date: '2026-12-04'
+      item_type: webpage
+      abstract: Image-Text-to-Text model with 57B parameters. Download, explore files
+        and run it on Hugging Face.
+  - url: https://modelscope.cn/models/Qwen/Qwen4-35B-A3B
+    source: facet
+    card_title: null
+    card_description: null
+    citoid:
+      raw:
+        key: SK87EBWP
+        version: 0
+        itemType: webpage
+        creators: []
+        tags: []
+        title: Qwen4-35B-A3B - ModelScope 魔搭社区
+        url: https://www.modelscope.cn/models/Qwen/Qwen4-35B-A3B
+        abstractNote: Qwen4-35B-A3B - Qwen 在 ModelScope 开源的模型。
+        language: zh-CN
+        accessDate: '2026-12-04'
+        websiteTitle: www.modelscope.cn
+      title: Qwen4-35B-A3B - ModelScope 魔搭社区
+      item_type: webpage
+      abstract: Qwen4-35B-A3B - Qwen 在 ModelScope 开源的模型。
+  all_post_uris:
+  - at://did:plc:cq4gg3odxz2pzmkx2fuac3u3/app.bsky.feed.post/3n3sqp5suyk2j
+- post_uri: at://did:plc:ovvxxktnggqglkkwfxdpscf2/app.bsky.feed.post/3n3s4jelln22b
+  thread_root_uri: at://did:plc:ovvxxktnggqglkkwfxdpscf2/app.bsky.feed.post/3n3s4jelln22b
+  post_url: https://bsky.app/profile/did:plc:ovvxxktnggqglkkwfxdpscf2/post/3n3s4jelln22b
+  post_date: '2026-12-03T20:29:43.741Z'
+  liked_at: '2026-12-04T00:06:59.235768+00:00'
+  author_handle: besttrousers.bsky.social
+  author_did: did:plc:ovvxxktnggqglkkwfxdpscf2
+  post_text: 'That''s right!
+
+
+    You should generally endeavor to have beliefs that are based on empirical data
+    (when such data is available).'
+  links: []
+  all_post_uris:
+  - at://did:plc:ovvxxktnggqglkkwfxdpscf2/app.bsky.feed.post/3n3s4jelln22b
+- post_uri: at://did:plc:fwputkzhhk4nmxyosaqygto7/app.bsky.feed.post/3n3sgzgfe4k2e
+  thread_root_uri: at://did:plc:fwputkzhhk4nmxyosaqygto7/app.bsky.feed.post/3n3sgzgfe4k2e
+  post_url: https://bsky.app/profile/did:plc:fwputkzhhk4nmxyosaqygto7/post/3n3sgzgfe4k2e
+  post_date: '2026-12-03T23:37:39.923Z'
+  liked_at: '2026-12-04T00:04:27.138651+00:00'
+  author_handle: unavaleable.bsky.social
+  author_did: did:plc:fwputkzhhk4nmxyosaqygto7
+  post_text: god bless america
+  links:
+  - url: https://youtube.com/shorts/g4zAJ4lepwQ?si=Oo1HjNhdnq_H6PWZ
+    source: card
+    card_title: pov you get invited to Asian Thanksgiving
+    card_description: YouTube video by Nom Life
+    citoid:
+      raw:
+        key: SYRZ5UKS
+        version: 0
+        itemType: videoRecording
+        creators: []
+        tags: []
+        title: pov you get invited to Asian Thanksgiving
+        url: https://www.youtube.com/shorts/g4zAJ4lepwQ
+        abstractNote: everyone’s favorite time of year tomorrow 😂🦃— this year the
+          fam’s all in Asia, but looking forward to this for xmas! 🤣🥃
+        language: en
+        libraryCatalog: www.youtube.com
+        accessDate: '2026-12-04'
+      title: pov you get invited to Asian Thanksgiving
+      item_type: videoRecording
+      abstract: everyone’s favorite time of year tomorrow 😂🦃— this year the fam’s
+        all in Asia, but looking forward to this for xmas! 🤣🥃
+  all_post_uris:
+  - at://did:plc:fwputkzhhk4nmxyosaqygto7/app.bsky.feed.post/3n3sgzgfe4k2e
+- post_uri: at://did:plc:ctphcgyhnllfluywokibtrgb/app.bsky.feed.post/3n3rtz7eu6s2a
+  thread_root_uri: at://did:plc:ctphcgyhnllfluywokibtrgb/app.bsky.feed.post/3n3rtz7eu6s2a
+  post_url: https://bsky.app/profile/did:plc:ctphcgyhnllfluywokibtrgb/post/3n3rtz7eu6s2a
+  post_date: '2026-12-03T17:57:31.471Z'
+  liked_at: '2026-12-03T20:22:28.973738+00:00'
+  author_handle: davidcrespo.bsky.social
+  author_did: did:plc:ctphcgyhnllfluywokibtrgb
+  post_text: rex is out for real. it absolutely rules and keeps getting better. it's
+    hard for me to think of a reason why anyone should use a different terminal
+  links:
+  - url: https://www.superlogical.com/rex
+    source: card
+    card_title: Rex. The magical, modern terminal.
+    card_description: A terminal that makes every machine feel local, built by the
+      makers of Ghostty. Free, on Mac, iPhone and iPad, and Windows.
+    citoid:
+      raw:
+        key: 3WADDRBV
+        version: 0
+        itemType: webpage
+        creators: []
+        tags: []
+        title: Rex. The magical, modern terminal.
+        websiteTitle: Superlogical
+        url: https://www.superlogical.com/rex
+        abstractNote: A terminal that makes every machine feel local, built by the
+          makers of Ghostty. Free, on Mac, iPhone and iPad, and Windows.
+        language: en
+        accessDate: '2026-12-04'
+      title: Rex. The magical, modern terminal.
+      item_type: webpage
+      abstract: A terminal that makes every machine feel local, built by the makers
+        of Ghostty. Free, on Mac, iPhone and iPad, and Windows.
+  all_post_uris:
+  - at://did:plc:ctphcgyhnllfluywokibtrgb/app.bsky.feed.post/3n3rtz7eu6s2a
+- post_uri: at://did:plc:o72ypk5c474zqklkukaphuy3/app.bsky.feed.post/3n3rce6ktb22j
+  thread_root_uri: at://did:plc:o72ypk5c474zqklkukaphuy3/app.bsky.feed.post/3n3rce6ktb22j
+  post_url: https://bsky.app/profile/did:plc:o72ypk5c474zqklkukaphuy3/post/3n3rce6ktb22j
+  post_date: '2026-12-03T12:41:32.358Z'
+  liked_at: '2026-12-03T15:19:06.406552+00:00'
+  author_handle: zachweinersmith.bsky.social
+  author_did: did:plc:o72ypk5c474zqklkukaphuy3
+  post_text: Left this note on my joke ideas document. Took me about 5 minutes to
+    realize it wasn't gibberish
+  links: []
+  all_post_uris:
+  - at://did:plc:o72ypk5c474zqklkukaphuy3/app.bsky.feed.post/3n3rce6ktb22j
+- post_uri: at://did:plc:tqd5nxeev5uh47nfjrpxhcci/app.bsky.feed.post/3n3rd2dog4k2w
+  thread_root_uri: at://did:plc:tqd5nxeev5uh47nfjrpxhcci/app.bsky.feed.post/3n3rd2dog4k2w
+  post_url: https://bsky.app/profile/did:plc:tqd5nxeev5uh47nfjrpxhcci/post/3n3rd2dog4k2w
+  post_date: '2026-12-03T12:53:55.919Z'
+  liked_at: '2026-12-03T14:52:38.003597+00:00'
+  author_handle: sophie.huiberts.me
+  author_did: did:plc:tqd5nxeev5uh47nfjrpxhcci
+  post_text: These are very strong lecture notes. Many examples of mathematical misbehavior
+  links:
+  - url: https://arxiv.org/abs/2610.08209
+    source: quoted_facet
+    card_title: null
+    card_description: null
+    citoid:
+      raw:
+        key: GTLBCS7L
+        version: 0
+        itemType: preprint
+        creators:
+        - firstName: Maurice
+          lastName: Chiodo
+          creatorType: author
+        tags:
+        - tag: History and Overview (math.HO)
+          type: 1
+        - tag: 'FOS: Mathematics'
+          type: 1
+        - tag: 00A30, 01A80, 97A40, 97D20
+          type: 1
+        title: A Primer on Ethics in Mathematics
+        repository: arXiv
+        date: '2026-10-07'
+        DOI: 10.48550/ARXIV.2610.08209
+        url: https://arxiv.org/abs/2610.08209
+        rights: arXiv.org perpetual, non-exclusive license
+        abstractNote: "This is a course about Ethics in Mathematics. That is, about\
+          \ the ethical issues that arise in mathematics itself, in mathematical work,\
+          \ and in the actions of mathematicians, broadly interpreted to cover all\
+          \ mathematically-powered technologies.\n This is a novel course. Traditionally,\
+          \ ethics has seldom been considered by, let alone taught within, the mathematics\
+          \ discipline. This course seeks to change that, by bringing to light the\
+          \ specific ethical issues relevant to mathematics, in a way that is clear\
+          \ and understandable to mathematicians.\n This course is written by mathematicians,\
+          \ for mathematicians, and about mathematicians. It presents new and original\
+          \ material, in the form of case studies covering harmful and unethical behaviour,\
+          \ analysis of the causal chain of events leading to such harm, and examination\
+          \ of the surrounding processes that drive such actions. All this is fully\
+          \ cited, and supported with interactive activities to aid learning. It develops\
+          \ much of the foundational theory of ethics in mathematics: what can go\
+          \ wrong, why it goes wrong, and how to address it. Students and practitioners\
+          \ alike take away an understanding of the context of their mathematical\
+          \ work, and how to change their actions to ensure more appropriate and useful\
+          \ outputs.\n In contrast to more traditional philosophy teaching, this course\
+          \ does not delve into the depths of ethical theory. Rather, it presents\
+          \ a practical, hands-on, pragmatic approach to ethics in mathematics, treating\
+          \ it as a branch of applied ethics. It uncovers the very particular ethical\
+          \ issues that arise from mathematical technologies, as well as show how\
+          \ general principles from ethics and responsible development apply even\
+          \ to mathematical work. As such, this makes it highly relevant to adjacent\
+          \ areas such as computer science, physics, engineering, and any other numerate\
+          \ discipline."
+        libraryCatalog: DOI.org (Datacite)
+        accessDate: '2026-12-04'
+      title: A Primer on Ethics in Mathematics
+      authors:
+      - last: Chiodo
+        first: Maurice
+      date: '2026-10-07'
+      item_type: preprint
+      doi: 10.48550/ARXIV.2610.08209
+      publisher: arXiv
+      abstract: "This is a course about Ethics in Mathematics. That is, about the\
+        \ ethical issues that arise in mathematics itself, in mathematical work, and\
+        \ in the actions of mathematicians, broadly interpreted to cover all mathematically-powered\
+        \ technologies.\n This is a novel course. Traditionally, ethics has seldom\
+        \ been considered by, let alone taught within, the mathematics discipline.\
+        \ This course seeks to change that, by bringing to light the specific ethical\
+        \ issues relevant to mathematics, in a way that is clear and understandable\
+        \ to mathematicians.\n This course is written by mathematicians, for mathematicians,\
+        \ and about mathematicians. It presents new and original material, in the\
+        \ form of case studies covering harmful and unethical behaviour, analysis\
+        \ of the causal chain of events leading to such harm, and examination of the\
+        \ surrounding processes that drive such actions. All this is fully cited,\
+        \ and supported with interactive activities to aid learning. It develops much\
+        \ of the foundational theory of ethics in mathematics: what can go wrong,\
+        \ why it goes wrong, and how to address it. Students and practitioners alike\
+        \ take away an understanding of the context of their mathematical work, and\
+        \ how to change their actions to ensure more appropriate and useful outputs.\n\
+        \ In contrast to more traditional philosophy teaching, this course does not\
+        \ delve into the depths of ethical theory. Rather, it presents a practical,\
+        \ hands-on, pragmatic approach to ethics in mathematics, treating it as a\
+        \ branch of applied ethics. It uncovers the very particular ethical issues\
+        \ that arise from mathematical technologies, as well as show how general principles\
+        \ from ethics and responsible development apply even to mathematical work.\
+        \ As such, this makes it highly relevant to adjacent areas such as computer\
+        \ science, physics, engineering, and any other numerate discipline."
+  all_post_uris:
+  - at://did:plc:tqd5nxeev5uh47nfjrpxhcci/app.bsky.feed.post/3n3rd2dog4k2w
+- post_uri: at://did:plc:ragtjsm2j2vknwkz3zp4oxrd/app.bsky.feed.post/3n3plosflr324
+  thread_root_uri: at://did:plc:ragtjsm2j2vknwkz3zp4oxrd/app.bsky.feed.post/3n3plosflr324
+  post_url: https://bsky.app/profile/did:plc:ragtjsm2j2vknwkz3zp4oxrd/post/3n3plosflr324
+  post_date: '2026-12-02T20:23:12.908Z'
+  liked_at: '2026-12-03T06:46:17.217497+00:00'
+  author_handle: pfrazee.com
+  author_did: did:plc:ragtjsm2j2vknwkz3zp4oxrd
+  post_text: words.filippo.io/nsa-advisory/ Here's what I was looking for, and I'll
+    let you read it for yourselves. I trust @filippo.abyssdomain.expert's expertise
+    on this
+  links:
+  - url: https://words.filippo.io/nsa-advisory/
+    source: card
+    card_title: What to Make of the NSA Advisory
+    card_description: Reading between the lines of today's NSA advisory, that implies
+      256-bit elliptic curves are likely broken or significantly weaker than we thought.
+    citoid:
+      raw:
+        key: KUM6VB5W
+        version: 0
+        itemType: webpage
+        creators: []
+        tags: []
+        date: '2026-12-02'
+        url: https://words.filippo.io/nsa-advisory/
+        title: What to Make of the NSA Advisory
+        abstractNote: Reading between the lines of today's NSA advisory, that implies
+          256-bit elliptic curves are likely broken or significantly weaker than we
+          thought.
+        language: en
+        accessDate: '2026-12-04'
+        websiteTitle: words.filippo.io
+      title: What to Make of the NSA Advisory
+      date: '2026-12-02'
+      item_type: webpage
+      abstract: Reading between the lines of today's NSA advisory, that implies 256-bit
+        elliptic curves are likely broken or significantly weaker than we thought.
+  all_post_uris:
+  - at://did:plc:ragtjsm2j2vknwkz3zp4oxrd/app.bsky.feed.post/3n3plosflr324
 - post_uri: at://did:plc:qjpvbyzdwaegs5wxqjckevvr/app.bsky.feed.post/3n3pnray5542s
   thread_root_uri: at://did:plc:qjpvbyzdwaegs5wxqjckevvr/app.bsky.feed.post/3n3pnray5542s
   post_url: https://bsky.app/profile/did:plc:qjpvbyzdwaegs5wxqjckevvr/post/3n3pnray5542s
