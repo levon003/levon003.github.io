@@ -1,6 +1,6 @@
-entries_with_links: 2693
-total_links: 3284
-unique_domains: 1079
+entries_with_links: 2696
+total_links: 3287
+unique_domains: 1080
 top_domains:
 - domain: arxiv.org
   count: 256
@@ -19,19 +19,19 @@ top_domains:
 - domain: huggingface.co
   count: 53
 - domain: nytimes.com
-  count: 44
-- domain: youtube.com
-  count: 42
+  count: 45
+- domain: youtu.be
+  count: 43
 top_accounts:
 - handle: davidcrespo.bsky.social
   did: did:plc:ctphcgyhnllfluywokibtrgb
-  count: 79
+  count: 80
 - handle: simonwillison.net
   did: did:plc:kft6lu4trxowqmter2b6vg6z
   count: 75
 - handle: emollick.bsky.social
   did: did:plc:flxq4uyjfotciovpw3x3fxnu
-  count: 42
+  count: 43
 - handle: gracekind.net
   did: did:plc:p572wxnsuoogcrhlfrlizlrb
   count: 41

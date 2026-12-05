@@ -1,3 +1,168 @@
+- post_uri: at://did:plc:vszw3ess46odfhnzdsy4huae/app.bsky.feed.post/3n3qd52fn4k2q
+  thread_root_uri: at://did:plc:vszw3ess46odfhnzdsy4huae/app.bsky.feed.post/3n3qccdcf3s2q
+  post_url: https://bsky.app/profile/did:plc:vszw3ess46odfhnzdsy4huae/post/3n3qd52fn4k2q
+  post_date: '2026-12-03T03:22:47.123Z'
+  liked_at: '2026-12-05T07:04:10.698866+00:00'
+  author_handle: segyges.bsky.social
+  author_did: did:plc:vszw3ess46odfhnzdsy4huae
+  post_text: www.paradigm.xyz/research/com... quiz link
+  links:
+  - url: https://www.paradigm.xyz/research/compass/
+    source: card
+    card_title: AI Compass | Paradigm
+    card_description: Eighteen questions about AI’s impact and development. Where
+      do you land?
+    citoid:
+      raw:
+        key: ZB47PP94
+        version: 0
+        itemType: webpage
+        creators: []
+        tags: []
+        title: AI Compass
+        websiteTitle: Paradigm
+        url: https://www.paradigm.xyz/research/compass/
+        abstractNote: Eighteen questions about AI’s impact and development. Where
+          do you land?
+        language: en
+        accessDate: '2026-12-05'
+      title: AI Compass
+      item_type: webpage
+      abstract: Eighteen questions about AI’s impact and development. Where do you
+        land?
+  all_post_uris:
+  - at://did:plc:vszw3ess46odfhnzdsy4huae/app.bsky.feed.post/3n3qd52fn4k2q
+- post_uri: at://did:plc:allu5vs3gnm2wm7jzf4rad3r/app.bsky.feed.post/3n3v227vlu226
+  thread_root_uri: at://did:plc:allu5vs3gnm2wm7jzf4rad3r/app.bsky.feed.post/3n3v227vlu226
+  post_url: https://bsky.app/profile/did:plc:allu5vs3gnm2wm7jzf4rad3r/post/3n3v227vlu226
+  post_date: '2026-12-05T00:23:27.237Z'
+  liked_at: '2026-12-05T04:38:14.576929+00:00'
+  author_handle: eriskii.net
+  author_did: did:plc:allu5vs3gnm2wm7jzf4rad3r
+  post_text: '!'
+  links: []
+  all_post_uris:
+  - at://did:plc:allu5vs3gnm2wm7jzf4rad3r/app.bsky.feed.post/3n3v227vlu226
+- post_uri: at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3n3ujdzpxdc2d
+  thread_root_uri: at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3n3ujdzpxdc2d
+  post_url: https://bsky.app/profile/did:plc:flxq4uyjfotciovpw3x3fxnu/post/3n3ujdzpxdc2d
+  post_date: '2026-12-04T19:24:42.698Z'
+  liked_at: '2026-12-05T00:52:04.066993+00:00'
+  author_handle: emollick.bsky.social
+  author_did: did:plc:flxq4uyjfotciovpw3x3fxnu
+  post_text: 'Pretty wow: I asked Fable 5.2 "I want an epic that takes humanity through
+    all of deep time, from our origins to the end of the universe, with entropy as
+    a theme. Include feats of cosmic engineering, everything should draw from academic
+    papers. Only use code, no image generators."'
+  links:
+  - url: https://youtu.be/cS8JowFCGBk
+    source: thread
+    card_title: Against the Cold
+    card_description: YouTube video by Ethan Mollick
+    citoid:
+      raw:
+        key: YJCWPXH2
+        version: 0
+        itemType: videoRecording
+        creators:
+        - name: Ethan Mollick
+          creatorType: author
+        tags: []
+        title: Against the Cold
+        url: https://www.youtube.com/watch?v=cS8JowFCGBk
+        runningTime: '8:2'
+        date: '2026-12-04'
+        abstractNote: 'Created with Fable 5.2, narration by ElevenLabsSources used
+          by the AI:The start, and the icePlanck Collaboration 2020, Astronomy & Astrophysics
+          641, A6: http...'
+        libraryCatalog: YouTube
+        accessDate: '2026-12-05'
+      title: Against the Cold
+      date: '2026-12-04'
+      item_type: videoRecording
+      abstract: 'Created with Fable 5.2, narration by ElevenLabsSources used by the
+        AI:The start, and the icePlanck Collaboration 2020, Astronomy & Astrophysics
+        641, A6: http...'
+  all_post_uris:
+  - at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3n3ujdzpxdc2d
+- post_uri: at://did:plc:ix2f3msunwk55l5hme3q5swq/app.bsky.feed.post/3n3ucm6hm6c2v
+  thread_root_uri: at://did:plc:ix2f3msunwk55l5hme3q5swq/app.bsky.feed.post/3n3ucm6hm6c2v
+  post_url: https://bsky.app/profile/did:plc:ix2f3msunwk55l5hme3q5swq/post/3n3ucm6hm6c2v
+  post_date: '2026-12-04T17:23:59.910Z'
+  liked_at: '2026-12-05T00:34:36.047816+00:00'
+  author_handle: ash243x.net
+  author_did: did:plc:ix2f3msunwk55l5hme3q5swq
+  post_text: wtf kind of homicidal road design is this tho? i'm actually on the car's
+    side here and willing to bet tons of human drivers have been confused by this
+    intersection as well.
+  links: []
+  all_post_uris:
+  - at://did:plc:ix2f3msunwk55l5hme3q5swq/app.bsky.feed.post/3n3ucm6hm6c2v
+- post_uri: at://did:plc:lvwodiqbcwtvas6n4nfpkokt/app.bsky.feed.post/3n3typnhkjc2q
+  thread_root_uri: at://did:plc:lvwodiqbcwtvas6n4nfpkokt/app.bsky.feed.post/3n3tyn6afjc2q
+  post_url: https://bsky.app/profile/did:plc:lvwodiqbcwtvas6n4nfpkokt/post/3n3typnhkjc2q
+  post_date: '2026-12-04T14:26:58.881Z'
+  liked_at: '2026-12-04T18:49:04.144847+00:00'
+  author_handle: surcomplicated.bsky.social
+  author_did: did:plc:lvwodiqbcwtvas6n4nfpkokt
+  post_text: The amount of ppl on this site who hate on common goods like they're
+    reactionaries in rural Idaho or something the moment someone says "the AI can
+    hypothetically benefit from this"...it's just disgusting.
+  links: []
+  all_post_uris:
+  - at://did:plc:lvwodiqbcwtvas6n4nfpkokt/app.bsky.feed.post/3n3typnhkjc2q
+- post_uri: at://did:plc:zo4loyx2rtmfw5az6aigi65o/app.bsky.feed.post/3n3sqthix522e
+  thread_root_uri: at://did:plc:zo4loyx2rtmfw5az6aigi65o/app.bsky.feed.post/3n3sqthix522e
+  post_url: https://bsky.app/profile/did:plc:zo4loyx2rtmfw5az6aigi65o/post/3n3sqthix522e
+  post_date: '2026-12-04T02:33:17.174Z'
+  liked_at: '2026-12-04T15:45:54.313844+00:00'
+  author_handle: sarahtaber.bsky.social
+  author_did: did:plc:zo4loyx2rtmfw5az6aigi65o
+  post_text: plantlers
+  links: []
+  all_post_uris:
+  - at://did:plc:zo4loyx2rtmfw5az6aigi65o/app.bsky.feed.post/3n3sqthix522e
+- post_uri: at://did:plc:ctphcgyhnllfluywokibtrgb/app.bsky.feed.post/3n3tw6uqohs2s
+  thread_root_uri: at://did:plc:ctphcgyhnllfluywokibtrgb/app.bsky.feed.post/3n3tw6uqohs2s
+  post_url: https://bsky.app/profile/did:plc:ctphcgyhnllfluywokibtrgb/post/3n3tw6uqohs2s
+  post_date: '2026-12-04T13:41:48.611Z'
+  liked_at: '2026-12-04T15:45:17.075772+00:00'
+  author_handle: davidcrespo.bsky.social
+  author_did: did:plc:ctphcgyhnllfluywokibtrgb
+  post_text: don’t want to jump the gun on a couple of days of data, but it seems
+    like this is a trivial solution to one of life’s most annoying and persistent
+    problems? wtf?
+  links:
+  - url: https://www.nytimes.com/wirecutter/reviews/best-sunrise-alarm-clock/
+    source: card
+    card_title: The Best Sunrise Alarm Clocks
+    card_description: We’ve tested sunrise alarm clocks since 2018 to find those with
+      bright lights, soothing dawn and dusk simulations, and sleek designs.
+    citoid:
+      raw:
+        key: CEDZN2AJ
+        version: 0
+        itemType: newspaperArticle
+        creators: []
+        tags: []
+        title: The Best Sunrise Alarm Clocks
+        publicationTitle: The New York Times
+        url: https://www.nytimes.com/wirecutter/reviews/best-sunrise-alarm-clock/
+        abstractNote: We’ve tested sunrise alarm clocks since 2018 to find those with
+          bright lights, soothing dawn and dusk simulations, and sleek designs.
+        date: '2026-11-23'
+        language: en-US
+        libraryCatalog: NYTimes.com
+        accessDate: '2026-12-05'
+        ISSN: 0362-4331
+      title: The Best Sunrise Alarm Clocks
+      date: '2026-11-23'
+      item_type: newspaperArticle
+      publisher: The New York Times
+      abstract: We’ve tested sunrise alarm clocks since 2018 to find those with bright
+        lights, soothing dawn and dusk simulations, and sleek designs.
+  all_post_uris:
+  - at://did:plc:ctphcgyhnllfluywokibtrgb/app.bsky.feed.post/3n3tw6uqohs2s
 - post_uri: at://did:plc:ctphcgyhnllfluywokibtrgb/app.bsky.feed.post/3n3sw2umsk22r
   thread_root_uri: at://did:plc:ctphcgyhnllfluywokibtrgb/app.bsky.feed.post/3n3sw2umsk22r
   post_url: https://bsky.app/profile/did:plc:ctphcgyhnllfluywokibtrgb/post/3n3sw2umsk22r
