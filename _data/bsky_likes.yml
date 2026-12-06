@@ -1,3 +1,296 @@
+- post_uri: at://did:plc:ssxnmhdtz6le6nxu7jfhglz6/app.bsky.feed.post/3n3rkub5wwc2x
+  thread_root_uri: at://did:plc:ssxnmhdtz6le6nxu7jfhglz6/app.bsky.feed.post/3n3rkub5wwc2x
+  post_url: https://bsky.app/profile/did:plc:ssxnmhdtz6le6nxu7jfhglz6/post/3n3rkub5wwc2x
+  post_date: '2026-12-03T15:13:41.892Z'
+  liked_at: '2026-12-05T23:19:24.300214+00:00'
+  author_handle: clapifyoulikeme.favrd.social
+  author_did: did:plc:ssxnmhdtz6le6nxu7jfhglz6
+  post_text: Nobody is doing it like Thee Cut, what a gift to the discourse this article
+    will be
+  links:
+  - url: https://www.thecut.com/article/sides-gay-sex.html?view_token=eyJhbGciOiJIUzI1NiJ9.eyJpZCI6IklpYW5jZHVjZHkiLCJwIjoiL2FydGljbGUvc2lkZXMtZ2F5LXNleC5odG1sIiwiZXhwIjoxNzk3NTIwMzQwLCJpYXQiOjE3OTYzMTA3NDB9.esmmNaPdg7ZGFbM8vhxeXS3R6FuRM-0UjD7-9fT_Kao
+    source: card
+    card_title: They’re Not Tops. They’re Not Bottoms. They’re Sides.
+    card_description: Some gay men are abstaining from anal sex. Do they have something
+      to teach the rest of us?
+    citoid:
+      raw:
+        key: YIJL8K3Q
+        version: 0
+        itemType: webpage
+        creators:
+        - firstName: Steven
+          lastName: Phillips-Horst
+          creatorType: author
+        tags: []
+        title: They’re Not Tops. They’re Not Bottoms. They’re Sides.
+        websiteTitle: The Cut
+        date: '2026-12-03'
+        url: https://www.thecut.com/article/sides-gay-sex.html
+        abstractNote: Some gay men are abstaining from anal sex. Do they have something
+          to teach the rest of us?
+        language: en
+        accessDate: '2026-12-06'
+      title: They’re Not Tops. They’re Not Bottoms. They’re Sides.
+      authors:
+      - last: Phillips-Horst
+        first: Steven
+      date: '2026-12-03'
+      item_type: webpage
+      abstract: Some gay men are abstaining from anal sex. Do they have something
+        to teach the rest of us?
+  all_post_uris:
+  - at://did:plc:ssxnmhdtz6le6nxu7jfhglz6/app.bsky.feed.post/3n3rkub5wwc2x
+- post_uri: at://did:plc:ywlagohauh5cgwmspgnrpd2o/app.bsky.feed.post/3n3tupbt4tk2m
+  thread_root_uri: at://did:plc:ywlagohauh5cgwmspgnrpd2o/app.bsky.feed.post/3n3tupbt4tk2m
+  post_url: https://bsky.app/profile/did:plc:ywlagohauh5cgwmspgnrpd2o/post/3n3tupbt4tk2m
+  post_date: '2026-12-04T13:15:11.707Z'
+  liked_at: '2026-12-05T23:11:04.802985+00:00'
+  author_handle: brendanbartanen.bsky.social
+  author_did: did:plc:ywlagohauh5cgwmspgnrpd2o
+  post_text: 'Claude and I (mostly Claude) did some qualitative coding to make sense
+    of the "AI on Bluesky" landmine I stepped on a couple weeks ago. How many many
+    times was asbestos mentioned? You''ll have to click to find out!
+
+
+    brendanbartanen.substack.com/p/what-i-lea...'
+  links:
+  - url: https://brendanbartanen.substack.com/p/what-i-learned-arguing-about-ai-on
+    source: card
+    card_title: What I learned arguing about AI on Bluesky
+    card_description: Claude and I do a content analysis
+    citoid:
+      raw:
+        key: JKLTSMD3
+        version: 0
+        itemType: blogPost
+        creators:
+        - firstName: Brendan
+          lastName: Bartanen
+          creatorType: author
+        tags: []
+        title: What I learned arguing about AI on Bluesky
+        abstractNote: Claude and I do a content analysis
+        date: '2026-12-04'
+        blogTitle: Education professor FAFOs with AI
+        url: https://brendanbartanen.substack.com/p/what-i-learned-arguing-about-ai-on
+        websiteType: Substack newsletter
+        accessDate: '2026-12-06'
+      title: What I learned arguing about AI on Bluesky
+      authors:
+      - last: Bartanen
+        first: Brendan
+      date: '2026-12-04'
+      item_type: blogPost
+      publisher: Education professor FAFOs with AI
+      abstract: Claude and I do a content analysis
+  all_post_uris:
+  - at://did:plc:ywlagohauh5cgwmspgnrpd2o/app.bsky.feed.post/3n3tupbt4tk2m
+- post_uri: at://did:plc:pv6dad2uw2cit2fffq5jly34/app.bsky.feed.post/3n3tj2gklnk25
+  thread_root_uri: at://did:plc:pv6dad2uw2cit2fffq5jly34/app.bsky.feed.post/3n3tj2gklnk25
+  post_url: https://bsky.app/profile/did:plc:pv6dad2uw2cit2fffq5jly34/post/3n3tj2gklnk25
+  post_date: '2026-12-04T09:46:40.867Z'
+  liked_at: '2026-12-05T23:08:00.962084+00:00'
+  author_handle: ethanrosenthal.com
+  author_did: did:plc:pv6dad2uw2cit2fffq5jly34
+  post_text: 'tdhopper.com/blog/how-im-...
+
+
+    Tim’s post makes me think I should (finally?) start doing personal agent-y things'
+  links:
+  - url: https://tdhopper.com/blog/how-im-using-ai-at-the-end-of-2026/
+    source: card
+    card_title: How I'm Using AI at the End of 2026
+    card_description: How I'm using AI for everyday tasks, from personal agents and
+      voice mode to coding, 3D modeling, and transcription.
+    citoid:
+      raw:
+        key: Y4W5KQVX
+        version: 0
+        itemType: webpage
+        creators: []
+        tags: []
+        title: How I'm Using AI at the End of 2026
+        date: '2026-12-02'
+        url: https://tdhopper.com/blog/how-im-using-ai-at-the-end-of-2026/
+        abstractNote: How I'm using AI for everyday tasks, from personal agents and
+          voice mode to coding, 3D modeling, and transcription.
+        language: en-us
+        accessDate: '2026-12-06'
+        websiteTitle: tdhopper.com
+      title: How I'm Using AI at the End of 2026
+      date: '2026-12-02'
+      item_type: webpage
+      abstract: How I'm using AI for everyday tasks, from personal agents and voice
+        mode to coding, 3D modeling, and transcription.
+  all_post_uris:
+  - at://did:plc:pv6dad2uw2cit2fffq5jly34/app.bsky.feed.post/3n3tj2gklnk25
+- post_uri: at://did:plc:ygzrpn6mqpibaf6rowkd3uh6/app.bsky.feed.post/3n3t7tbygds2z
+  thread_root_uri: at://did:plc:ygzrpn6mqpibaf6rowkd3uh6/app.bsky.feed.post/3n3t7tbygds2z
+  post_url: https://bsky.app/profile/did:plc:ygzrpn6mqpibaf6rowkd3uh6/post/3n3t7tbygds2z
+  post_date: '2026-12-04T07:01:37.523Z'
+  liked_at: '2026-12-05T23:05:40.976117+00:00'
+  author_handle: ocramz.bsky.social
+  author_did: did:plc:ygzrpn6mqpibaf6rowkd3uh6
+  post_text: blog.dottxt.ai/your-open-mo...
+  links:
+  - url: https://blog.dottxt.ai/your-open-model-isnt-bad-at-tool-calling.html
+    source: card
+    card_title: Your open model isn't bad at tool calling
+    card_description: ''
+    citoid:
+      raw:
+        key: 8DWLPD4Q
+        version: 0
+        itemType: webpage
+        url: https://blog.dottxt.ai/your-open-model-isnt-bad-at-tool-calling.html
+        title: Your open model isn't bad at tool calling
+        accessDate: '2026-12-06'
+        websiteTitle: blog.dottxt.ai
+      title: Your open model isn't bad at tool calling
+      item_type: webpage
+  all_post_uris:
+  - at://did:plc:ygzrpn6mqpibaf6rowkd3uh6/app.bsky.feed.post/3n3t7tbygds2z
+- post_uri: at://did:plc:6wpkkitfdkgthatfvspcfmjo/app.bsky.feed.post/3n3xcr34rx22k
+  thread_root_uri: at://did:plc:6wpkkitfdkgthatfvspcfmjo/app.bsky.feed.post/3n3xcr34rx22k
+  post_url: https://bsky.app/profile/did:plc:6wpkkitfdkgthatfvspcfmjo/post/3n3xcr34rx22k
+  post_date: '2026-12-05T22:04:43.397Z'
+  liked_at: '2026-12-05T22:53:51.471983+00:00'
+  author_handle: dril.bsky.social
+  author_did: did:plc:6wpkkitfdkgthatfvspcfmjo
+  post_text: i hate when a svelte,, possibly Asian-looking woman hits me up to talk
+    about government contracts but only ends up trying to use me for Sex
+  links: []
+  all_post_uris:
+  - at://did:plc:6wpkkitfdkgthatfvspcfmjo/app.bsky.feed.post/3n3xcr34rx22k
+- post_uri: at://did:plc:5hhbgkktcpofpw4ovz6kjjau/app.bsky.feed.post/3n3x76c74sc2h
+  thread_root_uri: at://did:plc:5hhbgkktcpofpw4ovz6kjjau/app.bsky.feed.post/3n3x76c74sc2h
+  post_url: https://bsky.app/profile/did:plc:5hhbgkktcpofpw4ovz6kjjau/post/3n3x76c74sc2h
+  post_date: '2026-12-05T21:00:32.053Z'
+  liked_at: '2026-12-05T22:30:54.785084+00:00'
+  author_handle: jdp.extropian.net
+  author_did: did:plc:5hhbgkktcpofpw4ovz6kjjau
+  post_text: I think the real issue here is that AI has made a ton of things that
+    used to be expensive cheap, which is great so long as you're not collecting rents
+    on those things or making them as your trade. But, it has also made things that
+    used to be costly signals of quality cheap, creat
+  links: []
+  all_post_uris:
+  - at://did:plc:5hhbgkktcpofpw4ovz6kjjau/app.bsky.feed.post/3n3x76c74sc2h
+- post_uri: at://did:plc:iq6aw4tscf5n5oplggiyjfyl/app.bsky.feed.post/3n3wbhqt3ak23
+  thread_root_uri: at://did:plc:iq6aw4tscf5n5oplggiyjfyl/app.bsky.feed.post/3n3wbhqt3ak23
+  post_url: https://bsky.app/profile/did:plc:iq6aw4tscf5n5oplggiyjfyl/post/3n3wbhqt3ak23
+  post_date: '2026-12-05T12:08:57.122Z'
+  liked_at: '2026-12-05T22:25:00.011205+00:00'
+  author_handle: lastpositivist.bsky.social
+  author_did: did:plc:iq6aw4tscf5n5oplggiyjfyl
+  post_text: Apparently Khruschev told Nixon "If the people believe there’s an imaginary
+    river out there, you don’t tell them there’s no river. You build an imaginary
+    bridge over the imaginary river.” - I think this means that technically Glonzo
+    is Soviet propaganda.
+  links: []
+  all_post_uris:
+  - at://did:plc:iq6aw4tscf5n5oplggiyjfyl/app.bsky.feed.post/3n3wbhqt3ak23
+- post_uri: at://did:plc:dkcavtknfo4y6qwg6as5fow4/app.bsky.feed.post/3n3wzcmxrdc2f
+  thread_root_uri: at://did:plc:dkcavtknfo4y6qwg6as5fow4/app.bsky.feed.post/3n3wzcmxrdc2f
+  post_url: https://bsky.app/profile/did:plc:dkcavtknfo4y6qwg6as5fow4/post/3n3wzcmxrdc2f
+  post_date: '2026-12-05T19:15:35.111Z'
+  liked_at: '2026-12-05T22:24:22.004135+00:00'
+  author_handle: werrrp.bsky.social
+  author_did: did:plc:dkcavtknfo4y6qwg6as5fow4
+  post_text: 'bluesky leftists: "AI is the face of gentrification, fascism, and colonialism"
+
+
+    the taqueria down the street:'
+  links: []
+  all_post_uris:
+  - at://did:plc:dkcavtknfo4y6qwg6as5fow4/app.bsky.feed.post/3n3wzcmxrdc2f
+- post_uri: at://did:plc:cwfz4s5meqvl32lkqykcckgt/app.bsky.feed.post/3n3u7uxik322d
+  thread_root_uri: at://did:plc:cwfz4s5meqvl32lkqykcckgt/app.bsky.feed.post/3n3u7uxik322d
+  post_url: https://bsky.app/profile/did:plc:cwfz4s5meqvl32lkqykcckgt/post/3n3u7uxik322d
+  post_date: '2026-12-04T16:35:13.363Z'
+  liked_at: '2026-12-05T22:23:47.167137+00:00'
+  author_handle: statmodeling.bsky.social
+  author_did: did:plc:cwfz4s5meqvl32lkqykcckgt
+  post_text: '13 aspects of “the war on science”
+
+    statmodeling.stat.columbia.edu/2026/12/04/t...'
+  links:
+  - url: https://statmodeling.stat.columbia.edu/2026/12/04/the-war-on-science/
+    source: card
+    card_title: 13 aspects of “the war on science” | Statistical Modeling, Causal
+      Inference, and Social Science
+    card_description: I’ll get to the 13 in a bit.  First some background.
+    citoid:
+      raw:
+        key: CP8QZA7A
+        version: 0
+        itemType: webpage
+        url: https://statmodeling.stat.columbia.edu/2026/12/04/the-war-on-science/
+        title: 13 aspects of “the war on science” | Statistical Modeling, Causal Inference,
+          and Social Science
+        accessDate: '2026-12-06'
+        websiteTitle: statmodeling.stat.columbia.edu
+      title: 13 aspects of “the war on science” | Statistical Modeling, Causal Inference,
+        and Social Science
+      item_type: webpage
+  all_post_uris:
+  - at://did:plc:cwfz4s5meqvl32lkqykcckgt/app.bsky.feed.post/3n3u7uxik322d
+- post_uri: at://did:plc:2p7a3z4uzfpoepv3aa36ykjq/app.bsky.feed.post/3n3wobhkjuk22
+  thread_root_uri: at://did:plc:2p7a3z4uzfpoepv3aa36ykjq/app.bsky.feed.post/3n3wobhkjuk22
+  post_url: https://bsky.app/profile/did:plc:2p7a3z4uzfpoepv3aa36ykjq/post/3n3wobhkjuk22
+  post_date: '2026-12-05T15:58:04.721Z'
+  liked_at: '2026-12-05T18:52:41.184962+00:00'
+  author_handle: sneptech.bsky.social
+  author_did: did:plc:2p7a3z4uzfpoepv3aa36ykjq
+  post_text: ''
+  links: []
+  all_post_uris:
+  - at://did:plc:2p7a3z4uzfpoepv3aa36ykjq/app.bsky.feed.post/3n3wobhkjuk22
+- post_uri: at://did:plc:3oa4mg3wagmts77lz3hbx2lb/app.bsky.feed.post/3n3wnj7fxec2a
+  thread_root_uri: at://did:plc:hhfck2jb66b6n5g7dmmouvuk/app.bsky.feed.post/3n3we5qj3r22u
+  post_url: https://bsky.app/profile/did:plc:3oa4mg3wagmts77lz3hbx2lb/post/3n3wnj7fxec2a
+  post_date: '2026-12-05T15:44:30.877Z'
+  liked_at: '2026-12-05T18:18:57.071096+00:00'
+  author_handle: randyau.com
+  author_did: did:plc:3oa4mg3wagmts77lz3hbx2lb
+  post_text: I don't really disagree (and will probably reference this at some point).
+    Tho I'd add that in industry where we can be epistemically sloppy my peers often
+    use genai to write the "embed+cluster+label" code to do scaled "theme extraction-esque"
+    work which has clear issues but is -d
+  links:
+  - url: https://meresophistry.substack.com/p/six-misunderstandings-about-qualitative
+    source: thread
+    card_title: Six misunderstandings about qualitative analysis in an era of GenAI
+    card_description: 'Note: there may be typos in this.'
+    citoid:
+      raw:
+        key: HWIIF9CQ
+        version: 0
+        itemType: blogPost
+        creators:
+        - firstName: John R.
+          lastName: Gallagher
+          creatorType: author
+        tags: []
+        title: Six misunderstandings about qualitative analysis in an era of GenAI
+        abstractNote: 'Note: there may be typos in this.'
+        date: '2026-05-02'
+        blogTitle: John Gallagher’s Technology Newsletter
+        url: https://meresophistry.substack.com/p/six-misunderstandings-about-qualitative
+        websiteType: Substack newsletter
+        accessDate: '2026-12-06'
+      title: Six misunderstandings about qualitative analysis in an era of GenAI
+      authors:
+      - last: Gallagher
+        first: John R.
+      date: '2026-05-02'
+      item_type: blogPost
+      publisher: John Gallagher’s Technology Newsletter
+      abstract: 'Note: there may be typos in this.'
+  all_post_uris:
+  - at://did:plc:3oa4mg3wagmts77lz3hbx2lb/app.bsky.feed.post/3n3wnj7fxec2a
+  - at://did:plc:hhfck2jb66b6n5g7dmmouvuk/app.bsky.feed.post/3n3we5qj3r22u
 - post_uri: at://did:plc:vszw3ess46odfhnzdsy4huae/app.bsky.feed.post/3n3qd52fn4k2q
   thread_root_uri: at://did:plc:vszw3ess46odfhnzdsy4huae/app.bsky.feed.post/3n3qccdcf3s2q
   post_url: https://bsky.app/profile/did:plc:vszw3ess46odfhnzdsy4huae/post/3n3qd52fn4k2q
