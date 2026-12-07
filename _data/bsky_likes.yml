@@ -1,3 +1,623 @@
+- post_uri: at://did:plc:2rrp7amblhg3xoly5n5huiqv/app.bsky.feed.post/3n42767zswc24
+  thread_root_uri: at://did:plc:2rrp7amblhg3xoly5n5huiqv/app.bsky.feed.post/3n42767zswc24
+  post_url: https://bsky.app/profile/did:plc:2rrp7amblhg3xoly5n5huiqv/post/3n42767zswc24
+  post_date: '2026-12-07T01:38:28.997Z'
+  liked_at: '2026-12-07T15:52:33.438587+00:00'
+  author_handle: donmoyn.bsky.social
+  author_did: did:plc:2rrp7amblhg3xoly5n5huiqv
+  post_text: 'This feels like a pretty big behavioral dagger in the heart of the free
+    speech claim that good speech defeats bad speech.
+
+    www.nature.com/articles/s41...'
+  links:
+  - url: https://www.nature.com/articles/s41562-026-02644-9
+    source: card
+    card_title: Exposure matters more than persuasiveness for digital mass persuasion
+      - Nature Human Behaviour
+    card_description: The persuasive impact of digital media content depends both
+      on its persuasiveness per person and on how many people are exposed to it, and
+      there is greater variability in exposure than persuasiveness ...
+    citoid:
+      raw:
+        key: 5NKHVNXK
+        version: 0
+        itemType: journalArticle
+        creators:
+        - firstName: Ben M.
+          lastName: Tappin
+          creatorType: author
+        tags:
+        - tag: Human behaviour
+          type: 1
+        - tag: Science
+          type: 1
+        - tag: technology and society
+          type: 1
+        title: Exposure matters more than persuasiveness for digital mass persuasion
+        publicationTitle: Nature Human Behaviour
+        rights: 2026 Springer Nature Limited
+        pages: 1–3
+        publisher: Nature Publishing Group
+        date: '2026-11-26'
+        DOI: 10.1038/s41562-026-02644-9
+        ISSN: 2397-3374
+        url: https://www.nature.com/articles/s41562-026-02644-9
+        abstractNote: The persuasive impact of digital media content depends both
+          on its persuasiveness per person and on how many people are exposed to it,
+          and there is greater variability in exposure than persuasiveness across
+          content. Together, these facts suggest exposure matters more than persuasiveness
+          for digital mass persuasion.
+        language: en
+        journalAbbreviation: Nat Hum Behav
+        libraryCatalog: www.nature.com
+        accessDate: '2026-12-07'
+      title: Exposure matters more than persuasiveness for digital mass persuasion
+      authors:
+      - last: Tappin
+        first: Ben M.
+      date: '2026-11-26'
+      item_type: journalArticle
+      doi: 10.1038/s41562-026-02644-9
+      publisher: Nature Human Behaviour
+      abstract: The persuasive impact of digital media content depends both on its
+        persuasiveness per person and on how many people are exposed to it, and there
+        is greater variability in exposure than persuasiveness across content. Together,
+        these facts suggest exposure matters more than persuasiveness for digital
+        mass persuasion.
+  all_post_uris:
+  - at://did:plc:2rrp7amblhg3xoly5n5huiqv/app.bsky.feed.post/3n42767zswc24
+- post_uri: at://did:plc:yxdspbpbzu6k26jh3dmmzm7c/app.bsky.feed.post/3n43gn5bcc22b
+  thread_root_uri: at://did:plc:yxdspbpbzu6k26jh3dmmzm7c/app.bsky.feed.post/3n43gn5bcc22b
+  post_url: https://bsky.app/profile/did:plc:yxdspbpbzu6k26jh3dmmzm7c/post/3n43gn5bcc22b
+  post_date: '2026-12-07T13:24:45.344Z'
+  liked_at: '2026-12-07T15:26:37.124436+00:00'
+  author_handle: dandekadt.bsky.social
+  author_did: did:plc:yxdspbpbzu6k26jh3dmmzm7c
+  post_text: "The 'problem' is not that we overemphasize identification. \n\nIt is\
+    \ that we pretend causal inference ('natural experiments') is naturally attached\
+    \ to deductive theories. I love Mostly Harmless, but this is partly its doing.\n\
+    \nWe should do observational causal inference ab/inductive"
+  links: []
+  all_post_uris:
+  - at://did:plc:yxdspbpbzu6k26jh3dmmzm7c/app.bsky.feed.post/3n43gn5bcc22b
+- post_uri: at://did:plc:rkvj7ydtcp2zbnkfu7pqfjv4/app.bsky.feed.post/3n42zunqqvc23
+  thread_root_uri: at://did:plc:rkvj7ydtcp2zbnkfu7pqfjv4/app.bsky.feed.post/3n42zunqqvc23
+  post_url: https://bsky.app/profile/did:plc:rkvj7ydtcp2zbnkfu7pqfjv4/post/3n42zunqqvc23
+  post_date: '2026-12-07T09:36:18.865Z'
+  liked_at: '2026-12-07T15:25:22.998495+00:00'
+  author_handle: benansell.bsky.social
+  author_did: did:plc:rkvj7ydtcp2zbnkfu7pqfjv4
+  post_text: 'New Substack post from me: Performing the Social Sciences. What the
+    latest data debate - the Giorcelli retraction - tells us about modern academia.
+    It''s all performance. 🧵 1/n'
+  links:
+  - url: https://benansell.substack.com/p/simulating-the-social-sciences
+    source: card
+    card_title: Performing the Social Sciences
+    card_description: What the latest data debate tells us about modern academia
+    citoid:
+      raw:
+        key: XIXCMR8J
+        version: 0
+        itemType: blogPost
+        creators:
+        - firstName: Ben
+          lastName: Ansell
+          creatorType: author
+        tags: []
+        title: Performing the Social Sciences
+        abstractNote: What the latest data debate tells us about modern academia
+        date: '2026-12-07'
+        blogTitle: Political Calculus
+        url: https://benansell.substack.com/p/simulating-the-social-sciences
+        websiteType: Substack newsletter
+        accessDate: '2026-12-07'
+      title: Performing the Social Sciences
+      authors:
+      - last: Ansell
+        first: Ben
+      date: '2026-12-07'
+      item_type: blogPost
+      publisher: Political Calculus
+      abstract: What the latest data debate tells us about modern academia
+  all_post_uris:
+  - at://did:plc:rkvj7ydtcp2zbnkfu7pqfjv4/app.bsky.feed.post/3n42zunqqvc23
+- post_uri: at://did:plc:bkivp3kl7muevev5higsf77q/app.bsky.feed.post/3n3ztee6jck2t
+  thread_root_uri: at://did:plc:bkivp3kl7muevev5higsf77q/app.bsky.feed.post/3n3ztee6jck2t
+  post_url: https://bsky.app/profile/did:plc:bkivp3kl7muevev5higsf77q/post/3n3ztee6jck2t
+  post_date: '2026-12-06T22:07:09.768Z'
+  liked_at: '2026-12-07T06:48:38.690371+00:00'
+  author_handle: jugander.bsky.social
+  author_did: did:plc:bkivp3kl7muevev5higsf77q
+  post_text: 'I had missed (all) these "Many AI analysts" papers. Seem very interesting.
+    Bertran et al. (arxiv:2602.18710 below) is now published in PNAS here: www.pnas.org/doi/10.1073/...'
+  links:
+  - url: https://arxiv.org/abs/2602.14349
+    source: quoted_facet
+    card_title: null
+    card_description: null
+    citoid:
+      raw:
+        key: EMNPY2NC
+        version: 0
+        itemType: preprint
+        creators:
+        - firstName: Jiaxin
+          lastName: Cui
+          creatorType: author
+        - firstName: Rohan
+          lastName: Alexander
+          creatorType: author
+        tags:
+        - tag: Applications (stat.AP)
+          type: 1
+        - tag: 'FOS: Computer and information sciences'
+          type: 1
+        - tag: 'FOS: Computer and information sciences'
+          type: 1
+        title: 'Same Prompt, Different Outcomes: Evaluating the Reproducibility of
+          Data Analysis by LLMs'
+        repository: arXiv
+        date: '2026'
+        DOI: 10.48550/ARXIV.2602.14349
+        url: https://arxiv.org/abs/2602.14349
+        rights: Creative Commons Attribution 4.0 International
+        abstractNote: We systematically evaluate the reproducibility of data analysis
+          conducted by Large Language Models (LLMs). We evaluate two prompting strategies,
+          six models, and four temperature settings, with ten independent executions
+          per configuration, yielding 480 total attempts. We assess the completion,
+          concordance, validity, and consistency of each attempt and find considerable
+          variation in the analytical results even for consistent configurations.
+          This suggests, as with human data analysis, the data analysis conducted
+          by LLMs can vary, even given the same task, data, and settings. Our results
+          mean that if an LLM is being used to conduct data analysis, then it should
+          be run multiple times independently and the distribution of results considered.
+        libraryCatalog: DOI.org (Datacite)
+        accessDate: '2026-12-07'
+        shortTitle: Same Prompt, Different Outcomes
+      title: 'Same Prompt, Different Outcomes: Evaluating the Reproducibility of Data
+        Analysis by LLMs'
+      authors:
+      - last: Cui
+        first: Jiaxin
+      - last: Alexander
+        first: Rohan
+      date: '2026'
+      item_type: preprint
+      doi: 10.48550/ARXIV.2602.14349
+      publisher: arXiv
+      abstract: We systematically evaluate the reproducibility of data analysis conducted
+        by Large Language Models (LLMs). We evaluate two prompting strategies, six
+        models, and four temperature settings, with ten independent executions per
+        configuration, yielding 480 total attempts. We assess the completion, concordance,
+        validity, and consistency of each attempt and find considerable variation
+        in the analytical results even for consistent configurations. This suggests,
+        as with human data analysis, the data analysis conducted by LLMs can vary,
+        even given the same task, data, and settings. Our results mean that if an
+        LLM is being used to conduct data analysis, then it should be run multiple
+        times independently and the distribution of results considered.
+  - url: https://arxiv.org/pdf/2602.16666
+    source: quoted_facet
+    card_title: null
+    card_description: null
+    citoid:
+      raw:
+        key: XXM4AKDZ
+        version: 0
+        itemType: preprint
+        creators:
+        - firstName: Stephan
+          lastName: Rabanser
+          creatorType: author
+        - firstName: Sayash
+          lastName: Kapoor
+          creatorType: author
+        - firstName: Peter
+          lastName: Kirgis
+          creatorType: author
+        - firstName: Kangheng
+          lastName: Liu
+          creatorType: author
+        - firstName: Saiteja
+          lastName: Utpala
+          creatorType: author
+        - firstName: Arvind
+          lastName: Narayanan
+          creatorType: author
+        tags:
+        - tag: Artificial Intelligence (cs.AI)
+          type: 1
+        - tag: Computers and Society (cs.CY)
+          type: 1
+        - tag: Machine Learning (cs.LG)
+          type: 1
+        - tag: 'FOS: Computer and information sciences'
+          type: 1
+        - tag: 'FOS: Computer and information sciences'
+          type: 1
+        title: Towards a Science of AI Agent Reliability
+        repository: arXiv
+        date: '2026'
+        DOI: 10.48550/ARXIV.2602.16666
+        url: https://arxiv.org/abs/2602.16666
+        rights: Creative Commons Attribution 4.0 International
+        abstractNote: 'AI agents are increasingly deployed to execute important tasks.
+          While rising accuracy scores on standard benchmarks suggest rapid progress,
+          many agents still continue to fail in practice. This discrepancy highlights
+          a fundamental limitation of current evaluations: compressing agent behavior
+          into a single success metric obscures critical operational flaws. Notably,
+          it ignores whether agents behave consistently across runs, withstand perturbations,
+          fail predictably, or have bounded error severity. Grounded in safety-critical
+          engineering, we provide a holistic performance profile by proposing twelve
+          concrete metrics that decompose agent reliability along four key dimensions:
+          consistency, robustness, predictability, and safety. Evaluating 15 models
+          across two complementary benchmarks, we find that recent capability gains
+          have only yielded small improvements in reliability. By exposing these persistent
+          limitations, our metrics complement traditional evaluations while offering
+          tools for reasoning about how agents perform, degrade, and fail.'
+        libraryCatalog: DOI.org (Datacite)
+        accessDate: '2026-12-07'
+      title: Towards a Science of AI Agent Reliability
+      authors:
+      - last: Rabanser
+        first: Stephan
+      - last: Kapoor
+        first: Sayash
+      - last: Kirgis
+        first: Peter
+      - last: Liu
+        first: Kangheng
+      - last: Utpala
+        first: Saiteja
+      - last: Narayanan
+        first: Arvind
+      date: '2026'
+      item_type: preprint
+      doi: 10.48550/ARXIV.2602.16666
+      publisher: arXiv
+      abstract: 'AI agents are increasingly deployed to execute important tasks. While
+        rising accuracy scores on standard benchmarks suggest rapid progress, many
+        agents still continue to fail in practice. This discrepancy highlights a fundamental
+        limitation of current evaluations: compressing agent behavior into a single
+        success metric obscures critical operational flaws. Notably, it ignores whether
+        agents behave consistently across runs, withstand perturbations, fail predictably,
+        or have bounded error severity. Grounded in safety-critical engineering, we
+        provide a holistic performance profile by proposing twelve concrete metrics
+        that decompose agent reliability along four key dimensions: consistency, robustness,
+        predictability, and safety. Evaluating 15 models across two complementary
+        benchmarks, we find that recent capability gains have only yielded small improvements
+        in reliability. By exposing these persistent limitations, our metrics complement
+        traditional evaluations while offering tools for reasoning about how agents
+        perform, degrade, and fail.'
+  - url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6427518
+    source: quoted_facet
+    card_title: null
+    card_description: null
+    citoid:
+      raw:
+        url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6427518
+        itemType: journalArticle
+        creators:
+        - creatorType: author
+          firstName: Gao,
+          lastName: Ruijiang
+        - creatorType: author
+          firstName: Xiao, Steven
+          lastName: Chong
+        title: Nonstandard Errors in AI Agents
+        date: '2026-03-16'
+        abstractNote: We study whether state-of-the-art AI coding agents, given the
+          same data and research question, produce the same empirical results. Deploying
+          150 autonomous Clau
+        language: en
+        accessDate: '2026-12-07'
+        DOI: 10.2139/
+      title: Nonstandard Errors in AI Agents
+      authors:
+      - last: Ruijiang
+        first: Gao,
+      - last: Chong
+        first: Xiao, Steven
+      date: '2026-03-16'
+      item_type: journalArticle
+      doi: 10.2139/
+      abstract: We study whether state-of-the-art AI coding agents, given the same
+        data and research question, produce the same empirical results. Deploying
+        150 autonomous Clau
+  - url: https://arxiv.org/abs/2602.18710
+    source: quoted_facet
+    card_title: null
+    card_description: null
+    citoid:
+      raw:
+        key: 725NFUNC
+        version: 0
+        itemType: preprint
+        creators:
+        - firstName: Martin
+          lastName: Bertran
+          creatorType: author
+        - firstName: Riccardo
+          lastName: Fogliato
+          creatorType: author
+        - firstName: Zhiwei Steven
+          lastName: Wu
+          creatorType: author
+        tags:
+        - tag: Artificial Intelligence (cs.AI)
+          type: 1
+        - tag: Machine Learning (cs.LG)
+          type: 1
+        - tag: 'FOS: Computer and information sciences'
+          type: 1
+        - tag: 'FOS: Computer and information sciences'
+          type: 1
+        title: 'Many AI Analysts, One Dataset: Navigating the Agentic Data Science
+          Multiverse'
+        repository: arXiv
+        date: '2026'
+        DOI: 10.48550/ARXIV.2602.18710
+        url: https://arxiv.org/abs/2602.18710
+        rights: Creative Commons Attribution 4.0 International
+        abstractNote: 'Empirical conclusions depend not only on data but on analytic
+          decisions made throughout the research process. Many-analyst studies have
+          quantified this dependence: independent teams testing the same hypothesis
+          on the same dataset regularly reach conflicting conclusions. But such studies
+          require costly human coordination and are rarely conducted. We show that
+          fully autonomous AI analysts built on large language models (LLMs) can,
+          cheaply and at scale, replicate the structured analytic diversity observed
+          in human multi-analyst studies. In our framework, each AI analyst independently
+          executes a complete analysis pipeline on a fixed dataset and hypothesis;
+          a separate AI auditor screens every run for methodological validity. Across
+          three datasets spanning distinct domains, AI analyst-produced analyses exhibit
+          substantial dispersion in effect sizes, $p$-values, and conclusions. This
+          dispersion can be traced to identifiable analytic choices in preprocessing,
+          model specification, and inference that vary systematically across LLM and
+          persona conditions. Critically, the outcomes are \emph{steerable}: reassigning
+          the analyst persona or LLM shifts the distribution of results even among
+          methodologically sound runs. These results highlight a central challenge
+          for AI-automated empirical science: when defensible analyses are cheap to
+          generate, evidence becomes abundant and vulnerable to selective reporting.
+          Yet the same capability that creates this risk may also help address it:
+          treating analyst results as distributions makes analytic uncertainty visible,
+          and deploying AI analysts against a published specification can reveal how
+          much disagreement stems from underspecified design choices. Taken together,
+          our results motivate a new transparency norm: AI-generated analyses should
+          be accompanied by multiverse-style reporting and full disclosure of the
+          prompts used, on par with code and data.'
+        libraryCatalog: DOI.org (Datacite)
+        accessDate: '2026-12-07'
+        shortTitle: Many AI Analysts, One Dataset
+      title: 'Many AI Analysts, One Dataset: Navigating the Agentic Data Science Multiverse'
+      authors:
+      - last: Bertran
+        first: Martin
+      - last: Fogliato
+        first: Riccardo
+      - last: Wu
+        first: Zhiwei Steven
+      date: '2026'
+      item_type: preprint
+      doi: 10.48550/ARXIV.2602.18710
+      publisher: arXiv
+      abstract: 'Empirical conclusions depend not only on data but on analytic decisions
+        made throughout the research process. Many-analyst studies have quantified
+        this dependence: independent teams testing the same hypothesis on the same
+        dataset regularly reach conflicting conclusions. But such studies require
+        costly human coordination and are rarely conducted. We show that fully autonomous
+        AI analysts built on large language models (LLMs) can, cheaply and at scale,
+        replicate the structured analytic diversity observed in human multi-analyst
+        studies. In our framework, each AI analyst independently executes a complete
+        analysis pipeline on a fixed dataset and hypothesis; a separate AI auditor
+        screens every run for methodological validity. Across three datasets spanning
+        distinct domains, AI analyst-produced analyses exhibit substantial dispersion
+        in effect sizes, $p$-values, and conclusions. This dispersion can be traced
+        to identifiable analytic choices in preprocessing, model specification, and
+        inference that vary systematically across LLM and persona conditions. Critically,
+        the outcomes are \emph{steerable}: reassigning the analyst persona or LLM
+        shifts the distribution of results even among methodologically sound runs.
+        These results highlight a central challenge for AI-automated empirical science:
+        when defensible analyses are cheap to generate, evidence becomes abundant
+        and vulnerable to selective reporting. Yet the same capability that creates
+        this risk may also help address it: treating analyst results as distributions
+        makes analytic uncertainty visible, and deploying AI analysts against a published
+        specification can reveal how much disagreement stems from underspecified design
+        choices. Taken together, our results motivate a new transparency norm: AI-generated
+        analyses should be accompanied by multiverse-style reporting and full disclosure
+        of the prompts used, on par with code and data.'
+  - url: https://arxiv.org/pdf/2602.20440
+    source: quoted_facet
+    card_title: null
+    card_description: null
+    citoid:
+      raw:
+        key: FBFXZP37
+        version: 0
+        itemType: preprint
+        creators:
+        - firstName: Ryan
+          lastName: Allen
+          creatorType: author
+        - firstName: Aticus
+          lastName: Peterson
+          creatorType: author
+        tags:
+        - tag: General Economics (econ.GN)
+          type: 1
+        - tag: 'FOS: Economics and business'
+          type: 1
+        - tag: 'FOS: Economics and business'
+          type: 1
+        - tag: I.2.7; I.2.6; J.4
+          type: 1
+        - tag: 68T50 (primary), 62-07 (secondary)
+          type: 1
+        title: 'Intelligence Without Integrity: Why Capable LLMs May Undermine Reliability'
+        repository: arXiv
+        date: '2026'
+        DOI: 10.48550/ARXIV.2602.20440
+        url: https://arxiv.org/abs/2602.20440
+        rights: arXiv.org perpetual, non-exclusive license
+        abstractNote: 'As LLMs become embedded in research workflows and organizational
+          decision processes, their effect on analytical reliability remains uncertain.
+          We distinguish two dimensions of analytical reliability -- intelligence
+          (the capacity to reach correct conclusions) and integrity (the stability
+          of conclusions when analytically irrelevant cues about desired outcomes
+          are introduced) -- and ask whether frontier LLMs possess both. Whether these
+          dimensions trade off is theoretically ambiguous: the sophistication enabling
+          accurate analysis may also enable responsiveness to non-evidential cues,
+          or alternatively, greater capability may confer protection through better
+          calibration and discernment. Using synthetically generated data with embedded
+          ground truth, we evaluate fourteen models on a task simulating empirical
+          analysis of hospital merger effects. We find that intelligence and integrity
+          trade off: frontier models most likely to reach correct conclusions under
+          neutral conditions are often most susceptible to shifting conclusions under
+          motivated framing. We extend work on sycophancy by introducing goal-conditioned
+          analytical sycophancy: sensitivity of inference to cues about desired outcomes,
+          even when no belief is asserted and evidence is held constant. Unlike simple
+          prompt sensitivity, models shift conclusions away from objective evidence
+          in response to analytically irrelevant framing. This finding has important
+          implications for empirical research and organizations. Selecting tools based
+          on capability benchmarks may inadvertently select against the stability
+          needed for reliable and replicable analysis.'
+        libraryCatalog: DOI.org (Datacite)
+        accessDate: '2026-12-07'
+        shortTitle: Intelligence Without Integrity
+      title: 'Intelligence Without Integrity: Why Capable LLMs May Undermine Reliability'
+      authors:
+      - last: Allen
+        first: Ryan
+      - last: Peterson
+        first: Aticus
+      date: '2026'
+      item_type: preprint
+      doi: 10.48550/ARXIV.2602.20440
+      publisher: arXiv
+      abstract: 'As LLMs become embedded in research workflows and organizational
+        decision processes, their effect on analytical reliability remains uncertain.
+        We distinguish two dimensions of analytical reliability -- intelligence (the
+        capacity to reach correct conclusions) and integrity (the stability of conclusions
+        when analytically irrelevant cues about desired outcomes are introduced) --
+        and ask whether frontier LLMs possess both. Whether these dimensions trade
+        off is theoretically ambiguous: the sophistication enabling accurate analysis
+        may also enable responsiveness to non-evidential cues, or alternatively, greater
+        capability may confer protection through better calibration and discernment.
+        Using synthetically generated data with embedded ground truth, we evaluate
+        fourteen models on a task simulating empirical analysis of hospital merger
+        effects. We find that intelligence and integrity trade off: frontier models
+        most likely to reach correct conclusions under neutral conditions are often
+        most susceptible to shifting conclusions under motivated framing. We extend
+        work on sycophancy by introducing goal-conditioned analytical sycophancy:
+        sensitivity of inference to cues about desired outcomes, even when no belief
+        is asserted and evidence is held constant. Unlike simple prompt sensitivity,
+        models shift conclusions away from objective evidence in response to analytically
+        irrelevant framing. This finding has important implications for empirical
+        research and organizations. Selecting tools based on capability benchmarks
+        may inadvertently select against the stability needed for reliable and replicable
+        analysis.'
+  - url: https://www.pnas.org/doi/10.1073/pnas.2606495123
+    source: facet
+    card_title: null
+    card_description: null
+    citoid:
+      raw:
+        key: 42H9YQF7
+        version: 0
+        itemType: journalArticle
+        creators:
+        - firstName: Martin
+          lastName: Bertran
+          creatorType: author
+        - firstName: Riccardo
+          lastName: Fogliato
+          creatorType: author
+        - firstName: Zhiwei Steven
+          lastName: Wu
+          creatorType: author
+        tags: []
+        publicationTitle: Proceedings of the National Academy of Sciences
+        volume: '123'
+        issue: '29'
+        language: en
+        ISSN: 0027-8424, 1091-6490
+        date: '2026-07-21'
+        DOI: 10.1073/pnas.2606495123
+        url: https://pnas.org/doi/10.1073/pnas.2606495123
+        title: 'Many AI analysts, one dataset: Navigating the agentic data science
+          multiverse'
+        libraryCatalog: CrossRef
+        accessDate: '2026-12-07'
+        shortTitle: Many AI analysts, one dataset
+      title: 'Many AI analysts, one dataset: Navigating the agentic data science multiverse'
+      authors:
+      - last: Bertran
+        first: Martin
+      - last: Fogliato
+        first: Riccardo
+      - last: Wu
+        first: Zhiwei Steven
+      date: '2026-07-21'
+      item_type: journalArticle
+      doi: 10.1073/pnas.2606495123
+      publisher: Proceedings of the National Academy of Sciences
+  all_post_uris:
+  - at://did:plc:bkivp3kl7muevev5higsf77q/app.bsky.feed.post/3n3ztee6jck2t
+- post_uri: at://did:plc:b6mumnkn2bejhck75lnh4dl6/app.bsky.feed.post/3n3uzjgfqsm2k
+  thread_root_uri: at://did:plc:b6mumnkn2bejhck75lnh4dl6/app.bsky.feed.post/3n3uzjgfqsm2k
+  post_url: https://bsky.app/profile/did:plc:b6mumnkn2bejhck75lnh4dl6/post/3n3uzjgfqsm2k
+  post_date: '2026-12-05T00:14:03.617Z'
+  liked_at: '2026-12-06T17:14:29.166302+00:00'
+  author_handle: oaklandside.org
+  author_did: did:plc:b6mumnkn2bejhck75lnh4dl6
+  post_text: The results led the district to place purifiers at every preschool, special
+    education classroom, nurse’s office and main office.
+  links:
+  - url: https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/
+    source: card
+    card_title: After Oakland installed classroom air purifiers, kids missed less
+      school
+    card_description: The results led the district to place purifiers at every preschool,
+      special education classroom, nurse’s office and main office.
+    citoid:
+      raw:
+        key: FUDNPCMW
+        version: 0
+        itemType: blogPost
+        creators:
+        - firstName: Ashley
+          lastName: McBride
+          creatorType: author
+        tags: []
+        title: After Oakland installed classroom air purifiers, kids missed less school
+        blogTitle: The Oaklandside
+        date: '2026-12-04'
+        url: https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/
+        abstractNote: The results led the district to place purifiers at every preschool,
+          special education classroom, nurse’s office and main office.
+        language: en-US
+        accessDate: '2026-12-07'
+      title: After Oakland installed classroom air purifiers, kids missed less school
+      authors:
+      - last: McBride
+        first: Ashley
+      date: '2026-12-04'
+      item_type: blogPost
+      publisher: The Oaklandside
+      abstract: The results led the district to place purifiers at every preschool,
+        special education classroom, nurse’s office and main office.
+  all_post_uris:
+  - at://did:plc:b6mumnkn2bejhck75lnh4dl6/app.bsky.feed.post/3n3uzjgfqsm2k
+- post_uri: at://did:plc:2p7a3z4uzfpoepv3aa36ykjq/app.bsky.feed.post/3n3yjynfcuk2l
+  thread_root_uri: at://did:plc:2p7a3z4uzfpoepv3aa36ykjq/app.bsky.feed.post/3n3yjynfcuk2l
+  post_url: https://bsky.app/profile/did:plc:2p7a3z4uzfpoepv3aa36ykjq/post/3n3yjynfcuk2l
+  post_date: '2026-12-06T09:46:53.361Z'
+  liked_at: '2026-12-06T16:35:03.853391+00:00'
+  author_handle: sneptech.bsky.social
+  author_did: did:plc:2p7a3z4uzfpoepv3aa36ykjq
+  post_text: ''
+  links: []
+  all_post_uris:
+  - at://did:plc:2p7a3z4uzfpoepv3aa36ykjq/app.bsky.feed.post/3n3yjynfcuk2l
 - post_uri: at://did:plc:ssxnmhdtz6le6nxu7jfhglz6/app.bsky.feed.post/3n3rkub5wwc2x
   thread_root_uri: at://did:plc:ssxnmhdtz6le6nxu7jfhglz6/app.bsky.feed.post/3n3rkub5wwc2x
   post_url: https://bsky.app/profile/did:plc:ssxnmhdtz6le6nxu7jfhglz6/post/3n3rkub5wwc2x
