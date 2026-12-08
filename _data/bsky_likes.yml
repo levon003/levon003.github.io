@@ -1,3 +1,199 @@
+- post_uri: at://did:plc:3dz4xvhdemciftzsaonk5gu5/app.bsky.feed.post/3n45wbo4qbc2p
+  thread_root_uri: at://did:plc:3dz4xvhdemciftzsaonk5gu5/app.bsky.feed.post/3n45wbo4qbc2p
+  post_url: https://bsky.app/profile/did:plc:3dz4xvhdemciftzsaonk5gu5/post/3n45wbo4qbc2p
+  post_date: '2026-12-08T13:09:59.710Z'
+  liked_at: '2026-12-08T15:42:15.564682+00:00'
+  author_handle: cameroncorduroy.bsky.social
+  author_did: did:plc:3dz4xvhdemciftzsaonk5gu5
+  post_text: "some recent research on this topic\n\nArmani and Zhang here estimate\
+    \ that ~20% of the decline in entry-level hiring can be attributed to a decline\
+    \ in signal quality (i.e. AI slop filling up every HR department's inbox) \n\n\
+    drive.google.com/file/d/1_u30..."
+  links:
+  - url: https://drive.google.com/file/d/1_u30ecKI2NnLjyE7fbSLbcpKF-njASfb/view
+    source: facet
+    card_title: null
+    card_description: null
+    citoid:
+      raw:
+        key: 2LGHC6WG
+        version: 0
+        itemType: webpage
+        creators: []
+        tags: []
+        title: Whitney Zhang - MIT Econ - JMP.pdf
+        websiteTitle: Google Docs
+        url: https://drive.google.com/file/d/1_u30ecKI2NnLjyE7fbSLbcpKF-njASfb/view?usp=embed_facebook
+        accessDate: '2026-12-08'
+      title: Whitney Zhang - MIT Econ - JMP.pdf
+      item_type: webpage
+  all_post_uris:
+  - at://did:plc:3dz4xvhdemciftzsaonk5gu5/app.bsky.feed.post/3n45wbo4qbc2p
+- post_uri: at://did:plc:brkj2yocng7vtggmyujy4khq/app.bsky.feed.post/3n44dtqfbzb25
+  thread_root_uri: at://did:plc:brkj2yocng7vtggmyujy4khq/app.bsky.feed.post/3n44dtqfbzb25
+  post_url: https://bsky.app/profile/did:plc:brkj2yocng7vtggmyujy4khq/post/3n44dtqfbzb25
+  post_date: '2026-12-07T22:07:24.802Z'
+  liked_at: '2026-12-08T15:40:33.956591+00:00'
+  author_handle: natolambert.bsky.social
+  author_did: did:plc:brkj2yocng7vtggmyujy4khq
+  post_text: 'I’ve long believed that so much of the LLM race comes down to intense
+    competition of the labs, especially between their leadership. Today, these human
+    factors driving progress are all but swept under the rug as discussion of RSI
+    comes to the forefront.
+
+
+    buff.ly/QmUGgv8'
+  links:
+  - url: https://www.interconnects.ai/p/rsis-human-factors
+    source: card
+    card_title: RSI's Human Factors
+    card_description: How human emotions, organizations, and contributions are under-appreciated
+      by the AI industry.
+    citoid:
+      raw:
+        key: EGAAP5L5
+        version: 0
+        itemType: webpage
+        creators:
+        - firstName: Nathan
+          lastName: Lambert
+          creatorType: author
+        tags: []
+        title: RSI's Human Factors
+        url: https://www.interconnects.ai/p/rsis-human-factors
+        abstractNote: How human emotions, organizations, and contributions are under-appreciated
+          by the AI industry.
+        date: '2026-12-07'
+        language: en
+        accessDate: '2026-12-08'
+        websiteTitle: www.interconnects.ai
+      title: RSI's Human Factors
+      authors:
+      - last: Lambert
+        first: Nathan
+      date: '2026-12-07'
+      item_type: webpage
+      abstract: How human emotions, organizations, and contributions are under-appreciated
+        by the AI industry.
+  all_post_uris:
+  - at://did:plc:brkj2yocng7vtggmyujy4khq/app.bsky.feed.post/3n44dtqfbzb25
+- post_uri: at://did:plc:brkj2yocng7vtggmyujy4khq/app.bsky.feed.post/3n464p7hy2a2k
+  thread_root_uri: at://did:plc:brkj2yocng7vtggmyujy4khq/app.bsky.feed.post/3n464p7hy2a2k
+  post_url: https://bsky.app/profile/did:plc:brkj2yocng7vtggmyujy4khq/post/3n464p7hy2a2k
+  post_date: '2026-12-08T15:04:56.163Z'
+  liked_at: '2026-12-08T15:15:38.509467+00:00'
+  author_handle: natolambert.bsky.social
+  author_did: did:plc:brkj2yocng7vtggmyujy4khq
+  post_text: 'If you''re experimenting with using agents to make slides, a few pieces
+    of advice:
+
+    1. Don''t lock yourself into one model''s ecosystem (e.g. just claude artifacts)
+
+    2. Use/fork existing software for markdown based slides, no need to vibe code
+    from scratch
+
+    try my tool: github.com/nato'
+  links:
+  - url: https://github.com/natolambert/colloquium
+    source: card
+    card_title: 'GitHub - natolambert/colloquium: A markdown native slides tool for
+      academics building with agents.'
+    card_description: A markdown native slides tool for academics building with agents.
+      - natolambert/colloquium
+    citoid:
+      raw:
+        key: II6IZJ4A
+        version: 0
+        itemType: computerProgram
+        creators:
+        - firstName: Nathan
+          lastName: Lambert
+          creatorType: programmer
+        tags: []
+        url: https://github.com/natolambert/colloquium
+        title: natolambert/colloquium
+        abstractNote: A markdown native slides tool for academics building with agents.
+        libraryCatalog: GitHub
+        programmingLanguage: Python
+        extra: 'original-date: 2026-02-22T19:24:54Z'
+        date: '2026-12-08'
+        rights: MIT
+        accessDate: '2026-12-08'
+      title: natolambert/colloquium
+      date: '2026-12-08'
+      item_type: computerProgram
+      abstract: A markdown native slides tool for academics building with agents.
+  all_post_uris:
+  - at://did:plc:brkj2yocng7vtggmyujy4khq/app.bsky.feed.post/3n464p7hy2a2k
+- post_uri: at://did:plc:5crnmuynyoly62tsimfxnl6k/app.bsky.feed.post/3n44eywrc522y
+  thread_root_uri: at://did:plc:5crnmuynyoly62tsimfxnl6k/app.bsky.feed.post/3n44eywrc522y
+  post_url: https://bsky.app/profile/did:plc:5crnmuynyoly62tsimfxnl6k/post/3n44eywrc522y
+  post_date: '2026-12-07T22:28:13.436Z'
+  liked_at: '2026-12-08T06:03:58.459265+00:00'
+  author_handle: caitlinmoriah.bsky.social
+  author_did: did:plc:5crnmuynyoly62tsimfxnl6k
+  post_text: 'also very disturbing: when the screen goes black, where does he go?
+    is he stuck inside the tv or did he fall behind the cabinet'
+  links:
+  - url: https://observer.co.uk/news/columnists/article/you-cant-trust-on-screen-chemistry-when-you-know-darcys-already-married
+    source: quoted_facet
+    card_title: null
+    card_description: null
+    citoid:
+      raw:
+        key: SKLTJU27
+        version: 0
+        itemType: webpage
+        creators:
+        - firstName: Eva
+          lastName: Wiseman
+          creatorType: author
+        tags: []
+        title: You can’t trust on-screen chemistry when you know Darcy’s already married
+        websiteTitle: The Observer
+        date: '2026-12-06'
+        url: https://observer.co.uk/news/columnists/article/you-cant-trust-on-screen-chemistry-when-you-know-darcys-already-married
+        abstractNote: Knowing Jack Lowden has a real-life celebrity wife takes some
+          of the spark out of the new Pride and Prejudice. Oh, for the less illuminated
+          days of Bogart and Bacall
+        language: en
+        accessDate: '2026-12-08'
+      title: You can’t trust on-screen chemistry when you know Darcy’s already married
+      authors:
+      - last: Wiseman
+        first: Eva
+      date: '2026-12-06'
+      item_type: webpage
+      abstract: Knowing Jack Lowden has a real-life celebrity wife takes some of the
+        spark out of the new Pride and Prejudice. Oh, for the less illuminated days
+        of Bogart and Bacall
+  all_post_uris:
+  - at://did:plc:5crnmuynyoly62tsimfxnl6k/app.bsky.feed.post/3n44eywrc522y
+- post_uri: at://did:plc:l3vbx3e2lqnlja7q64wfrrzq/app.bsky.feed.post/3n447wgzynk22
+  thread_root_uri: at://did:plc:l3vbx3e2lqnlja7q64wfrrzq/app.bsky.feed.post/3n447wgzynk22
+  post_url: https://bsky.app/profile/did:plc:l3vbx3e2lqnlja7q64wfrrzq/post/3n447wgzynk22
+  post_date: '2026-12-07T20:57:21.123Z'
+  liked_at: '2026-12-08T04:52:30.264143+00:00'
+  author_handle: nsaphra.bsky.social
+  author_did: did:plc:l3vbx3e2lqnlja7q64wfrrzq
+  post_text: My respect for Pangram growing every day. ESR says Pangram sucks because
+    it FALSELY flagged his post as AI even though it was human-written (other than
+    that he paraphrased LLM bullet points, reused LLM translations of possible LLM
+    source text, and asked ChatGPT to humanize his po
+  links: []
+  all_post_uris:
+  - at://did:plc:l3vbx3e2lqnlja7q64wfrrzq/app.bsky.feed.post/3n447wgzynk22
+- post_uri: at://did:plc:2p7a3z4uzfpoepv3aa36ykjq/app.bsky.feed.post/3n42kxczy7c2g
+  thread_root_uri: at://did:plc:2p7a3z4uzfpoepv3aa36ykjq/app.bsky.feed.post/3n42kxczy7c2g
+  post_url: https://bsky.app/profile/did:plc:2p7a3z4uzfpoepv3aa36ykjq/post/3n42kxczy7c2g
+  post_date: '2026-12-07T05:09:22.167Z'
+  liked_at: '2026-12-07T20:02:39.635597+00:00'
+  author_handle: sneptech.bsky.social
+  author_did: did:plc:2p7a3z4uzfpoepv3aa36ykjq
+  post_text: ''
+  links: []
+  all_post_uris:
+  - at://did:plc:2p7a3z4uzfpoepv3aa36ykjq/app.bsky.feed.post/3n42kxczy7c2g
 - post_uri: at://did:plc:2rrp7amblhg3xoly5n5huiqv/app.bsky.feed.post/3n42767zswc24
   thread_root_uri: at://did:plc:2rrp7amblhg3xoly5n5huiqv/app.bsky.feed.post/3n42767zswc24
   post_url: https://bsky.app/profile/did:plc:2rrp7amblhg3xoly5n5huiqv/post/3n42767zswc24
