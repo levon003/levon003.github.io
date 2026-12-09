@@ -1,3 +1,596 @@
+- post_uri: at://did:plc:aq3qtb6wgydzt2d5snhkcfek/app.bsky.feed.post/3n4angmkwo22f
+  thread_root_uri: at://did:plc:sg2e2kqdsdp2q2zl44txadbp/app.bsky.feed.post/3n4and4zpt224
+  post_url: https://bsky.app/profile/did:plc:aq3qtb6wgydzt2d5snhkcfek/post/3n4angmkwo22f
+  post_date: '2026-12-09T15:09:41.392Z'
+  liked_at: '2026-12-09T18:33:34.800007+00:00'
+  author_handle: justostrich.com
+  author_did: did:plc:aq3qtb6wgydzt2d5snhkcfek
+  post_text: I think people need to understand that some problems are hard to find
+    answers to but are trivial to verify those answers and those are the kinds of
+    things LLMs are excellent at
+  links:
+  - url: https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms
+    source: thread
+    card_title: New York governor says she made ‘over 500’ reforms with the help of
+      AI
+    card_description: Kathy Hochul says her team used AI to find outdated and burdensome
+      rules, fees, and fines.
+    citoid:
+      raw:
+        key: LGMM893U
+        version: 0
+        itemType: webpage
+        creators:
+        - firstName: Robert
+          lastName: Hart
+          creatorType: author
+        tags: []
+        title: New York governor says she made ‘over 500’ reforms with the help of
+          AI
+        websiteTitle: The Verge
+        date: '2026-12-09'
+        url: https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms
+        abstractNote: Kathy Hochul says her team used AI to find outdated and burdensome
+          rules, fees, and fines.
+        language: en-US
+        accessDate: '2026-12-09'
+      title: New York governor says she made ‘over 500’ reforms with the help of AI
+      authors:
+      - last: Hart
+        first: Robert
+      date: '2026-12-09'
+      item_type: webpage
+      abstract: Kathy Hochul says her team used AI to find outdated and burdensome
+        rules, fees, and fines.
+  all_post_uris:
+  - at://did:plc:aq3qtb6wgydzt2d5snhkcfek/app.bsky.feed.post/3n4angmkwo22f
+  - at://did:plc:sg2e2kqdsdp2q2zl44txadbp/app.bsky.feed.post/3n4and4zpt224
+- post_uri: at://did:plc:yiwxijbeyioxmvbtbclppgga/app.bsky.feed.post/3n464ij6w3r2e
+  thread_root_uri: at://did:plc:yiwxijbeyioxmvbtbclppgga/app.bsky.feed.post/3n464ij6w3r2e
+  post_url: https://bsky.app/profile/did:plc:yiwxijbeyioxmvbtbclppgga/post/3n464ij6w3r2e
+  post_date: '2026-12-08T15:01:11.823947+00:00'
+  liked_at: '2026-12-09T15:48:32.712254+00:00'
+  author_handle: scasper.bsky.social
+  author_did: did:plc:yiwxijbeyioxmvbtbclppgga
+  post_text: '📢 New paper led by Jonas Raedler.
+
+
+    This paper studies how the AI ecosystem can create extreme concentrations of power
+    amidst crises of accountability and why that duo makes AI so hard to govern.
+
+
+    It also offers a new perspective on tort law''s role in governing AI...'
+  links: []
+  all_post_uris:
+  - at://did:plc:yiwxijbeyioxmvbtbclppgga/app.bsky.feed.post/3n464ij6w3r2e
+- post_uri: at://did:plc:p572wxnsuoogcrhlfrlizlrb/app.bsky.feed.post/3n4aarwrwikjz
+  thread_root_uri: at://did:plc:p572wxnsuoogcrhlfrlizlrb/app.bsky.feed.post/3n4aarwrwikjz
+  post_url: https://bsky.app/profile/did:plc:p572wxnsuoogcrhlfrlizlrb/post/3n4aarwrwikjz
+  post_date: '2026-12-09T11:23:22.561Z'
+  liked_at: '2026-12-09T15:34:55.039852+00:00'
+  author_handle: gracekind.net
+  author_did: did:plc:p572wxnsuoogcrhlfrlizlrb
+  post_text: I wonder how gatekeeping cryptographic breakthroughs is squaring with
+    Dario’s goal of preventing a surveillance state
+  links: []
+  all_post_uris:
+  - at://did:plc:p572wxnsuoogcrhlfrlizlrb/app.bsky.feed.post/3n4aarwrwikjz
+- post_uri: at://did:plc:s55ha5ykvjo3irso6p6ksbth/app.bsky.feed.post/3n47nvgsj6s26
+  thread_root_uri: at://did:plc:s55ha5ykvjo3irso6p6ksbth/app.bsky.feed.post/3n47nvgsj6s26
+  post_url: https://bsky.app/profile/did:plc:s55ha5ykvjo3irso6p6ksbth/post/3n47nvgsj6s26
+  post_date: '2026-12-09T05:45:18.926Z'
+  liked_at: '2026-12-09T15:34:43.765667+00:00'
+  author_handle: cmonmaque.bsky.social
+  author_did: did:plc:s55ha5ykvjo3irso6p6ksbth
+  post_text: A Bluesky user with this pfp was just blocked
+  links: []
+  all_post_uris:
+  - at://did:plc:s55ha5ykvjo3irso6p6ksbth/app.bsky.feed.post/3n47nvgsj6s26
+- post_uri: at://did:plc:5wm25vgenhgut3iqfjf4ozj5/app.bsky.feed.post/3n4aaj5pj7c2u
+  thread_root_uri: at://did:plc:5wm25vgenhgut3iqfjf4ozj5/app.bsky.feed.post/3n4aaj5pj7c2u
+  post_url: https://bsky.app/profile/did:plc:5wm25vgenhgut3iqfjf4ozj5/post/3n4aaj5pj7c2u
+  post_date: '2026-12-09T11:18:27.833Z'
+  liked_at: '2026-12-09T14:56:39.782647+00:00'
+  author_handle: eugenevinitsky.bsky.social
+  author_did: did:plc:5wm25vgenhgut3iqfjf4ozj5
+  post_text: If LLMs are the new tool for thought, then it's crucial that everyone
+    has equal access
+  links: []
+  all_post_uris:
+  - at://did:plc:5wm25vgenhgut3iqfjf4ozj5/app.bsky.feed.post/3n4aaj5pj7c2u
+- post_uri: at://did:plc:ckaz32jwl6t2cno6fmuw2nhn/app.bsky.feed.post/3n4abzw2bf225
+  thread_root_uri: at://did:plc:ckaz32jwl6t2cno6fmuw2nhn/app.bsky.feed.post/3n4abzw2bf225
+  post_url: https://bsky.app/profile/did:plc:ckaz32jwl6t2cno6fmuw2nhn/post/3n4abzw2bf225
+  post_date: '2026-12-09T11:45:43.956Z'
+  liked_at: '2026-12-09T14:56:24.153356+00:00'
+  author_handle: timkellogg.me
+  author_did: did:plc:ckaz32jwl6t2cno6fmuw2nhn
+  post_text: 'a 3B looped transformer is now the smartest model under 20B on AA
+
+
+    Nanbeige 4.3 3B
+
+
+    huggingface.co/Nanbeige/Nan...'
+  links:
+  - url: https://huggingface.co/Nanbeige/Nanbeige4.3-3B
+    source: facet
+    card_title: null
+    card_description: null
+    citoid:
+      raw:
+        key: 3DL8KTJA
+        version: 0
+        itemType: webpage
+        creators: []
+        tags: []
+        title: Nanbeige/Nanbeige4.3-3B · Hugging Face
+        url: https://huggingface.co/Nanbeige/Nanbeige4.3-3B
+        abstractNote: Text Generation model with 4B parameters. Download, explore
+          files and run it on Hugging Face.
+        date: '2026-12-09'
+        language: en
+        accessDate: '2026-12-09'
+        websiteTitle: huggingface.co
+      title: Nanbeige/Nanbeige4.3-3B · Hugging Face
+      date: '2026-12-09'
+      item_type: webpage
+      abstract: Text Generation model with 4B parameters. Download, explore files
+        and run it on Hugging Face.
+  all_post_uris:
+  - at://did:plc:ckaz32jwl6t2cno6fmuw2nhn/app.bsky.feed.post/3n4abzw2bf225
+- post_uri: at://did:plc:ckaz32jwl6t2cno6fmuw2nhn/app.bsky.feed.post/3n46hwhw4ps25
+  thread_root_uri: at://did:plc:ckaz32jwl6t2cno6fmuw2nhn/app.bsky.feed.post/3n46hwhw4ps25
+  post_url: https://bsky.app/profile/did:plc:ckaz32jwl6t2cno6fmuw2nhn/post/3n46hwhw4ps25
+  post_date: '2026-12-08T18:25:51.457Z'
+  liked_at: '2026-12-09T14:53:00.716942+00:00'
+  author_handle: timkellogg.me
+  author_did: did:plc:ckaz32jwl6t2cno6fmuw2nhn
+  post_text: 'Muse Ember 1.1 (new version of the small one)
+
+
+    research.meta.ai/blog/muse-em...'
+  links:
+  - url: https://research.meta.ai/blog/muse-ember-1-1
+    source: facet
+    card_title: null
+    card_description: null
+    citoid:
+      raw:
+        key: JZPMJ5MP
+        version: 0
+        itemType: webpage
+        creators:
+        - firstName: Meta AI
+          lastName: Research
+          creatorType: author
+        tags: []
+        title: 'Muse Ember 1.1: Pushing the Intelligence-Efficiency Frontier'
+        websiteTitle: Meta AI Research
+        date: '2026-12-08'
+        url: https://research.meta.ai/blog/muse-ember-1-1
+        abstractNote: 'Muse Ember 1.1 pushes the intelligence-efficiency frontier
+          further: it’s smarter across agents, coding, and multimodal work'
+        language: en-US
+        accessDate: '2026-12-09'
+        shortTitle: Muse Ember 1.1
+      title: 'Muse Ember 1.1: Pushing the Intelligence-Efficiency Frontier'
+      authors:
+      - last: Research
+        first: Meta AI
+      date: '2026-12-08'
+      item_type: webpage
+      abstract: 'Muse Ember 1.1 pushes the intelligence-efficiency frontier further:
+        it’s smarter across agents, coding, and multimodal work'
+  all_post_uris:
+  - at://did:plc:ckaz32jwl6t2cno6fmuw2nhn/app.bsky.feed.post/3n46hwhw4ps25
+- post_uri: at://did:plc:565ebob5f6hw33hjdkxty6qj/app.bsky.feed.post/3n47b2zwsis2b
+  thread_root_uri: at://did:plc:565ebob5f6hw33hjdkxty6qj/app.bsky.feed.post/3n47b2zwsis2b
+  post_url: https://bsky.app/profile/did:plc:565ebob5f6hw33hjdkxty6qj/post/3n47b2zwsis2b
+  post_date: '2026-12-09T01:55:48.109Z'
+  liked_at: '2026-12-09T14:48:29.774354+00:00'
+  author_handle: tedunderwood.com
+  author_did: did:plc:565ebob5f6hw33hjdkxty6qj
+  post_text: 'One writing assignment for an intro class that worked very well this
+    semester: in-class 400 word essay that I graded and responded to, followed by
+    an expansion/revision done at home with AI critique/feedback encouraged.
+
+
+    The goal was to complicate the argument, but still sound li'
+  links: []
+  all_post_uris:
+  - at://did:plc:565ebob5f6hw33hjdkxty6qj/app.bsky.feed.post/3n47b2zwsis2b
+- post_uri: at://did:plc:wlnye2inqqyh2onzpr2qo5mh/app.bsky.feed.post/3n46h4umb222n
+  thread_root_uri: at://did:plc:wlnye2inqqyh2onzpr2qo5mh/app.bsky.feed.post/3n46h4umb222n
+  post_url: https://bsky.app/profile/did:plc:wlnye2inqqyh2onzpr2qo5mh/post/3n46h4umb222n
+  post_date: '2026-12-08T18:11:32.352Z'
+  liked_at: '2026-12-09T14:45:04.047232+00:00'
+  author_handle: katelynsills.com
+  author_did: did:plc:wlnye2inqqyh2onzpr2qo5mh
+  post_text: 'I think people''s feelings on Alpöge hinge on whether they see him as
+    an explorer still on the journey.
+
+
+    Sending a telegram back from uncharted lands saying "I have seen wonders and I
+    struggle to describe them but here is a weird animal as proof and tomorrow I explore
+    more" is ver'
+  links: []
+  all_post_uris:
+  - at://did:plc:wlnye2inqqyh2onzpr2qo5mh/app.bsky.feed.post/3n46h4umb222n
+- post_uri: at://did:plc:cq4gg3odxz2pzmkx2fuac3u3/app.bsky.feed.post/3n47fej7hzc2i
+  thread_root_uri: at://did:plc:cq4gg3odxz2pzmkx2fuac3u3/app.bsky.feed.post/3n47fej7hzc2i
+  post_url: https://bsky.app/profile/did:plc:cq4gg3odxz2pzmkx2fuac3u3/post/3n47fej7hzc2i
+  post_date: '2026-12-09T03:12:41.090Z'
+  liked_at: '2026-12-09T05:15:58.306465+00:00'
+  author_handle: sungkim.bsky.social
+  author_did: did:plc:cq4gg3odxz2pzmkx2fuac3u3
+  post_text: 'Majorana-1, 5.59GB Param LLM, designed to run on an iPhone
+
+
+    Majorana is Thinking Machines'' Inkling 2 Mini at 1.7 bits per weight, retaining
+    99% of performance on 11 benchmarks, and 94% across DeepSWE, AutomationBench,
+    and Terminal Bench 2.1.
+
+
+    huggingface.co/SyzygyResear...'
+  links:
+  - url: https://huggingface.co/SyzygyResearch/Majorana-1
+    source: facet
+    card_title: null
+    card_description: null
+    citoid:
+      raw:
+        key: AP2NE8XG
+        version: 0
+        itemType: webpage
+        creators: []
+        tags: []
+        title: SyzygyResearch/Majorana-1 · Hugging Face
+        url: https://huggingface.co/SyzygyResearch/Majorana-1
+        abstractNote: Image-Text-to-Text model. Download, explore files and run it
+          on Hugging Face.
+        language: en
+        accessDate: '2026-12-09'
+        websiteTitle: huggingface.co
+      title: SyzygyResearch/Majorana-1 · Hugging Face
+      item_type: webpage
+      abstract: Image-Text-to-Text model. Download, explore files and run it on Hugging
+        Face.
+  all_post_uris:
+  - at://did:plc:cq4gg3odxz2pzmkx2fuac3u3/app.bsky.feed.post/3n47fej7hzc2i
+- post_uri: at://did:plc:ctphcgyhnllfluywokibtrgb/app.bsky.feed.post/3n47dyrwqkc2l
+  thread_root_uri: at://did:plc:ctphcgyhnllfluywokibtrgb/app.bsky.feed.post/3n47dyrwqkc2l
+  post_url: https://bsky.app/profile/did:plc:ctphcgyhnllfluywokibtrgb/post/3n47dyrwqkc2l
+  post_date: '2026-12-09T02:48:13.845Z'
+  liked_at: '2026-12-09T05:00:48.294421+00:00'
+  author_handle: davidcrespo.bsky.social
+  author_did: did:plc:ctphcgyhnllfluywokibtrgb
+  post_text: crazy
+  links:
+  - url: https://weightspacelabs.ai/theta/
+    source: card
+    card_title: Introducing Theta
+    card_description: 'Theta: the first foundation model of neural networks, by Weight
+      Space Labs.'
+    citoid:
+      raw:
+        key: W4MWB84A
+        version: 0
+        itemType: report
+        creators:
+        - firstName: Boris
+          lastName: Knyazev
+          creatorType: author
+        - firstName: Urban
+          lastName: Lutz
+          creatorType: author
+        - firstName: Damian
+          lastName: Falk
+          creatorType: author
+        - firstName: David
+          lastName: Jin
+          creatorType: author
+        - firstName: Aron
+          lastName: Asefaw
+          creatorType: author
+        - firstName: Léo
+          lastName: Meynent
+          creatorType: author
+        - firstName: Moritz
+          lastName: Grävinghoff
+          creatorType: author
+        - firstName: Tobias
+          lastName: Ettling
+          creatorType: author
+        - firstName: Konstantinos
+          lastName: Tzevelekakis
+          creatorType: author
+        - firstName: Rico
+          lastName: Städeli
+          creatorType: author
+        - firstName: Damian
+          lastName: Borth
+          creatorType: author
+        tags: []
+        title: 'Theta: A Foundation Model of Neural Networks'
+        date: '2026-12-08'
+        institution: Weight Space Labs
+        url: https://weightspacelabs.ai/theta/
+        abstractNote: 'Theta: the first foundation model of neural networks, by Weight
+          Space Labs.'
+        language: en
+        libraryCatalog: weightspacelabs.ai
+        accessDate: '2026-12-09'
+        shortTitle: Theta
+      title: 'Theta: A Foundation Model of Neural Networks'
+      authors:
+      - last: Knyazev
+        first: Boris
+      - last: Lutz
+        first: Urban
+      - last: Falk
+        first: Damian
+      - last: Jin
+        first: David
+      - last: Asefaw
+        first: Aron
+      - last: Meynent
+        first: Léo
+      - last: Grävinghoff
+        first: Moritz
+      - last: Ettling
+        first: Tobias
+      - last: Tzevelekakis
+        first: Konstantinos
+      - last: Städeli
+        first: Rico
+      - last: Borth
+        first: Damian
+      date: '2026-12-08'
+      item_type: report
+      publisher: Weight Space Labs
+      abstract: 'Theta: the first foundation model of neural networks, by Weight Space
+        Labs.'
+  all_post_uris:
+  - at://did:plc:ctphcgyhnllfluywokibtrgb/app.bsky.feed.post/3n47dyrwqkc2l
+- post_uri: at://did:plc:cq4gg3odxz2pzmkx2fuac3u3/app.bsky.feed.post/3n47e522dhc2i
+  thread_root_uri: at://did:plc:cq4gg3odxz2pzmkx2fuac3u3/app.bsky.feed.post/3n47e522dhc2i
+  post_url: https://bsky.app/profile/did:plc:cq4gg3odxz2pzmkx2fuac3u3/post/3n47e522dhc2i
+  post_date: '2026-12-09T02:50:36.570Z'
+  liked_at: '2026-12-09T04:36:15.905293+00:00'
+  author_handle: sungkim.bsky.social
+  author_did: did:plc:cq4gg3odxz2pzmkx2fuac3u3
+  post_text: 'Basil-1B: An open-sourced (weights, checkpoints, data, training and
+    inference code) novel looped uniform diffusion language model, trained from scratch
+    on ~90B tokens.
+
+
+    Blog: basil.rhinelab.ai
+
+    Weights: huggingface.co/collections/...
+
+    Code: github.com/Rhine-AI-Lab...'
+  links:
+  - url: https://basil.rhinelab.ai
+    source: facet
+    card_title: null
+    card_description: null
+    citoid:
+      raw:
+        key: LJ3BKWUY
+        version: 0
+        itemType: webpage
+        creators: []
+        tags: []
+        title: Basil 1B
+        websiteTitle: Basil 1B
+        url: https://basil.rhinelab.ai/
+        abstractNote: A 1-billion-parameter diffusion language model for reasoning,
+          trained from scratch on 89B tokens. Rhine AI Lab, University of Basel.
+        language: en
+        accessDate: '2026-12-09'
+      title: Basil 1B
+      item_type: webpage
+      abstract: A 1-billion-parameter diffusion language model for reasoning, trained
+        from scratch on 89B tokens. Rhine AI Lab, University of Basel.
+  - url: https://huggingface.co/collections/Rhine-AI/basil
+    source: facet
+    card_title: null
+    card_description: null
+    citoid:
+      raw:
+        key: AJIAAC6H
+        version: 0
+        itemType: webpage
+        creators: []
+        tags: []
+        title: Basil - a Rhine-AI Collection
+        url: https://huggingface.co/collections/Rhine-AI/basil
+        abstractNote: We’re on a journey to advance and democratize artificial intelligence
+          through open source and open science.
+        date: '2026-12-08'
+        language: en
+        accessDate: '2026-12-09'
+        websiteTitle: huggingface.co
+      title: Basil - a Rhine-AI Collection
+      date: '2026-12-08'
+      item_type: webpage
+      abstract: We’re on a journey to advance and democratize artificial intelligence
+        through open source and open science.
+  - url: https://github.com/Rhine-AI-Lab/basil
+    source: facet
+    card_title: null
+    card_description: null
+    citoid:
+      raw:
+        key: F66CKPS3
+        version: 0
+        itemType: computerProgram
+        creators: []
+        tags: []
+        url: https://github.com/Rhine-AI-Lab/basil
+        title: Rhine-AI-Lab/basil
+        libraryCatalog: GitHub
+        programmingLanguage: Python
+        extra: 'original-date: 2026-12-08T13:04:55Z'
+        date: '2026-12-09'
+        company: Rhine-AI-Lab
+        accessDate: '2026-12-09'
+      title: Rhine-AI-Lab/basil
+      date: '2026-12-09'
+      item_type: computerProgram
+  all_post_uris:
+  - at://did:plc:cq4gg3odxz2pzmkx2fuac3u3/app.bsky.feed.post/3n47e522dhc2i
+- post_uri: at://did:plc:ctphcgyhnllfluywokibtrgb/app.bsky.feed.post/3n46fzmufjc27
+  thread_root_uri: at://did:plc:ctphcgyhnllfluywokibtrgb/app.bsky.feed.post/3n46fzmufjc27
+  post_url: https://bsky.app/profile/did:plc:ctphcgyhnllfluywokibtrgb/post/3n46fzmufjc27
+  post_date: '2026-12-08T17:51:49.825Z'
+  liked_at: '2026-12-09T02:21:58.160783+00:00'
+  author_handle: davidcrespo.bsky.social
+  author_did: did:plc:ctphcgyhnllfluywokibtrgb
+  post_text: MacWhisper (www.macwhisper.com) just updated to include this model, and
+    it seems really good. the big one is noticeably faster and more accurate than
+    Parakeet v3
+  links:
+  - url: https://cohere.com/blog/transcribe-2
+    source: card
+    card_title: 'Cohere Transcribe 2: Open-Weight Speech Recognition | Cohere'
+    card_description: Cohere Transcribe 2 has the lowest English word error rate of
+      any open-weight model as of December 2026. It now comes with a 450M Nano model
+      and word-level timestamps.
+    citoid:
+      raw:
+        key: 3GJMAJB3
+        version: 0
+        itemType: webpage
+        creators: []
+        tags: []
+        title: 'Cohere Transcribe 2: Open-Weight Speech Recognition'
+        websiteTitle: Cohere
+        url: https://cohere.com/blog/transcribe-2
+        abstractNote: Cohere Transcribe 2 has the lowest English word error rate of
+          any open-weight model as of December 2026. It now comes with a 450M Nano
+          model and word-level timestamps.
+        language: en-US
+        accessDate: '2026-12-09'
+        shortTitle: Cohere Transcribe 2
+      title: 'Cohere Transcribe 2: Open-Weight Speech Recognition'
+      item_type: webpage
+      abstract: Cohere Transcribe 2 has the lowest English word error rate of any
+        open-weight model as of December 2026. It now comes with a 450M Nano model
+        and word-level timestamps.
+  - url: https://www.macwhisper.com/
+    source: facet
+    card_title: null
+    card_description: null
+    citoid:
+      raw:
+        key: 35LDJT9P
+        version: 0
+        itemType: webpage
+        creators: []
+        tags: []
+        title: MacWhisper
+        url: https://www.macwhisper.com/
+        abstractNote: MacWhisper transcribes audio, video, meetings, and system audio
+          locally on your Mac using Whisper, Parakeet and other AI models. Private,
+          fast, and available with free and Pro options.
+        language: en
+        accessDate: '2026-12-09'
+        websiteTitle: www.macwhisper.com
+      title: MacWhisper
+      item_type: webpage
+      abstract: MacWhisper transcribes audio, video, meetings, and system audio locally
+        on your Mac using Whisper, Parakeet and other AI models. Private, fast, and
+        available with free and Pro options.
+  all_post_uris:
+  - at://did:plc:ctphcgyhnllfluywokibtrgb/app.bsky.feed.post/3n46fzmufjc27
+- post_uri: at://did:plc:5l3i63aodscu7smtjzvphdze/app.bsky.feed.post/3n466kmgfjc27
+  thread_root_uri: at://did:plc:5l3i63aodscu7smtjzvphdze/app.bsky.feed.post/3n466kmgfjc27
+  post_url: https://bsky.app/profile/did:plc:5l3i63aodscu7smtjzvphdze/post/3n466kmgfjc27
+  post_date: '2026-12-08T15:38:09.858Z'
+  liked_at: '2026-12-09T00:48:43.819142+00:00'
+  author_handle: fubarchitect.com
+  author_did: did:plc:5l3i63aodscu7smtjzvphdze
+  post_text: 'ok, heavily ai-pilled friends
+
+
+    i understand why we see massive and rapid progress in code and math. this makes
+    sense to me, and feels obvious. both fields even have deterministic solvers of
+    various kinds.
+
+
+    why are you so confident this translates to everything?'
+  links:
+  - url: https://www.youtube.com/watch?v=BIqOeIc9mhc
+    source: thread
+    card_title: Moodymann   I Think Of Saturday 1(unreleased original version)
+    card_description: YouTube video by Moodymann
+    citoid:
+      raw:
+        key: THGNPTTM
+        version: 0
+        itemType: videoRecording
+        creators:
+        - name: Moodymann
+          creatorType: author
+        tags: []
+        title: Moodymann   I Think Of Saturday 1(unreleased original version)
+        url: https://www.youtube.com/watch?v=BIqOeIc9mhc
+        runningTime: '3:42'
+        date: '2020-12-20'
+        abstractNote: '#moodymann....footage taken 2018 during rehearsals'
+        libraryCatalog: YouTube
+        accessDate: '2026-12-09'
+      title: Moodymann   I Think Of Saturday 1(unreleased original version)
+      date: '2020-12-20'
+      item_type: videoRecording
+      abstract: '#moodymann....footage taken 2018 during rehearsals'
+  - url: https://github.com/to-json/wine-maschine-studio
+    source: quoted
+    card_title: null
+    card_description: null
+    citoid:
+      raw:
+        key: SBULZFM4
+        version: 0
+        itemType: computerProgram
+        creators:
+        - firstName: json
+          lastName: saxaphone
+          creatorType: programmer
+        tags: []
+        url: https://github.com/to-json/wine-maschine-studio
+        title: to-json/wine-maschine-studio
+        abstractNote: An arch package to set up maschine, with studio controller support,
+          in wine
+        libraryCatalog: GitHub
+        programmingLanguage: Python
+        extra: 'original-date: 2026-12-05T22:01:33Z'
+        date: '2026-12-08'
+        accessDate: '2026-12-09'
+      title: to-json/wine-maschine-studio
+      date: '2026-12-08'
+      item_type: computerProgram
+      abstract: An arch package to set up maschine, with studio controller support,
+        in wine
+  - url: https://fubarchitect.com/words/on-llms-and-law/
+    source: thread
+    card_title: On LLMs and Law
+    card_description: ''
+    citoid:
+      raw:
+        key: N89GKS3F
+        version: 0
+        itemType: webpage
+        url: https://fubarchitect.com/words/on-llms-and-law/
+        title: On LLMs and Law
+        accessDate: '2026-12-09'
+        websiteTitle: fubarchitect.com
+      title: On LLMs and Law
+      item_type: webpage
+  all_post_uris:
+  - at://did:plc:5l3i63aodscu7smtjzvphdze/app.bsky.feed.post/3n466kmgfjc27
 - post_uri: at://did:plc:3dz4xvhdemciftzsaonk5gu5/app.bsky.feed.post/3n45wbo4qbc2p
   thread_root_uri: at://did:plc:3dz4xvhdemciftzsaonk5gu5/app.bsky.feed.post/3n45wbo4qbc2p
   post_url: https://bsky.app/profile/did:plc:3dz4xvhdemciftzsaonk5gu5/post/3n45wbo4qbc2p

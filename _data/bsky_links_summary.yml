@@ -1,31 +1,31 @@
-entries_with_links: 2710
-total_links: 3306
-unique_domains: 1084
+entries_with_links: 2718
+total_links: 3319
+unique_domains: 1088
 top_domains:
 - domain: arxiv.org
   count: 260
 - domain: substack.com
   count: 193
 - domain: github.com
-  count: 105
+  count: 107
 - domain: simonwillison.net
   count: 84
 - domain: github.io
   count: 83
+- domain: huggingface.co
+  count: 56
 - domain: acm.org
   count: 56
 - domain: doi.org
   count: 55
-- domain: huggingface.co
-  count: 53
 - domain: nytimes.com
   count: 45
-- domain: youtu.be
+- domain: youtube.com
   count: 43
 top_accounts:
 - handle: davidcrespo.bsky.social
   did: did:plc:ctphcgyhnllfluywokibtrgb
-  count: 80
+  count: 82
 - handle: simonwillison.net
   did: did:plc:kft6lu4trxowqmter2b6vg6z
   count: 75
@@ -40,16 +40,16 @@ top_accounts:
   count: 39
 - handle: timkellogg.me
   did: did:plc:ckaz32jwl6t2cno6fmuw2nhn
-  count: 36
+  count: 38
 - handle: beenwrekt.bsky.social
   did: did:plc:oogxmzmgauh5ug2tfe5vc7wm
   count: 33
 - handle: dingdingpeng.the100.ci
   did: did:plc:gz53felr7btxgmbxae5aooxi
   count: 31
+- handle: sungkim.bsky.social
+  did: did:plc:cq4gg3odxz2pzmkx2fuac3u3
+  count: 29
 - handle: mariaa.bsky.social
   did: did:plc:y32vdst3y7r4f4pkrveb7jhi
   count: 28
-- handle: sungkim.bsky.social
-  did: did:plc:cq4gg3odxz2pzmkx2fuac3u3
-  count: 27
