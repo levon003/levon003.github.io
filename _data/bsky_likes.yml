@@ -1,3 +1,210 @@
+- post_uri: at://did:plc:ctphcgyhnllfluywokibtrgb/app.bsky.feed.post/3n4dfcjfuis2i
+  thread_root_uri: at://did:plc:ctphcgyhnllfluywokibtrgb/app.bsky.feed.post/3n4dfcjfuis2i
+  post_url: https://bsky.app/profile/did:plc:ctphcgyhnllfluywokibtrgb/post/3n4dfcjfuis2i
+  post_date: '2026-12-10T17:22:13.143Z'
+  liked_at: '2026-12-10T19:48:24.597276+00:00'
+  author_handle: davidcrespo.bsky.social
+  author_did: did:plc:ctphcgyhnllfluywokibtrgb
+  post_text: 15-minute interviews with 490k people in 8 days. this stuff is just mind-boggling.
+    social scientists please opine!
+  links:
+  - url: https://institute.anthropic.com/your-thoughts-on-ai/
+    source: card
+    card_title: Your thoughts on AI
+    card_description: In October 2026, we interviewed 490,074 people about what they
+      wanted from AI.
+    citoid:
+      raw:
+        key: 3WCYZN72
+        version: 0
+        itemType: webpage
+        creators: []
+        tags: []
+        title: Your thoughts on AI
+        url: https://institute.anthropic.com/your-thoughts-on-ai/
+        abstractNote: In October 2026, we interviewed 490,074 people about what they
+          wanted from AI.
+        language: en
+        accessDate: '2026-12-10'
+        websiteTitle: institute.anthropic.com
+      title: Your thoughts on AI
+      item_type: webpage
+      abstract: In October 2026, we interviewed 490,074 people about what they wanted
+        from AI.
+  all_post_uris:
+  - at://did:plc:ctphcgyhnllfluywokibtrgb/app.bsky.feed.post/3n4dfcjfuis2i
+- post_uri: at://did:plc:oogxmzmgauh5ug2tfe5vc7wm/app.bsky.feed.post/3n4d7owwa7c2s
+  thread_root_uri: at://did:plc:oogxmzmgauh5ug2tfe5vc7wm/app.bsky.feed.post/3n4d7owwa7c2s
+  post_url: https://bsky.app/profile/did:plc:oogxmzmgauh5ug2tfe5vc7wm/post/3n4d7owwa7c2s
+  post_date: '2026-12-10T15:41:47.513Z'
+  liked_at: '2026-12-10T19:47:15.271789+00:00'
+  author_handle: beenwrekt.bsky.social
+  author_did: did:plc:oogxmzmgauh5ug2tfe5vc7wm
+  post_text: I’m captivated by the AI text-detection controversy and decided to dip
+    my toes in, building an open-source clone of Pangram.
+  links:
+  - url: https://www.argmin.net/p/the-five-boxing-wizards-jump-quickly
+    source: card
+    card_title: The Five Boxing Wizards Jump Quickly
+    card_description: Dipping my toes into the AI text-detection controversy, I describe
+      how Pangram works and make another pitch for open-source AI.
+    citoid:
+      raw:
+        key: 8RUGTFK9
+        version: 0
+        itemType: webpage
+        creators:
+        - firstName: Ben
+          lastName: Recht
+          creatorType: author
+        tags: []
+        title: The Five Boxing Wizards Jump Quickly
+        url: https://www.argmin.net/p/the-five-boxing-wizards-jump-quickly
+        abstractNote: Dipping my toes into the AI text-detection controversy, I describe
+          how Pangram works and make another pitch for open-source AI.
+        date: '2026-12-10'
+        language: en
+        accessDate: '2026-12-10'
+        websiteTitle: www.argmin.net
+      title: The Five Boxing Wizards Jump Quickly
+      authors:
+      - last: Recht
+        first: Ben
+      date: '2026-12-10'
+      item_type: webpage
+      abstract: Dipping my toes into the AI text-detection controversy, I describe
+        how Pangram works and make another pitch for open-source AI.
+  all_post_uris:
+  - at://did:plc:oogxmzmgauh5ug2tfe5vc7wm/app.bsky.feed.post/3n4d7owwa7c2s
+- post_uri: at://did:plc:qjpvbyzdwaegs5wxqjckevvr/app.bsky.feed.post/3n4bazp7mx72y
+  thread_root_uri: at://did:plc:qjpvbyzdwaegs5wxqjckevvr/app.bsky.feed.post/3n4bazp7mx72y
+  post_url: https://bsky.app/profile/did:plc:qjpvbyzdwaegs5wxqjckevvr/post/3n4bazp7mx72y
+  post_date: '2026-12-09T21:00:22.765Z'
+  liked_at: '2026-12-10T18:13:20.226133+00:00'
+  author_handle: gottlieb-blasts.bsky.social
+  author_did: did:plc:qjpvbyzdwaegs5wxqjckevvr
+  post_text: Under and Over XXXVII
+  links: []
+  all_post_uris:
+  - at://did:plc:qjpvbyzdwaegs5wxqjckevvr/app.bsky.feed.post/3n4bazp7mx72y
+- post_uri: at://did:plc:qjpvbyzdwaegs5wxqjckevvr/app.bsky.feed.post/3n4d5edrsem2y
+  thread_root_uri: at://did:plc:qjpvbyzdwaegs5wxqjckevvr/app.bsky.feed.post/3n4d5edrsem2y
+  post_url: https://bsky.app/profile/did:plc:qjpvbyzdwaegs5wxqjckevvr/post/3n4d5edrsem2y
+  post_date: '2026-12-10T15:00:04.383Z'
+  liked_at: '2026-12-10T18:12:39.659386+00:00'
+  author_handle: gottlieb-blasts.bsky.social
+  author_did: did:plc:qjpvbyzdwaegs5wxqjckevvr
+  post_text: Under and Over XXXIX
+  links: []
+  all_post_uris:
+  - at://did:plc:qjpvbyzdwaegs5wxqjckevvr/app.bsky.feed.post/3n4d5edrsem2y
+- post_uri: at://did:plc:lcieujcfkv4jx7gehsvok3pr/app.bsky.feed.post/3n3uq7i4vpk2i
+  thread_root_uri: at://did:plc:lcieujcfkv4jx7gehsvok3pr/app.bsky.feed.post/3n3uq7i4vpk2i
+  post_url: https://bsky.app/profile/did:plc:lcieujcfkv4jx7gehsvok3pr/post/3n3uq7i4vpk2i
+  post_date: '2026-12-04T21:27:26.219Z'
+  liked_at: '2026-12-10T15:11:05.518239+00:00'
+  author_handle: anisota.net
+  author_did: did:plc:lcieujcfkv4jx7gehsvok3pr
+  post_text: 'It’s finally time… 🌾
+
+
+    Anisota’s Harvest, our annual “Bluesky Wrapped” experience, is officially open!
+
+
+    No sign-in required, check out a recap of your year on @bsky.app and in the Atmosphere,
+    dealt as a deck of cards.
+
+
+    anisota.net/harvest'
+  links:
+  - url: https://anisota.net/harvest
+    source: card
+    card_title: Anisota Harvest 2026 (Bluesky Wrapped)
+    card_description: A recap of your year on Bluesky, gathered from your own posts.
+      Anisota's Harvest is a Bluesky Wrapped-style year in review.
+    citoid:
+      raw:
+        key: VEFHEKAI
+        version: 0
+        itemType: webpage
+        creators:
+        - name: Anisota
+          creatorType: author
+        tags: []
+        title: Anisota for Bluesky · Be offline more and online better
+        websiteTitle: Anisota
+        abstractNote: A new, more peaceful kind of social media interface that helps
+          you be offline more and online better. For Bluesky and the Atmosphere.
+        url: https://anisota.net/harvest
+        language: en
+        accessDate: '2026-12-10'
+      title: Anisota for Bluesky · Be offline more and online better
+      item_type: webpage
+      abstract: A new, more peaceful kind of social media interface that helps you
+        be offline more and online better. For Bluesky and the Atmosphere.
+  all_post_uris:
+  - at://did:plc:lcieujcfkv4jx7gehsvok3pr/app.bsky.feed.post/3n3uq7i4vpk2i
+- post_uri: at://did:plc:2u7wzit7c2wwnn226h3fwanm/app.bsky.feed.post/3n3rybdacms2l
+  thread_root_uri: at://did:plc:2u7wzit7c2wwnn226h3fwanm/app.bsky.feed.post/3n3rybdacms2l
+  post_url: https://bsky.app/profile/did:plc:2u7wzit7c2wwnn226h3fwanm/post/3n3rybdacms2l
+  post_date: '2026-12-03T19:13:38.913Z'
+  liked_at: '2026-12-10T14:57:15.132773+00:00'
+  author_handle: straw-man-aj.bsky.social
+  author_did: did:plc:2u7wzit7c2wwnn226h3fwanm
+  post_text: I'm the only one who came in to our coworking space today, so no one
+    was around to enjoy my new dinosaur sweater ☹️🦖
+  links: []
+  all_post_uris:
+  - at://did:plc:2u7wzit7c2wwnn226h3fwanm/app.bsky.feed.post/3n3rybdacms2l
+- post_uri: at://did:plc:yjvayj5thzisljwor7yykhlx/app.bsky.feed.post/3n3wmn3quf22c
+  thread_root_uri: at://did:plc:yjvayj5thzisljwor7yykhlx/app.bsky.feed.post/3n3wmn3quf22c
+  post_url: https://bsky.app/profile/did:plc:yjvayj5thzisljwor7yykhlx/post/3n3wmn3quf22c
+  post_date: '2026-12-05T15:28:47.516Z'
+  liked_at: '2026-12-10T06:05:02.265843+00:00'
+  author_handle: grimalkina.bsky.social
+  author_did: did:plc:yjvayj5thzisljwor7yykhlx
+  post_text: "Presenting: Zotero Wrapped \n\nSongs, books, and end of year accomplishments\
+    \ are all well and good but let's reflect on what really mattered: your year with\
+    \ your citation manager! \U0001FAF6\n\nzotero-wrapped.pages.dev"
+  links:
+  - url: https://zotero-wrapped.pages.dev/
+    source: card
+    card_title: Zotero Wrapped
+    card_description: 'Your year in research, from your own Zotero library. Runs in
+      your browser: your library never leaves your computer.'
+    citoid:
+      raw:
+        key: AV8YTJV6
+        version: 0
+        itemType: webpage
+        creators: []
+        tags: []
+        title: Zotero Wrapped
+        url: https://zotero-wrapped.pages.dev/
+        abstractNote: 'Your year in research, from your own Zotero library. Runs in
+          your browser: your library never leaves your computer.'
+        language: en
+        accessDate: '2026-12-10'
+        websiteTitle: zotero-wrapped.pages.dev
+      title: Zotero Wrapped
+      item_type: webpage
+      abstract: 'Your year in research, from your own Zotero library. Runs in your
+        browser: your library never leaves your computer.'
+  all_post_uris:
+  - at://did:plc:yjvayj5thzisljwor7yykhlx/app.bsky.feed.post/3n3wmn3quf22c
+- post_uri: at://did:plc:r2467fdob7dnnmsaxws7c6cc/app.bsky.feed.post/3n4aonbme2s2s
+  thread_root_uri: at://did:plc:r2467fdob7dnnmsaxws7c6cc/app.bsky.feed.post/3n4aonbme2s2s
+  post_url: https://bsky.app/profile/did:plc:r2467fdob7dnnmsaxws7c6cc/post/3n4aonbme2s2s
+  post_date: '2026-12-09T15:31:18.524Z'
+  liked_at: '2026-12-10T00:06:05.836356+00:00'
+  author_handle: radishharmers.bsky.social
+  author_did: did:plc:r2467fdob7dnnmsaxws7c6cc
+  post_text: It pisses me off when people treat Levent Alpöge as math God. Levent
+    isn't God. The only God is Claude. Levent is just the random human chosen to receive
+    God's messages. He is as middling a nobody as the prophet Muhammad.
+  links: []
+  all_post_uris:
+  - at://did:plc:r2467fdob7dnnmsaxws7c6cc/app.bsky.feed.post/3n4aonbme2s2s
 - post_uri: at://did:plc:aq3qtb6wgydzt2d5snhkcfek/app.bsky.feed.post/3n4angmkwo22f
   thread_root_uri: at://did:plc:sg2e2kqdsdp2q2zl44txadbp/app.bsky.feed.post/3n4and4zpt224
   post_url: https://bsky.app/profile/did:plc:aq3qtb6wgydzt2d5snhkcfek/post/3n4angmkwo22f
