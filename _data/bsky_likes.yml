@@ -1,3 +1,100 @@
+- post_uri: at://did:plc:nlzmjyfv6loqtxyzvdcznwgf/app.bsky.feed.post/3n4foyq2jjk2z
+  thread_root_uri: at://did:plc:nlzmjyfv6loqtxyzvdcznwgf/app.bsky.feed.post/3n4foyq2jjk2z
+  post_url: https://bsky.app/profile/did:plc:nlzmjyfv6loqtxyzvdcznwgf/post/3n4foyq2jjk2z
+  post_date: '2026-12-11T15:21:01.462Z'
+  liked_at: '2026-12-11T17:12:42.994267+00:00'
+  author_handle: permadeath.com
+  author_did: did:plc:nlzmjyfv6loqtxyzvdcznwgf
+  post_text: 'on the AI-related meltdowns in the BattleTech and MegaMek community
+    over the past few days, and why these fights seem to be happening everywhere
+
+
+    can we learn anything from the wreckage? probably not, but let''s try!'
+  links:
+  - url: https://permadeath.com/3n4fosnfhh22h
+    source: card
+    card_title: Easy targets
+    card_description: AI just caused the worst case of friendly fire in BattleTech
+      history. What does that say about open source software in 2026?
+    citoid:
+      raw:
+        key: F39XJ2BJ
+        version: 0
+        itemType: webpage
+        creators: []
+        tags: []
+        title: Easy targets
+        websiteTitle: permablog
+        date: '2026-12-11'
+        url: https://permadeath.com/3n4fosnfhh22h
+        abstractNote: AI just caused the worst case of friendly fire in BattleTech
+          history. What does that say about open source software in 2026?
+        language: en
+        accessDate: '2026-12-11'
+      title: Easy targets
+      date: '2026-12-11'
+      item_type: webpage
+      abstract: AI just caused the worst case of friendly fire in BattleTech history.
+        What does that say about open source software in 2026?
+  all_post_uris:
+  - at://did:plc:nlzmjyfv6loqtxyzvdcznwgf/app.bsky.feed.post/3n4foyq2jjk2z
+- post_uri: at://did:plc:jxcabn5oqg4xlpflgoy4rmxr/app.bsky.feed.post/3n4d5oc5cjc2f
+  thread_root_uri: at://did:plc:jxcabn5oqg4xlpflgoy4rmxr/app.bsky.feed.post/3n4d5oc5cjc2f
+  post_url: https://bsky.app/profile/did:plc:jxcabn5oqg4xlpflgoy4rmxr/post/3n4d5oc5cjc2f
+  post_date: '2026-12-10T15:05:38.242Z'
+  liked_at: '2026-12-11T12:41:15.982475+00:00'
+  author_handle: elfprince13.mumak.app
+  author_did: did:plc:jxcabn5oqg4xlpflgoy4rmxr
+  post_text: love when companies have spines
+  links:
+  - url: https://blog.cloudflare.com/1111-withdrawal-from-belgium/
+    source: card
+    card_title: Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium
+    card_description: On January 2, 2027, as a result of a recent court order, Cloudflare
+      will stop offering its public DNS resolver 1.1.1.1 to users in Belgium. We have
+      serious concerns about the impact this will have on ...
+    citoid:
+      raw:
+        key: GKUYT5S8
+        version: 0
+        itemType: webpage
+        creators: []
+        tags: []
+        title: Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium
+        websiteTitle: Cloudflare Blog
+        date: '2026-12-10'
+        url: https://blog.cloudflare.com/1111-withdrawal-from-belgium/
+        abstractNote: On January 2, 2027, as a result of a recent court order, Cloudflare
+          will stop offering its public DNS resolver 1.1.1.1 to users in Belgium.
+          We have serious concerns about the impact this will have on Internet users
+          in Belgium, and about the broader implications for the open Internet.
+        language: en-us
+        accessDate: '2026-12-11'
+      title: Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium
+      date: '2026-12-10'
+      item_type: webpage
+      abstract: On January 2, 2027, as a result of a recent court order, Cloudflare
+        will stop offering its public DNS resolver 1.1.1.1 to users in Belgium. We
+        have serious concerns about the impact this will have on Internet users in
+        Belgium, and about the broader implications for the open Internet.
+  all_post_uris:
+  - at://did:plc:jxcabn5oqg4xlpflgoy4rmxr/app.bsky.feed.post/3n4d5oc5cjc2f
+- post_uri: at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3n4driov3hc2h
+  thread_root_uri: at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3n4driov3hc2h
+  post_url: https://bsky.app/profile/did:plc:flxq4uyjfotciovpw3x3fxnu/post/3n4driov3hc2h
+  post_date: '2026-12-10T21:00:25.109Z'
+  liked_at: '2026-12-11T06:22:34.696463+00:00'
+  author_handle: emollick.bsky.social
+  author_did: did:plc:flxq4uyjfotciovpw3x3fxnu
+  post_text: 'Yowza. Nano banana 3 in a single shot: "a stunning poster for hamlet,
+    made completely out of the text in act 3 scene 1" at 4000x6000 resolution.
+
+
+    Its all there there, from opening stage directions to the conclusion of the scene,
+    with the famous monologue in the forehead. From an '
+  links: []
+  all_post_uris:
+  - at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3n4driov3hc2h
 - post_uri: at://did:plc:ctphcgyhnllfluywokibtrgb/app.bsky.feed.post/3n4dfcjfuis2i
   thread_root_uri: at://did:plc:ctphcgyhnllfluywokibtrgb/app.bsky.feed.post/3n4dfcjfuis2i
   post_url: https://bsky.app/profile/did:plc:ctphcgyhnllfluywokibtrgb/post/3n4dfcjfuis2i
