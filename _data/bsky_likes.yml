@@ -1,3 +1,149 @@
+- post_uri: at://did:plc:ctphcgyhnllfluywokibtrgb/app.bsky.feed.post/3n4hykqdhq22l
+  thread_root_uri: at://did:plc:gttrfs4hfmrclyxvwkwcgpj7/app.bsky.feed.post/3n4hxldni6y2u
+  post_url: https://bsky.app/profile/did:plc:ctphcgyhnllfluywokibtrgb/post/3n4hykqdhq22l
+  post_date: '2026-12-12T13:17:28.888Z'
+  liked_at: '2026-12-12T17:14:57.759760+00:00'
+  author_handle: davidcrespo.bsky.social
+  author_did: did:plc:ctphcgyhnllfluywokibtrgb
+  post_text: ''
+  links:
+  - url: https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges
+    source: card
+    card_title: Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber
+      ranges | AISI Work
+    card_description: Kimi K3.1 Pro matches the performance of Claude Mythos 5 on
+      our new cyber ranges – the first open weight model to reach this capability
+      level.
+    citoid:
+      raw:
+        key: PVCT7T2B
+        version: 0
+        itemType: webpage
+        creators: []
+        tags: []
+        title: Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber
+          ranges | AISI Work
+        websiteTitle: AI Security Institute
+        abstractNote: Kimi K3.1 Pro matches the performance of Claude Mythos 5 on
+          our new cyber ranges – the first open weight model to reach this capability
+          level.
+        url: https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges
+        language: en
+        accessDate: '2026-12-12'
+      title: Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber
+        ranges | AISI Work
+      item_type: webpage
+      abstract: Kimi K3.1 Pro matches the performance of Claude Mythos 5 on our new
+        cyber ranges – the first open weight model to reach this capability level.
+  all_post_uris:
+  - at://did:plc:ctphcgyhnllfluywokibtrgb/app.bsky.feed.post/3n4hykqdhq22l
+- post_uri: at://did:plc:h25avmes6g7fgcddc3xj7qmg/app.bsky.feed.post/3n4gtpathy22e
+  thread_root_uri: at://did:plc:h25avmes6g7fgcddc3xj7qmg/app.bsky.feed.post/3n4gtpathy22e
+  post_url: https://bsky.app/profile/did:plc:h25avmes6g7fgcddc3xj7qmg/post/3n4gtpathy22e
+  post_date: '2026-12-12T02:17:51.943Z'
+  liked_at: '2026-12-12T04:45:59.317793+00:00'
+  author_handle: moultano.bsky.social
+  author_did: did:plc:h25avmes6g7fgcddc3xj7qmg
+  post_text: In a vacuum, "If I didn't do it somebody else would" seems more rational
+    than "I can't prevent it but I don't want it on my hands," but the latter instinct
+    is a way to acausally coordinate with everyone and agree to not do it.
+  links: []
+  all_post_uris:
+  - at://did:plc:h25avmes6g7fgcddc3xj7qmg/app.bsky.feed.post/3n4gtpathy22e
+- post_uri: at://did:plc:565ebob5f6hw33hjdkxty6qj/app.bsky.feed.post/3n4g76ttyhk2h
+  thread_root_uri: at://did:plc:565ebob5f6hw33hjdkxty6qj/app.bsky.feed.post/3n4g76ttyhk2h
+  post_url: https://bsky.app/profile/did:plc:565ebob5f6hw33hjdkxty6qj/post/3n4g76ttyhk2h
+  post_date: '2026-12-11T20:10:46.639Z'
+  liked_at: '2026-12-12T04:01:02.924656+00:00'
+  author_handle: tedunderwood.com
+  author_did: did:plc:565ebob5f6hw33hjdkxty6qj
+  post_text: The thing that is troubling me right now is that I see a bunch of forces
+    — the labs' desire for regulatory capture, govt desire for control, and uninformed
+    moral panic of anxious white-collar workers — converging on the likelihood of
+    nationalizing AI under a national security fra
+  links:
+  - url: https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance
+    source: thread
+    card_title: 'Exclusive: AI "soft nationalization" hits U.S. security clearance
+      snag'
+    card_description: Foreign ties, drug use and polyamory may bar some top AI researchers
+      from passing federal vetting.
+    citoid:
+      raw:
+        key: FUWW2UFZ
+        version: 0
+        itemType: webpage
+        creators:
+        - firstName: Sam Sabin,Madison
+          lastName: Mills
+          creatorType: author
+        tags: []
+        title: 'Exclusive: AI "soft nationalization" hits U.S. security clearance
+          snag'
+        websiteTitle: Axios
+        date: '2026-12-11'
+        url: https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance
+        abstractNote: Foreign ties, drug use and polyamory may bar some top AI researchers
+          from passing federal vetting.
+        language: en
+        accessDate: '2026-12-12'
+        shortTitle: Exclusive
+      title: 'Exclusive: AI "soft nationalization" hits U.S. security clearance snag'
+      authors:
+      - last: Mills
+        first: Sam Sabin,Madison
+      date: '2026-12-11'
+      item_type: webpage
+      abstract: Foreign ties, drug use and polyamory may bar some top AI researchers
+        from passing federal vetting.
+  all_post_uris:
+  - at://did:plc:565ebob5f6hw33hjdkxty6qj/app.bsky.feed.post/3n4g76ttyhk2h
+- post_uri: at://did:plc:allu5vs3gnm2wm7jzf4rad3r/app.bsky.feed.post/3n4ggmigv2c2q
+  thread_root_uri: at://did:plc:allu5vs3gnm2wm7jzf4rad3r/app.bsky.feed.post/3n4ggmigv2c2q
+  post_url: https://bsky.app/profile/did:plc:allu5vs3gnm2wm7jzf4rad3r/post/3n4ggmigv2c2q
+  post_date: '2026-12-11T22:23:40.629Z'
+  liked_at: '2026-12-12T02:23:35.012067+00:00'
+  author_handle: eriskii.net
+  author_did: did:plc:allu5vs3gnm2wm7jzf4rad3r
+  post_text: 'holy fuck holy fuck holy fuck holy fuck omg omg omg!!!!!!!!!!!!!!!
+
+
+    INKY 2 MINI BASE!!!!!!!!!!'
+  links:
+  - url: https://thinkingmachines.ai/news/inkling-2-mini-base/
+    source: card
+    card_title: Inkling 2 Mini Base
+    card_description: Today we are releasing Inkling 2 Mini Base to facilitate open
+      research into model character and alignment. This model is the base checkpoint
+      from which Inkling 2 Mini was post-trained.
+    citoid:
+      raw:
+        key: CSUGQCQ5
+        version: 0
+        itemType: webpage
+        creators:
+        - firstName: Thinking Machines
+          lastName: Lab
+          creatorType: author
+        tags: []
+        title: Inkling 2 Mini Base
+        websiteTitle: Thinking Machines Lab
+        url: https://thinkingmachines.ai/news/inkling-2-mini-base/
+        abstractNote: Today we are releasing Inkling 2 Mini Base to facilitate open
+          research into model character and alignment. This model is the base checkpoint
+          from which Inkling 2 Mini was post-trained.
+        language: en
+        accessDate: '2026-12-12'
+      title: Inkling 2 Mini Base
+      authors:
+      - last: Lab
+        first: Thinking Machines
+      item_type: webpage
+      abstract: Today we are releasing Inkling 2 Mini Base to facilitate open research
+        into model character and alignment. This model is the base checkpoint from
+        which Inkling 2 Mini was post-trained.
+  all_post_uris:
+  - at://did:plc:allu5vs3gnm2wm7jzf4rad3r/app.bsky.feed.post/3n4ggmigv2c2q
 - post_uri: at://did:plc:nlzmjyfv6loqtxyzvdcznwgf/app.bsky.feed.post/3n4foyq2jjk2z
   thread_root_uri: at://did:plc:nlzmjyfv6loqtxyzvdcznwgf/app.bsky.feed.post/3n4foyq2jjk2z
   post_url: https://bsky.app/profile/did:plc:nlzmjyfv6loqtxyzvdcznwgf/post/3n4foyq2jjk2z
