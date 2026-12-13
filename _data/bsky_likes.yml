@@ -1,3 +1,97 @@
+- post_uri: at://did:plc:pbvdchux22p3dblf47xgtq3m/app.bsky.feed.post/3n4jjmtknas2k
+  thread_root_uri: at://did:plc:pbvdchux22p3dblf47xgtq3m/app.bsky.feed.post/3n4jjmtknas2k
+  post_url: https://bsky.app/profile/did:plc:pbvdchux22p3dblf47xgtq3m/post/3n4jjmtknas2k
+  post_date: '2026-12-13T03:55:32.727Z'
+  liked_at: '2026-12-13T17:45:42.551170+00:00'
+  author_handle: stephenjudkins.bsky.social
+  author_did: did:plc:pbvdchux22p3dblf47xgtq3m
+  post_text: If you're willing to wait a couple hours per page of text—which honestly
+    could be pretty reasonable in some contexts—it is possible to run an extremely
+    capable LLM on a $600 laptop
+  links:
+  - url: https://burrittcenter.com/insights/ergo-on-a-16gb-laptop/
+    source: card
+    card_title: A 1.1-trillion-parameter AI on a $499 laptop, completely offline
+    card_description: Ken Rheingans used three drives to run Amazon’s 622 GB Ergo
+      model on an Acer with just 16 GB of RAM. With the Wi-Fi off, you can ask about
+      a confidential document and keep every page and every answer ...
+    citoid:
+      raw:
+        key: YHXGPFY5
+        version: 0
+        itemType: webpage
+        creators:
+        - firstName: Ken
+          lastName: Rheingans ·
+          creatorType: author
+        tags: []
+        title: A 1.1-trillion-parameter AI on a $499 laptop, completely offline
+        date: '2026-12-10'
+        url: https://burrittcenter.com/insights/ergo-on-a-16gb-laptop/
+        abstractNote: Ken Rheingans used three drives to run Amazon’s 622 GB Ergo
+          model on an Acer with just 16 GB of RAM. With the Wi-Fi off, you can ask
+          about a confidential document and keep every page and every answer on your
+          own computer.
+        language: en
+        accessDate: '2026-12-13'
+        websiteTitle: burrittcenter.com
+      title: A 1.1-trillion-parameter AI on a $499 laptop, completely offline
+      authors:
+      - last: Rheingans ·
+        first: Ken
+      date: '2026-12-10'
+      item_type: webpage
+      abstract: Ken Rheingans used three drives to run Amazon’s 622 GB Ergo model
+        on an Acer with just 16 GB of RAM. With the Wi-Fi off, you can ask about a
+        confidential document and keep every page and every answer on your own computer.
+  all_post_uris:
+  - at://did:plc:pbvdchux22p3dblf47xgtq3m/app.bsky.feed.post/3n4jjmtknas2k
+- post_uri: at://did:plc:gjqmj6z7sboffvvduvqd7oam/app.bsky.feed.post/3n4iqiavysc2o
+  thread_root_uri: at://did:plc:gjqmj6z7sboffvvduvqd7oam/app.bsky.feed.post/3n4iqiavysc2o
+  post_url: https://bsky.app/profile/did:plc:gjqmj6z7sboffvvduvqd7oam/post/3n4iqiavysc2o
+  post_date: '2026-12-12T20:25:35.413Z'
+  liked_at: '2026-12-13T00:02:19.961104+00:00'
+  author_handle: quantian.bsky.social
+  author_did: did:plc:gjqmj6z7sboffvvduvqd7oam
+  post_text: Sometime in 2027 it will be feasible for one person to run a Datacolada-style
+    forensic audit of every academic paper with numbers in it ever published and people
+    need to be honest about how many Dan Arielys will be found and how badly the general
+    public will react if academics go
+  links: []
+  all_post_uris:
+  - at://did:plc:gjqmj6z7sboffvvduvqd7oam/app.bsky.feed.post/3n4iqiavysc2o
+- post_uri: at://did:plc:ctphcgyhnllfluywokibtrgb/app.bsky.feed.post/3n4i3ractwc2g
+  thread_root_uri: at://did:plc:ctphcgyhnllfluywokibtrgb/app.bsky.feed.post/3n4i3ractwc2g
+  post_url: https://bsky.app/profile/did:plc:ctphcgyhnllfluywokibtrgb/post/3n4i3ractwc2g
+  post_date: '2026-12-12T14:14:48.197Z'
+  liked_at: '2026-12-12T21:36:15.073021+00:00'
+  author_handle: davidcrespo.bsky.social
+  author_did: did:plc:ctphcgyhnllfluywokibtrgb
+  post_text: 42% net good? this is by far the most positive polling for AI I've seen
+    in two years lol
+  links:
+  - url: https://www.washingtonpost.com/technology/2026/10/21/poll-finds-most-americans-disapprove-how-trump-handling-ai/
+    source: quoted_facet
+    card_title: null
+    card_description: null
+    citoid:
+      citoid_status: http_error
+  all_post_uris:
+  - at://did:plc:ctphcgyhnllfluywokibtrgb/app.bsky.feed.post/3n4i3ractwc2g
+- post_uri: at://did:plc:565ebob5f6hw33hjdkxty6qj/app.bsky.feed.post/3n4fsjfwre22q
+  thread_root_uri: at://did:plc:565ebob5f6hw33hjdkxty6qj/app.bsky.feed.post/3n4fsjfwgmc2q
+  post_url: https://bsky.app/profile/did:plc:565ebob5f6hw33hjdkxty6qj/post/3n4fsjfwre22q
+  post_date: '2026-12-11T16:24:02.494Z'
+  liked_at: '2026-12-12T21:33:07.950868+00:00'
+  author_handle: tedunderwood.com
+  author_did: did:plc:565ebob5f6hw33hjdkxty6qj
+  post_text: 'We should also tell students and colleagues: "Lots of people think they
+    can start with an AI first draft and then edit it *into* something lively that
+    has a mental model of the reader. Most of them are self-deceived. Don''t risk
+    it."'
+  links: []
+  all_post_uris:
+  - at://did:plc:565ebob5f6hw33hjdkxty6qj/app.bsky.feed.post/3n4fsjfwre22q
 - post_uri: at://did:plc:ctphcgyhnllfluywokibtrgb/app.bsky.feed.post/3n4hykqdhq22l
   thread_root_uri: at://did:plc:gttrfs4hfmrclyxvwkwcgpj7/app.bsky.feed.post/3n4hxldni6y2u
   post_url: https://bsky.app/profile/did:plc:ctphcgyhnllfluywokibtrgb/post/3n4hykqdhq22l
