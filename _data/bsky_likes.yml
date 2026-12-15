@@ -1,3 +1,210 @@
+- post_uri: at://did:plc:tas6hj2xjrqben5653v5kohk/app.bsky.feed.post/3n4fy7n3twx2k
+  thread_root_uri: at://did:plc:tas6hj2xjrqben5653v5kohk/app.bsky.feed.post/3n4fy7n3twx2k
+  post_url: https://bsky.app/profile/did:plc:tas6hj2xjrqben5653v5kohk/post/3n4fy7n3twx2k
+  post_date: '2026-12-11T18:05:56.890Z'
+  liked_at: '2026-12-14T19:45:11.811029+00:00'
+  author_handle: mmatt.net
+  author_did: did:plc:tas6hj2xjrqben5653v5kohk
+  post_text: he's a senior level prompter
+  links: []
+  all_post_uris:
+  - at://did:plc:tas6hj2xjrqben5653v5kohk/app.bsky.feed.post/3n4fy7n3twx2k
+- post_uri: at://did:plc:sefgphqp2xqwh2hawaixykwz/app.bsky.feed.post/3n4nehphhsc2j
+  thread_root_uri: at://did:plc:3gxyh4elwykcdnpci7gmqrvh/app.bsky.feed.post/3n4ndhgzntk2s
+  post_url: https://bsky.app/profile/did:plc:sefgphqp2xqwh2hawaixykwz/post/3n4nehphhsc2j
+  post_date: '2026-12-14T16:33:50.902Z'
+  liked_at: '2026-12-14T19:25:12.066023+00:00'
+  author_handle: esqueer.net
+  author_did: did:plc:sefgphqp2xqwh2hawaixykwz
+  post_text: A statutory licensing scheme like music copyright could potentially work
+    but it would be pennies each time like a music stream. Many publishing companies
+    have already struck licensing deals that effectively equate to pennies per work.
+  links: []
+  all_post_uris:
+  - at://did:plc:sefgphqp2xqwh2hawaixykwz/app.bsky.feed.post/3n4nehphhsc2j
+- post_uri: at://did:plc:qjpvbyzdwaegs5wxqjckevvr/app.bsky.feed.post/3n4njbvwr4o2v
+  thread_root_uri: at://did:plc:qjpvbyzdwaegs5wxqjckevvr/app.bsky.feed.post/3n4njbvwr4o2v
+  post_url: https://bsky.app/profile/did:plc:qjpvbyzdwaegs5wxqjckevvr/post/3n4njbvwr4o2v
+  post_date: '2026-12-14T18:00:05.060Z'
+  liked_at: '2026-12-14T19:02:47.136186+00:00'
+  author_handle: gottlieb-blasts.bsky.social
+  author_did: did:plc:qjpvbyzdwaegs5wxqjckevvr
+  post_text: Under and Over L
+  links: []
+  all_post_uris:
+  - at://did:plc:qjpvbyzdwaegs5wxqjckevvr/app.bsky.feed.post/3n4njbvwr4o2v
+- post_uri: at://did:plc:uyjvm2kqevlb4pa6sf63476h/app.bsky.feed.post/3n4nanne3b22j
+  thread_root_uri: at://did:plc:uyjvm2kqevlb4pa6sf63476h/app.bsky.feed.post/3n4nanne3b22j
+  post_url: https://bsky.app/profile/did:plc:uyjvm2kqevlb4pa6sf63476h/post/3n4nanne3b22j
+  post_date: '2026-12-14T15:25:35.053Z'
+  liked_at: '2026-12-14T16:32:00.031002+00:00'
+  author_handle: nickthesick.com
+  author_did: did:plc:uyjvm2kqevlb4pa6sf63476h
+  post_text: "\U0001F98A Firefox Sync, now in the Atmosphere.\n\nSync your bookmarks,\
+    \ passwords, history and tabs across devices with your existing Atmosphere account.\n\
+    \n\U0001FA90 Stored in your personal Space  \n\U0001F510 End-to-end encrypted\
+    \  \n\U0001F9E1 Open source & self-hostable\n\nNo Mozilla account required, just\
+    \ use your Atm"
+  links:
+  - url: https://at-fire-sync.nickthesick.com/setup#configure
+    source: thread
+    card_title: Set up Firefox Sync | AT Fire Sync
+    card_description: Sync Firefox bookmarks, tabs, history and passwords through
+      your own AT Protocol Space. AT Fire Sync is open source and you can host it
+      yourself.
+    citoid:
+      raw:
+        key: KJY2AMEV
+        version: 0
+        itemType: webpage
+        creators: []
+        tags: []
+        title: Set up Firefox Sync
+        websiteTitle: AT Fire Sync
+        url: https://at-fire-sync.nickthesick.com/setup
+        abstractNote: Connect Firefox on desktop, iPhone, iPad or Android with step-by-step
+          instructions and troubleshooting tips.
+        language: en
+        accessDate: '2026-12-15'
+      title: Set up Firefox Sync
+      item_type: webpage
+      abstract: Connect Firefox on desktop, iPhone, iPad or Android with step-by-step
+        instructions and troubleshooting tips.
+  - url: https://at-fire-sync.nickthesick.com/setup/android
+    source: thread
+    card_title: Set up Firefox Sync on Android | AT Fire Sync
+    card_description: Follow the pictures to connect Firefox to AT Fire Sync on your
+      computer, iPhone, iPad or Android device. Get help if you get stuck.
+    citoid:
+      raw:
+        key: CKHSIBJS
+        version: 0
+        itemType: webpage
+        creators: []
+        tags: []
+        title: Set up Firefox Sync on Android
+        websiteTitle: AT Fire Sync
+        url: https://at-fire-sync.nickthesick.com/setup/android
+        abstractNote: Follow the illustrated guide to connect Firefox on Android and
+          check your first sync.
+        language: en
+        accessDate: '2026-12-15'
+      title: Set up Firefox Sync on Android
+      item_type: webpage
+      abstract: Follow the illustrated guide to connect Firefox on Android and check
+        your first sync.
+  - url: https://at-fire-sync.nickthesick.com
+    source: thread
+    card_title: AT Fire Sync — Sync Firefox with your AT Protocol Space
+    card_description: Sync Firefox bookmarks, tabs, history and passwords through
+      your own AT Protocol Space. AT Fire Sync is open source and you can host it
+      yourself.
+    citoid:
+      raw:
+        key: 25GT3CNA
+        version: 0
+        itemType: webpage
+        creators: []
+        tags: []
+        title: AT Fire Sync — Sync Firefox with your AT Protocol Space
+        websiteTitle: AT Fire Sync
+        url: https://at-fire-sync.nickthesick.com/
+        abstractNote: Sync Firefox bookmarks, tabs, history and passwords through
+          your own AT Protocol Space. AT Fire Sync is open source and you can host
+          it yourself.
+        language: en
+        accessDate: '2026-12-15'
+      title: AT Fire Sync — Sync Firefox with your AT Protocol Space
+      item_type: webpage
+      abstract: Sync Firefox bookmarks, tabs, history and passwords through your own
+        AT Protocol Space. AT Fire Sync is open source and you can host it yourself.
+  - url: https://github.com/nperez0111/at-fire-sync
+    source: thread
+    card_title: 'GitHub - nperez0111/at-fire-sync: Firefox sync across devices via
+      atproto spaces'
+    card_description: Firefox sync across devices via atproto spaces. Contribute to
+      nperez0111/at-fire-sync development by creating an account on GitHub.
+    citoid:
+      raw:
+        key: R8SF2SK2
+        version: 0
+        itemType: computerProgram
+        creators:
+        - firstName: Nick
+          lastName: Perez
+          creatorType: programmer
+        tags: []
+        url: https://github.com/nperez0111/at-fire-sync
+        title: nperez0111/at-fire-sync
+        abstractNote: Firefox sync across devices via atproto spaces
+        libraryCatalog: GitHub
+        programmingLanguage: TypeScript
+        extra: 'original-date: 2026-12-14T10:15:17Z'
+        date: '2026-12-14'
+        rights: MPL-2.0
+        accessDate: '2026-12-15'
+      title: nperez0111/at-fire-sync
+      date: '2026-12-14'
+      item_type: computerProgram
+      abstract: Firefox sync across devices via atproto spaces
+  - url: https://at-fire-sync.nickthesick.com/settings
+    source: thread
+    card_title: null
+    card_description: null
+    citoid:
+      raw:
+        key: QFAEYVK2
+        version: 0
+        itemType: webpage
+        creators: []
+        tags: []
+        title: Account & devices
+        websiteTitle: AT Fire Sync
+        url: https://at-fire-sync.nickthesick.com/settings
+        abstractNote: Check your latest sync, manage connected devices and review
+          recovery options.
+        language: en
+        accessDate: '2026-12-15'
+      title: Account & devices
+      item_type: webpage
+      abstract: Check your latest sync, manage connected devices and review recovery
+        options.
+  - url: https://at-fire-sync.nickthesick.com/reset
+    source: thread
+    card_title: null
+    card_description: null
+    citoid:
+      raw:
+        key: 866N99UM
+        version: 0
+        itemType: webpage
+        creators: []
+        tags: []
+        title: Reset Firefox Sync
+        websiteTitle: AT Fire Sync
+        url: https://at-fire-sync.nickthesick.com/reset
+        abstractNote: Lost your recovery key? Review what resetting clears from your
+          Space and what stays on your devices.
+        language: en
+        accessDate: '2026-12-15'
+      title: Reset Firefox Sync
+      item_type: webpage
+      abstract: Lost your recovery key? Review what resetting clears from your Space
+        and what stays on your devices.
+  all_post_uris:
+  - at://did:plc:uyjvm2kqevlb4pa6sf63476h/app.bsky.feed.post/3n4nanne3b22j
+- post_uri: at://did:plc:5wm25vgenhgut3iqfjf4ozj5/app.bsky.feed.post/3n4lm232uqs24
+  thread_root_uri: at://did:plc:5wm25vgenhgut3iqfjf4ozj5/app.bsky.feed.post/3n4lm232uqs24
+  post_url: https://bsky.app/profile/did:plc:5wm25vgenhgut3iqfjf4ozj5/post/3n4lm232uqs24
+  post_date: '2026-12-13T23:44:03.767Z'
+  liked_at: '2026-12-14T08:56:48.358357+00:00'
+  author_handle: eugenevinitsky.bsky.social
+  author_did: did:plc:5wm25vgenhgut3iqfjf4ozj5
+  post_text: It is both true that AI review of papers to find fraud will be valuable
+    and that many of the proponents of this will do so to undermine existing institutions
+  links: []
+  all_post_uris:
+  - at://did:plc:5wm25vgenhgut3iqfjf4ozj5/app.bsky.feed.post/3n4lm232uqs24
 - post_uri: at://did:plc:pbvdchux22p3dblf47xgtq3m/app.bsky.feed.post/3n4jjmtknas2k
   thread_root_uri: at://did:plc:pbvdchux22p3dblf47xgtq3m/app.bsky.feed.post/3n4jjmtknas2k
   post_url: https://bsky.app/profile/did:plc:pbvdchux22p3dblf47xgtq3m/post/3n4jjmtknas2k
