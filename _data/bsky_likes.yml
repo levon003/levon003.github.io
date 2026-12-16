@@ -1,3 +1,190 @@
+- post_uri: at://did:plc:6rdthm3ihpqfd7vn2q2ktjrz/app.bsky.feed.post/3n43ue7ri2s2d
+  thread_root_uri: at://did:plc:6rdthm3ihpqfd7vn2q2ktjrz/app.bsky.feed.post/3n43ue7ri2s2d
+  post_url: https://bsky.app/profile/did:plc:6rdthm3ihpqfd7vn2q2ktjrz/post/3n43ue7ri2s2d
+  post_date: '2026-12-07T17:30:18.367Z'
+  liked_at: '2026-12-15T23:44:36.501266+00:00'
+  author_handle: colin-fraser.net
+  author_did: did:plc:6rdthm3ihpqfd7vn2q2ktjrz
+  post_text: Alright I spent all my Pangram money. I scanned fragments from about
+    11,000 distinct pre-2022 pages, most of which I harvested myself from the internet.
+    This was not a uniform sample; I was targeting areas I thought I would find false
+    positives. Zero of these were flagged as AI i
+  links: []
+  all_post_uris:
+  - at://did:plc:6rdthm3ihpqfd7vn2q2ktjrz/app.bsky.feed.post/3n43ue7ri2s2d
+- post_uri: at://did:plc:rbamsrq5xdc25fdrmiicvi3f/app.bsky.feed.post/3n4pcekq76k2o
+  thread_root_uri: at://did:plc:rbamsrq5xdc25fdrmiicvi3f/app.bsky.feed.post/3n4pcekq76k2o
+  post_url: https://bsky.app/profile/did:plc:rbamsrq5xdc25fdrmiicvi3f/post/3n4pcekq76k2o
+  post_date: '2026-12-15T11:01:37.272Z'
+  liked_at: '2026-12-15T23:39:21.300266+00:00'
+  author_handle: ruben.the100.ci
+  author_did: did:plc:rbamsrq5xdc25fdrmiicvi3f
+  post_text: it's so tedious.
+  links:
+  - url: https://statmodeling.stat.columbia.edu/2026/11/17/the-2026-pangram-social-justice-misinformation-wars-collective-understanding-of-binary-classification-takes-a-hit/
+    source: thread
+    card_title: "\nThe 2026 Pangram social justice misinformation wars: Collective\
+      \ understanding of binary classification takes a hit | Statistical Modeling,\
+      \ Causal Inference, and Social Science\t"
+    card_description: ''
+    citoid:
+      raw:
+        key: FEFKVVPS
+        version: 0
+        itemType: webpage
+        url: https://statmodeling.stat.columbia.edu/2026/11/17/the-2026-pangram-social-justice-misinformation-wars-collective-understanding-of-binary-classification-takes-a-hit/
+        title: 'The 2026 Pangram social justice misinformation wars: Collective understanding
+          of binary classification takes a hit | Statistical Modeling, Causal Inference,
+          and Social Science'
+        accessDate: '2026-11-18'
+        websiteTitle: statmodeling.stat.columbia.edu
+      title: 'The 2026 Pangram social justice misinformation wars: Collective understanding
+        of binary classification takes a hit | Statistical Modeling, Causal Inference,
+        and Social Science'
+      item_type: webpage
+  all_post_uris:
+  - at://did:plc:rbamsrq5xdc25fdrmiicvi3f/app.bsky.feed.post/3n4pcekq76k2o
+- post_uri: at://did:plc:p3atykn6bqopk3gxznhu2465/app.bsky.feed.post/3n4q5ojhyik2h
+  thread_root_uri: at://did:plc:p3atykn6bqopk3gxznhu2465/app.bsky.feed.post/3n4q5ojhyik2h
+  post_url: https://bsky.app/profile/did:plc:p3atykn6bqopk3gxznhu2465/post/3n4q5ojhyik2h
+  post_date: '2026-12-15T19:10:22.530Z'
+  liked_at: '2026-12-15T23:36:07.374319+00:00'
+  author_handle: icmlconf.bsky.social
+  author_did: did:plc:p3atykn6bqopk3gxznhu2465
+  post_text: 'For #ICML2027, submissions will cost $20 each. All fees are paid directly
+    to OpenReview, complying with their new requirement, supporting this critical
+    infrastructure. Discounts available for submissions from low-income countries.
+
+
+    Blog post: blog.icml.cc/2026/12/15/i...'
+  links:
+  - url: https://blog.icml.cc/2026/12/15/introducing-icml-submission-fees/
+    source: card
+    card_title: Introducing ICML submission fees – ICML Blog
+    card_description: ''
+    citoid:
+      raw:
+        key: TMNNSIG3
+        version: 0
+        itemType: blogPost
+        creators:
+        - firstName: Gautam
+          lastName: Kamath
+          creatorType: author
+        tags: []
+        date: '2026-12-15'
+        url: https://blog.icml.cc/2026/12/15/introducing-icml-submission-fees/
+        title: Introducing ICML submission fees – ICML Blog
+        language: en-US
+        accessDate: '2026-12-16'
+      title: Introducing ICML submission fees – ICML Blog
+      authors:
+      - last: Kamath
+        first: Gautam
+      date: '2026-12-15'
+      item_type: blogPost
+  all_post_uris:
+  - at://did:plc:p3atykn6bqopk3gxznhu2465/app.bsky.feed.post/3n4q5ojhyik2h
+- post_uri: at://did:plc:2tt6dl3e5xovlcf2tzhzzy3m/app.bsky.feed.post/3n4pp4bef6k2c
+  thread_root_uri: at://did:plc:2tt6dl3e5xovlcf2tzhzzy3m/app.bsky.feed.post/3n4pp4bef6k2c
+  post_url: https://bsky.app/profile/did:plc:2tt6dl3e5xovlcf2tzhzzy3m/post/3n4pp4bef6k2c
+  post_date: '2026-12-15T14:49:37.657Z'
+  liked_at: '2026-12-15T20:13:18.243246+00:00'
+  author_handle: ianhussey.mmmdata.io
+  author_did: did:plc:2tt6dl3e5xovlcf2tzhzzy3m
+  post_text: "Do the citations matter? A \U0001F9F5:\n\nAn article far outside my\
+    \ field cited my work, but cited it (and other articles) for totally irrelevant\
+    \ claims - an LLM hallucination hallmark.\n\nI am very pleasantly surprised to\
+    \ see it was retracted after I contacted the editor. \n\njpharmsci.org/art"
+  links:
+  - url: https://jpharmsci.org/article/S0022-3549(26)00179-6/fulltext
+    source: card
+    card_title: 'RETRACTED: Comment on “A quantitative metric of immune responses
+      with applications in vaccines, cancer immunity, autoimmunity, and anti-drug
+      antibody monitoring”'
+    card_description: 'This article has been retracted: please see Elsevier policy
+      on Article Correction,
+
+      Retraction and Removal (https://www.elsevier.com/about/policies-and-standards/article-withdrawal).This
+
+      article has be...'
+    citoid:
+      raw:
+        key: 3KJ7J753
+        version: 0
+        itemType: journalArticle
+        creators:
+        - firstName: Shobana
+          lastName: Chandrasekar
+          creatorType: author
+        - firstName: Rohith Krishn M.
+          lastName: K
+          creatorType: author
+        - firstName: Umesh
+          lastName: Kumar
+          creatorType: author
+        tags: []
+        title: 'RETRACTED: Comment on “A quantitative metric of immune responses with
+          applications in vaccines, cancer immunity, autoimmunity, and anti-drug antibody
+          monitoring”'
+        url: https://jpharmsci.org/article/S0022-3549(26)00179-6/abstract
+        date: '2026-09-01'
+        publicationTitle: Journal of Pharmaceutical Sciences
+        journalAbbreviation: JPharmSci
+        volume: '115'
+        issue: '9'
+        publisher: Elsevier
+        DOI: 10.1016/j.xphs.2026.104330
+        language: English
+        ISSN: 0022-3549, 1520-6017
+        extra: 'PMID: 42142658'
+        libraryCatalog: jpharmsci.org
+        accessDate: '2026-12-16'
+        shortTitle: RETRACTED
+      title: 'RETRACTED: Comment on “A quantitative metric of immune responses with
+        applications in vaccines, cancer immunity, autoimmunity, and anti-drug antibody
+        monitoring”'
+      authors:
+      - last: Chandrasekar
+        first: Shobana
+      - last: K
+        first: Rohith Krishn M.
+      - last: Kumar
+        first: Umesh
+      date: '2026-09-01'
+      item_type: journalArticle
+      doi: 10.1016/j.xphs.2026.104330
+      publisher: Journal of Pharmaceutical Sciences
+  all_post_uris:
+  - at://did:plc:2tt6dl3e5xovlcf2tzhzzy3m/app.bsky.feed.post/3n4pp4bef6k2c
+- post_uri: at://did:plc:3l5ms4iijx5fedh33tgh27tj/app.bsky.feed.post/3n4or3giefk2q
+  thread_root_uri: at://did:plc:nr446fjna2ns3cllixr5sxc7/app.bsky.feed.post/3n4opgv5d5225
+  post_url: https://bsky.app/profile/did:plc:3l5ms4iijx5fedh33tgh27tj/post/3n4or3giefk2q
+  post_date: '2026-12-15T05:52:17.223Z'
+  liked_at: '2026-12-15T08:16:26.514191+00:00'
+  author_handle: chadbarb.bsky.social
+  author_did: did:plc:3l5ms4iijx5fedh33tgh27tj
+  post_text: 'Reminds me of how stricter allergen-labeling laws led food manufacturers
+    to ADD sesame to foods that didn''t previously have it!
+
+    www.choicesmagazine.org/choices-maga...'
+  links:
+  - url: https://www.choicesmagazine.org/choices-magazine/submitted-articles/unintended-consequences-of-allergen-food-labeling
+    source: card
+    card_title: 2nd Quarter 2025 | Choices Magazine Online
+    card_description: ''
+    citoid:
+      raw:
+        url: https://www.choicesmagazine.org/choices-magazine/submitted-articles/unintended-consequences-of-allergen-food-labeling
+        itemType: webpage
+        title: 2nd Quarter 2025 | Choices Magazine Online
+        language: en
+        accessDate: '2026-12-16'
+        websiteTitle: www.choicesmagazine.org
+      title: 2nd Quarter 2025 | Choices Magazine Online
+      item_type: webpage
+  all_post_uris:
+  - at://did:plc:3l5ms4iijx5fedh33tgh27tj/app.bsky.feed.post/3n4or3giefk2q
 - post_uri: at://did:plc:tas6hj2xjrqben5653v5kohk/app.bsky.feed.post/3n4fy7n3twx2k
   thread_root_uri: at://did:plc:tas6hj2xjrqben5653v5kohk/app.bsky.feed.post/3n4fy7n3twx2k
   post_url: https://bsky.app/profile/did:plc:tas6hj2xjrqben5653v5kohk/post/3n4fy7n3twx2k
