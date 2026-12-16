@@ -1,3 +1,509 @@
+- post_uri: at://did:plc:vksrbj3uhjpzqe42stamobyw/app.bsky.feed.post/3n3r7m72xus22
+  thread_root_uri: at://did:plc:vksrbj3uhjpzqe42stamobyw/app.bsky.feed.post/3n3r7m72xus22
+  post_url: https://bsky.app/profile/did:plc:vksrbj3uhjpzqe42stamobyw/post/3n3r7m72xus22
+  post_date: '2026-12-03T11:52:20.103Z'
+  liked_at: '2026-12-16T15:37:55.956399+00:00'
+  author_handle: mattbarnum.bsky.social
+  author_did: did:plc:vksrbj3uhjpzqe42stamobyw
+  post_text: 'New: Homework has fallen out of favor in American schools. Why? "Research
+    clearly shows" homework isn''t effective, many claim. The reality: research shows
+    no such thing. Yet students are doing far less homework than they used—a profound
+    change in American childhood.
+
+    www.chalkbeat'
+  links:
+  - url: https://www.chalkbeat.org/2026/12/03/why-homework-is-disappearing-from-american-schools/
+    source: card
+    card_title: Millions of kids are doing less homework. What if the skeptics got
+      it wrong?
+    card_description: Homework became controversial as teachers questioned whether
+      it was fair or even effective. But there may be real downsides to cutting back.
+    citoid:
+      raw:
+        key: KVT9Q53G
+        version: 0
+        itemType: webpage
+        creators: []
+        tags: []
+        title: Millions of kids are doing less homework. What if the skeptics got
+          it wrong?
+        websiteTitle: Chalkbeat
+        date: '2026-12-03'
+        url: https://www.chalkbeat.org/2026/12/03/why-homework-is-disappearing-from-american-schools/
+        abstractNote: Homework became controversial as teachers questioned whether
+          it was fair or even effective. But there may be real downsides to cutting
+          back.
+        language: en
+        accessDate: '2026-12-16'
+      title: Millions of kids are doing less homework. What if the skeptics got it
+        wrong?
+      date: '2026-12-03'
+      item_type: webpage
+      abstract: Homework became controversial as teachers questioned whether it was
+        fair or even effective. But there may be real downsides to cutting back.
+  all_post_uris:
+  - at://did:plc:vksrbj3uhjpzqe42stamobyw/app.bsky.feed.post/3n3r7m72xus22
+- post_uri: at://did:plc:aexevhwfk5oz5vmv4bljwows/app.bsky.feed.post/3n4s6ibw2tm2z
+  thread_root_uri: at://did:plc:aexevhwfk5oz5vmv4bljwows/app.bsky.feed.post/3n4s6ibw2tm2z
+  post_url: https://bsky.app/profile/did:plc:aexevhwfk5oz5vmv4bljwows/post/3n4s6ibw2tm2z
+  post_date: '2026-12-16T14:30:06.435662+00:00'
+  liked_at: '2026-12-16T15:19:17.500403+00:00'
+  author_handle: haldaume3.bsky.social
+  author_did: did:plc:aexevhwfk5oz5vmv4bljwows
+  post_text: 'Can You Make It Sound Like You? Post-Editing LLM Text for Personal Style
+
+
+    81 people post-edited LLM drafts for writing where their personal style matters
+    (pre-registered). Editing moved the text toward their own style & away from the
+    LLM''s.'
+  links:
+  - url: https://hal3.name/docs/daume26postedit.pdf
+    source: thread
+    card_title: null
+    card_description: null
+    citoid:
+      citoid_status: http_error
+  all_post_uris:
+  - at://did:plc:aexevhwfk5oz5vmv4bljwows/app.bsky.feed.post/3n4s6ibw2tm2z
+- post_uri: at://did:plc:m6ap5q4z7josicg7jccpu4ni/app.bsky.feed.post/3n4p6eznvm22p
+  thread_root_uri: at://did:plc:m6ap5q4z7josicg7jccpu4ni/app.bsky.feed.post/3n4p6eznvm22p
+  post_url: https://bsky.app/profile/did:plc:m6ap5q4z7josicg7jccpu4ni/post/3n4p6eznvm22p
+  post_date: '2026-12-15T09:50:17.960Z'
+  liked_at: '2026-12-16T14:23:30.825446+00:00'
+  author_handle: tomaarsen.com
+  author_did: did:plc:m6ap5q4z7josicg7jccpu4ni
+  post_text: '🔎 Kimi K3 (with Claude Code) built a search engine that found all 10
+    nearest neighbors for all 30 test queries.
+
+
+    Yet it scored 0 points 😅
+
+
+    That''s one of 47 tasks in Search-Engine Bench, a new benchmark for coding agents
+    🧵'
+  links:
+  - url: https://search-engine-bench.github.io/
+    source: thread
+    card_title: Search-Engine Bench — Benchmarking Coding Agents on Building and Optimizing
+      Search Engines
+    card_description: Search-Engine Bench evaluates coding agents on implementing
+      and optimizing real search systems under fixed resource constraints.
+    citoid:
+      raw:
+        key: T226CWSN
+        version: 0
+        itemType: webpage
+        url: https://search-engine-bench.github.io/
+        title: Search-Engine Bench — Benchmarking Coding Agents on Building and Optimizing
+          Search Engines
+        abstractNote: Search-Engine Bench evaluates coding agents on implementing
+          and optimizing real search systems under fixed resource constraints.
+        accessDate: '2026-12-16'
+        websiteTitle: search-engine-bench.github.io
+      title: Search-Engine Bench — Benchmarking Coding Agents on Building and Optimizing
+        Search Engines
+      item_type: webpage
+      abstract: Search-Engine Bench evaluates coding agents on implementing and optimizing
+        real search systems under fixed resource constraints.
+  - url: https://huggingface.co/papers/2612.16984
+    source: thread
+    card_title: Paper page - Can Coding Agents Build Search Engines?
+    card_description: Join the discussion on this paper page
+    citoid:
+      raw:
+        key: 7WG7GD52
+        version: 0
+        itemType: webpage
+        creators: []
+        tags: []
+        title: Paper page - Can Coding Agents Build Search Engines?
+        url: https://huggingface.co/papers/2612.16984
+        abstractNote: Join the discussion on this paper page
+        date: '2026-12-11'
+        language: en
+        accessDate: '2026-12-16'
+        websiteTitle: huggingface.co
+      title: Paper page - Can Coding Agents Build Search Engines?
+      date: '2026-12-11'
+      item_type: webpage
+      abstract: Join the discussion on this paper page
+  - url: https://github.com/VectorSpaceLab/Search-Engine-Bench
+    source: thread
+    card_title: GitHub - VectorSpaceLab/Search-Engine-Bench
+    card_description: Contribute to VectorSpaceLab/Search-Engine-Bench development
+      by creating an account on GitHub.
+    citoid:
+      raw:
+        key: F2P9Q9MK
+        version: 0
+        itemType: computerProgram
+        creators: []
+        tags: []
+        url: https://github.com/VectorSpaceLab/Search-Engine-Bench
+        title: VectorSpaceLab/Search-Engine-Bench
+        libraryCatalog: GitHub
+        programmingLanguage: Python
+        extra: 'original-date: 2026-08-25T12:13:49Z'
+        date: '2026-12-16'
+        rights: Apache-2.0
+        company: VectorSpaceLab
+        accessDate: '2026-12-16'
+      title: VectorSpaceLab/Search-Engine-Bench
+      date: '2026-12-16'
+      item_type: computerProgram
+  all_post_uris:
+  - at://did:plc:m6ap5q4z7josicg7jccpu4ni/app.bsky.feed.post/3n4p6eznvm22p
+- post_uri: at://did:plc:qjpvbyzdwaegs5wxqjckevvr/app.bsky.feed.post/3n4qxwfrpqc2c
+  thread_root_uri: at://did:plc:qjpvbyzdwaegs5wxqjckevvr/app.bsky.feed.post/3n4qxwfrpqc2c
+  post_url: https://bsky.app/profile/did:plc:qjpvbyzdwaegs5wxqjckevvr/post/3n4qxwfrpqc2c
+  post_date: '2026-12-16T03:00:04.354Z'
+  liked_at: '2026-12-16T07:11:15.669374+00:00'
+  author_handle: gottlieb-blasts.bsky.social
+  author_did: did:plc:qjpvbyzdwaegs5wxqjckevvr
+  post_text: Blues LII
+  links: []
+  all_post_uris:
+  - at://did:plc:qjpvbyzdwaegs5wxqjckevvr/app.bsky.feed.post/3n4qxwfrpqc2c
+- post_uri: at://did:plc:lw5dadzkguntwgkj2jxmulxk/app.bsky.feed.post/3n4qcj7duhk24
+  thread_root_uri: at://did:plc:lw5dadzkguntwgkj2jxmulxk/app.bsky.feed.post/3n4qcj7duhk24
+  post_url: https://bsky.app/profile/did:plc:lw5dadzkguntwgkj2jxmulxk/post/3n4qcj7duhk24
+  post_date: '2026-12-15T20:36:52.842Z'
+  liked_at: '2026-12-16T07:10:59.088411+00:00'
+  author_handle: daniloc.xyz
+  author_did: did:plc:lw5dadzkguntwgkj2jxmulxk
+  post_text: real ball knowers can spot it without pangram
+  links: []
+  all_post_uris:
+  - at://did:plc:lw5dadzkguntwgkj2jxmulxk/app.bsky.feed.post/3n4qcj7duhk24
+- post_uri: at://did:plc:cq4gg3odxz2pzmkx2fuac3u3/app.bsky.feed.post/3n4qtldpdi227
+  thread_root_uri: at://did:plc:cq4gg3odxz2pzmkx2fuac3u3/app.bsky.feed.post/3n4qtldpdi227
+  post_url: https://bsky.app/profile/did:plc:cq4gg3odxz2pzmkx2fuac3u3/post/3n4qtldpdi227
+  post_date: '2026-12-16T01:42:18.136Z'
+  liked_at: '2026-12-16T07:09:11.360382+00:00'
+  author_handle: sungkim.bsky.social
+  author_did: did:plc:cq4gg3odxz2pzmkx2fuac3u3
+  post_text: 'Google proved that hash tables provably need randomness!
+
+
+    They''ve proved randomness is necessary: no deterministic data structure with
+    linear memory gets constant-time inserts and lookups, not even amortized. Force
+    O(1) lookups, and inserts blow up to polynomial time
+
+
+    Paper: arxi'
+  links:
+  - url: https://arxiv.org/abs/2612.15100
+    source: facet
+    card_title: null
+    card_description: null
+    citoid:
+      raw:
+        key: 6EGFX9SI
+        version: 0
+        itemType: preprint
+        creators:
+        - firstName: Sorrachai
+          lastName: Yingchareonthawornchai
+          creatorType: author
+        - firstName: Goran
+          lastName: Zuzic
+          creatorType: author
+        tags:
+        - tag: Data Structures and Algorithms (cs.DS)
+          type: 1
+        - tag: 'FOS: Computer and information sciences'
+          type: 1
+        title: Constant-Time Dynamic Dictionaries Need Randomness
+        repository: arXiv
+        date: '2026-12-10'
+        DOI: 10.48550/ARXIV.2612.15100
+        url: https://arxiv.org/abs/2612.15100
+        rights: Creative Commons Attribution 4.0 International
+        abstractNote: "Can we derandomize hash tables? For a fixed set of keys, such\
+          \ a deterministic structure exists, by a classical theorem of Fredman, Komlós\
+          \ and Szemerédi. Whether one exists for a dynamic dictionary is the first\
+          \ problem on Thorup's list of open problems in memory of Pătraşcu; they\
+          \ regarded it as the most important derandomization problem left in theoretical\
+          \ computer science apart from $\\mathrm{RP} = \\mathrm{P}$.\n We prove that\
+          \ no deterministic data structure maintains a set of $N$ keys from a universe\
+          \ of size $N^2$ in $O(N)$ words of memory with constant time per insertion\
+          \ and lookup, not even amortized. In fact, we prove a stronger bound in\
+          \ the cell-probe model. Starting from the empty set, there exists a sequence\
+          \ of $O(N)$ insertions and lookups that takes $Ω(N\\log\\log\\log N)$ time.\
+          \ The bound follows from a trade-off: if lookups take constant time, then\
+          \ insertions take polynomial time. Lower bounds of this kind were known\
+          \ for restricted classes of hashing schemes. We also completely classify\
+          \ the key lengths for which constant time is possible: keys of at most $\\\
+          log N + O(\\log\\log N)$ bits and keys of $N^{Ω(1)}$ bits, and no others.\
+          \ The proof uses an adversary that looks at the contents of the memory before\
+          \ it chooses the next operation. All main results have been formally verified\
+          \ in Lean."
+        libraryCatalog: DOI.org (Datacite)
+        accessDate: '2026-12-16'
+      title: Constant-Time Dynamic Dictionaries Need Randomness
+      authors:
+      - last: Yingchareonthawornchai
+        first: Sorrachai
+      - last: Zuzic
+        first: Goran
+      date: '2026-12-10'
+      item_type: preprint
+      doi: 10.48550/ARXIV.2612.15100
+      publisher: arXiv
+      abstract: "Can we derandomize hash tables? For a fixed set of keys, such a deterministic\
+        \ structure exists, by a classical theorem of Fredman, Komlós and Szemerédi.\
+        \ Whether one exists for a dynamic dictionary is the first problem on Thorup's\
+        \ list of open problems in memory of Pătraşcu; they regarded it as the most\
+        \ important derandomization problem left in theoretical computer science apart\
+        \ from $\\mathrm{RP} = \\mathrm{P}$.\n We prove that no deterministic data\
+        \ structure maintains a set of $N$ keys from a universe of size $N^2$ in $O(N)$\
+        \ words of memory with constant time per insertion and lookup, not even amortized.\
+        \ In fact, we prove a stronger bound in the cell-probe model. Starting from\
+        \ the empty set, there exists a sequence of $O(N)$ insertions and lookups\
+        \ that takes $Ω(N\\log\\log\\log N)$ time. The bound follows from a trade-off:\
+        \ if lookups take constant time, then insertions take polynomial time. Lower\
+        \ bounds of this kind were known for restricted classes of hashing schemes.\
+        \ We also completely classify the key lengths for which constant time is possible:\
+        \ keys of at most $\\log N + O(\\log\\log N)$ bits and keys of $N^{Ω(1)}$\
+        \ bits, and no others. The proof uses an adversary that looks at the contents\
+        \ of the memory before it chooses the next operation. All main results have\
+        \ been formally verified in Lean."
+  all_post_uris:
+  - at://did:plc:cq4gg3odxz2pzmkx2fuac3u3/app.bsky.feed.post/3n4qtldpdi227
+- post_uri: at://did:plc:6rdthm3ihpqfd7vn2q2ktjrz/app.bsky.feed.post/3n4ql43m6lc2l
+  thread_root_uri: at://did:plc:6rdthm3ihpqfd7vn2q2ktjrz/app.bsky.feed.post/3n4ql43m6lc2l
+  post_url: https://bsky.app/profile/did:plc:6rdthm3ihpqfd7vn2q2ktjrz/post/3n4ql43m6lc2l
+  post_date: '2026-12-15T23:10:36.380Z'
+  liked_at: '2026-12-16T07:08:06.504527+00:00'
+  author_handle: colin-fraser.net
+  author_did: did:plc:6rdthm3ihpqfd7vn2q2ktjrz
+  post_text: one thing I noticed early on when AI images started to look kind of realistic
+    was how many authentic photos have unusual-looking hands either because of weird
+    camera angles or compression or because the person actually has six fingers. Whatever
+    you think the "tells" are are not t
+  links:
+  - url: https://7news.com.au/sport/afl/afl-photographer-paul-kane-snaps-genuinely-creepy-image-with-extra-hand-after-north-melbournes-first-win-c-14960699
+    source: thread
+    card_title: null
+    card_description: null
+    citoid:
+      raw:
+        key: CQMQH7XR
+        version: 0
+        itemType: webpage
+        creators: []
+        tags: []
+        title: ‘Genuinely creepy’ photo has AFL fans completely baffled
+        websiteTitle: 7NEWS
+        date: '2024-06-08'
+        url: https://7news.com.au/sport/afl/afl-photographer-paul-kane-snaps-genuinely-creepy-image-with-extra-hand-after-north-melbournes-first-win-c-14960699
+        abstractNote: ‘OK am I the only one seeing the extra hand?’
+        language: en
+        accessDate: '2026-12-16'
+      title: ‘Genuinely creepy’ photo has AFL fans completely baffled
+      date: '2024-06-08'
+      item_type: webpage
+      abstract: ‘OK am I the only one seeing the extra hand?’
+  all_post_uris:
+  - at://did:plc:6rdthm3ihpqfd7vn2q2ktjrz/app.bsky.feed.post/3n4ql43m6lc2l
+- post_uri: at://did:plc:clzq2iqiwdzcsovw7o5rwqvh/app.bsky.feed.post/3ml4xs2xhnk2b
+  thread_root_uri: at://did:plc:ovvxxktnggqglkkwfxdpscf2/app.bsky.feed.post/3ml4pgp2was2k
+  post_url: https://bsky.app/profile/did:plc:clzq2iqiwdzcsovw7o5rwqvh/post/3ml4xs2xhnk2b
+  post_date: '2026-05-05T19:56:06.374Z'
+  liked_at: '2026-12-16T07:06:08.246338+00:00'
+  author_handle: davidslichter.bsky.social
+  author_did: did:plc:clzq2iqiwdzcsovw7o5rwqvh
+  post_text: '(1/n) Holding the coursework constant but changing whether there''s
+    a diploma has no effect on wages:
+
+    www.jstor.org/stable/10.10...'
+  links:
+  - url: https://www.jstor.org/stable/10.1086/675238
+    source: card
+    card_title: ' The Signaling Value of a High School Diploma on JSTOR '
+    card_description: Damon Clark, Paco Martorell, The Signaling Value of a High School
+      Diploma, Journal of Political Economy, Vol. 122, No. 2 (April 2014), pp. 282-318
+    citoid:
+      raw:
+        key: R2DQLHCR
+        version: 0
+        itemType: journalArticle
+        creators:
+        - firstName: Damon
+          lastName: Clark
+          creatorType: author
+        - firstName: Paco
+          lastName: Martorell
+          creatorType: author
+        tags: []
+        abstractNote: This paper distinguishes between the human capital and signaling
+          theories by estimating the earnings return to a high school diploma. Unlike
+          most indicators of education (e.g., a year of school), a diploma is essentially
+          a piece of paper and, hence, by itself cannot affect productivity. Any earnings
+          return to holding a diploma must therefore reflect the diploma’s signaling
+          value. Using regression discontinuity methods to compare the earnings of
+          workers who barely passed and barely failed high school exit exams—standardized
+          tests that students must pass to earn a high school diploma—we find little
+          evidence of diploma signaling effects.
+        DOI: 10.1086/675238
+        publisher: The University of Chicago Press
+        ISSN: 0022-3808
+        pages: 282–318
+        title: The Signaling Value of a High School Diploma
+        url: https://www.jstor.org/stable/10.1086/675238
+        issue: '2'
+        publicationTitle: Journal of Political Economy
+        volume: '122'
+        date: '2014'
+        libraryCatalog: JSTOR
+        accessDate: '2026-12-16'
+      title: The Signaling Value of a High School Diploma
+      authors:
+      - last: Clark
+        first: Damon
+      - last: Martorell
+        first: Paco
+      date: '2014'
+      item_type: journalArticle
+      doi: 10.1086/675238
+      publisher: Journal of Political Economy
+      abstract: This paper distinguishes between the human capital and signaling theories
+        by estimating the earnings return to a high school diploma. Unlike most indicators
+        of education (e.g., a year of school), a diploma is essentially a piece of
+        paper and, hence, by itself cannot affect productivity. Any earnings return
+        to holding a diploma must therefore reflect the diploma’s signaling value.
+        Using regression discontinuity methods to compare the earnings of workers
+        who barely passed and barely failed high school exit exams—standardized tests
+        that students must pass to earn a high school diploma—we find little evidence
+        of diploma signaling effects.
+  all_post_uris:
+  - at://did:plc:clzq2iqiwdzcsovw7o5rwqvh/app.bsky.feed.post/3ml4xs2xhnk2b
+- post_uri: at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3n4r7b67lus2t
+  thread_root_uri: at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3n4r7b67lus2t
+  post_url: https://bsky.app/profile/did:plc:flxq4uyjfotciovpw3x3fxnu/post/3n4r7b67lus2t
+  post_date: '2026-12-16T05:11:21.736Z'
+  liked_at: '2026-12-16T06:58:23.423388+00:00'
+  author_handle: emollick.bsky.social
+  author_did: did:plc:flxq4uyjfotciovpw3x3fxnu
+  post_text: Got my Excel Wrapped! So many fond memories.
+  links: []
+  all_post_uris:
+  - at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3n4r7b67lus2t
+- post_uri: at://did:plc:cq4gg3odxz2pzmkx2fuac3u3/app.bsky.feed.post/3n4qt34xk4k27
+  thread_root_uri: at://did:plc:cq4gg3odxz2pzmkx2fuac3u3/app.bsky.feed.post/3n4qt34xk4k27
+  post_url: https://bsky.app/profile/did:plc:cq4gg3odxz2pzmkx2fuac3u3/post/3n4qt34xk4k27
+  post_date: '2026-12-16T01:33:14.195Z'
+  liked_at: '2026-12-16T06:56:32.468410+00:00'
+  author_handle: sungkim.bsky.social
+  author_did: did:plc:cq4gg3odxz2pzmkx2fuac3u3
+  post_text: 'Nvidia''s Nemotron 3.5 Decision (open-weight)
+
+
+    NVIDIA''s first decision model. Open US model, 8B, one forward pass: no generated
+    text, a probability per option, ~18 ms.
+
+
+    📰 Blog: developer.nvidia.com/blog/nvidia-...
+
+    🤗 HF: huggingface.co/nvidia/NVIDI...
+
+    🛠️ Recipes: github.com/NVIDIA/'
+  links:
+  - url: https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/
+    source: facet
+    card_title: null
+    card_description: null
+    citoid:
+      raw:
+        key: K85GKT2C
+        version: 0
+        itemType: webpage
+        creators: []
+        tags: []
+        title: NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI
+          Agents
+        websiteTitle: NVIDIA Technical Blog
+        date: '2026-12-15'
+        url: https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/
+        abstractNote: Every step an AI agent takes comes with small judgment calls.
+          Which tool should this step use? Is this action safe to run? Is this retrieved
+          passage actually relevant? Should this request go to a…
+        language: en-US
+        accessDate: '2026-12-16'
+      title: NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents
+      date: '2026-12-15'
+      item_type: webpage
+      abstract: Every step an AI agent takes comes with small judgment calls. Which
+        tool should this step use? Is this action safe to run? Is this retrieved passage
+        actually relevant? Should this request go to a…
+  - url: https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4
+    source: facet
+    card_title: null
+    card_description: null
+    citoid:
+      raw:
+        key: NHM5X7DN
+        version: 0
+        itemType: webpage
+        creators: []
+        tags: []
+        title: nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4 · Hugging Face
+        url: https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4
+        abstractNote: Machine learning model with 8B parameters. Download, explore
+          files and run it on Hugging Face.
+        language: en
+        accessDate: '2026-12-16'
+        websiteTitle: huggingface.co
+      title: nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4 · Hugging Face
+      item_type: webpage
+      abstract: Machine learning model with 8B parameters. Download, explore files
+        and run it on Hugging Face.
+  - url: https://github.com/NVIDIA/model-distillation-finetuning-recipes
+    source: facet
+    card_title: null
+    card_description: null
+    citoid:
+      raw:
+        key: 3N3B7LVL
+        version: 0
+        itemType: computerProgram
+        creators: []
+        tags: []
+        url: https://github.com/NVIDIA/model-distillation-finetuning-recipes
+        title: NVIDIA/model-distillation-finetuning-recipes
+        abstractNote: 'Reference PyTorch recipes for LoRA supervised fine-tuning and
+          logit-based knowledge distillation with FSDP2. The code is intentionally
+          compact: Hugging Face models, PEFT adapters, torch.distributed, and explicit
+          training loops without a trainer framework.'
+        libraryCatalog: GitHub
+        programmingLanguage: Python
+        extra: 'original-date: 2026-09-17T16:50:13Z'
+        date: '2026-12-16'
+        rights: Apache-2.0
+        company: NVIDIA Corporation
+        accessDate: '2026-12-16'
+      title: NVIDIA/model-distillation-finetuning-recipes
+      date: '2026-12-16'
+      item_type: computerProgram
+      abstract: 'Reference PyTorch recipes for LoRA supervised fine-tuning and logit-based
+        knowledge distillation with FSDP2. The code is intentionally compact: Hugging
+        Face models, PEFT adapters, torch.distributed, and explicit training loops
+        without a trainer framework.'
+  all_post_uris:
+  - at://did:plc:cq4gg3odxz2pzmkx2fuac3u3/app.bsky.feed.post/3n4qt34xk4k27
+- post_uri: at://did:plc:6ccaryqnlmhze3du4cwhktey/app.bsky.feed.post/3n4qlrgzkvc2w
+  thread_root_uri: at://did:plc:6ccaryqnlmhze3du4cwhktey/app.bsky.feed.post/3n4qlrgzkvc2w
+  post_url: https://bsky.app/profile/did:plc:6ccaryqnlmhze3du4cwhktey/post/3n4qlrgzkvc2w
+  post_date: '2026-12-15T23:22:33.004Z'
+  liked_at: '2026-12-16T04:51:34.809365+00:00'
+  author_handle: katiecorker.bsky.social
+  author_did: did:plc:6ccaryqnlmhze3du4cwhktey
+  post_text: I think this is more an indictment of standard journal publishing practices
+    more than anything. That system cannot and will not be able to address these claims.
+    It is too slow, too rigid. New practices are needed.
+  links: []
+  all_post_uris:
+  - at://did:plc:6ccaryqnlmhze3du4cwhktey/app.bsky.feed.post/3n4qlrgzkvc2w
 - post_uri: at://did:plc:6rdthm3ihpqfd7vn2q2ktjrz/app.bsky.feed.post/3n43ue7ri2s2d
   thread_root_uri: at://did:plc:6rdthm3ihpqfd7vn2q2ktjrz/app.bsky.feed.post/3n43ue7ri2s2d
   post_url: https://bsky.app/profile/did:plc:6rdthm3ihpqfd7vn2q2ktjrz/post/3n43ue7ri2s2d
