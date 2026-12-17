@@ -1,11 +1,11 @@
-entries_with_links: 2741
-total_links: 3351
+entries_with_links: 2751
+total_links: 3361
 unique_domains: 1095
 top_domains:
 - domain: arxiv.org
-  count: 261
+  count: 262
 - domain: substack.com
-  count: 193
+  count: 195
 - domain: github.com
   count: 110
 - domain: github.io

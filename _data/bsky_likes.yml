@@ -1,3 +1,470 @@
+- post_uri: at://did:plc:mxpubmr4ufc6um4frq7ftfnq/app.bsky.feed.post/3n4smja2ack2d
+  thread_root_uri: at://did:plc:mxpubmr4ufc6um4frq7ftfnq/app.bsky.feed.post/3n4smja2ack2d
+  post_url: https://bsky.app/profile/did:plc:mxpubmr4ufc6um4frq7ftfnq/post/3n4smja2ack2d
+  post_date: '2026-12-16T18:41:10.474Z'
+  liked_at: '2026-12-17T06:34:53.350535+00:00'
+  author_handle: resobscura.bsky.social
+  author_did: did:plc:mxpubmr4ufc6um4frq7ftfnq
+  post_text: 'I can now announce a major new Shakespeare find! On Friday, I used Fable
+    5.2 and a digitized archive to locate a 1593 legal case suing a young William
+    Shakespeare for debt — alongside Richard Burbage, the actor who would later play
+    Hamlet. More here: resobscura.substack.com/p/fin'
+  links:
+  - url: https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack
+    source: card
+    card_title: Finding Shakespeare in a haystack
+    card_description: Using Glyph Machina and Fable 5.2 to recover a new chapter in
+      the life of the young William Shakespeare
+    citoid:
+      raw:
+        key: RVKZ8T53
+        version: 0
+        itemType: blogPost
+        creators:
+        - firstName: Benjamin
+          lastName: Breen
+          creatorType: author
+        tags: []
+        title: Finding Shakespeare in a haystack
+        abstractNote: Using Glyph Machina and Fable 5.2 to recover a new chapter in
+          the life of the young William Shakespeare
+        date: '2026-12-16'
+        blogTitle: Res Obscura
+        url: https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack
+        websiteType: Substack newsletter
+        accessDate: '2026-12-17'
+      title: Finding Shakespeare in a haystack
+      authors:
+      - last: Breen
+        first: Benjamin
+      date: '2026-12-16'
+      item_type: blogPost
+      publisher: Res Obscura
+      abstract: Using Glyph Machina and Fable 5.2 to recover a new chapter in the
+        life of the young William Shakespeare
+  all_post_uris:
+  - at://did:plc:mxpubmr4ufc6um4frq7ftfnq/app.bsky.feed.post/3n4smja2ack2d
+- post_uri: at://did:plc:5wm25vgenhgut3iqfjf4ozj5/app.bsky.feed.post/3n4the6ghxs2h
+  thread_root_uri: at://did:plc:5wm25vgenhgut3iqfjf4ozj5/app.bsky.feed.post/3n4the6ghxs2h
+  post_url: https://bsky.app/profile/did:plc:5wm25vgenhgut3iqfjf4ozj5/post/3n4the6ghxs2h
+  post_date: '2026-12-17T02:41:32.034Z'
+  liked_at: '2026-12-17T05:17:19.283577+00:00'
+  author_handle: eugenevinitsky.bsky.social
+  author_did: did:plc:5wm25vgenhgut3iqfjf4ozj5
+  post_text: when you worked really hard on your paper there are signs
+  links: []
+  all_post_uris:
+  - at://did:plc:5wm25vgenhgut3iqfjf4ozj5/app.bsky.feed.post/3n4the6ghxs2h
+- post_uri: at://did:plc:cz73r7iyiqn26upot4jtjdhk/app.bsky.feed.post/3n4swkrfzrs2x
+  thread_root_uri: at://did:plc:cz73r7iyiqn26upot4jtjdhk/app.bsky.feed.post/3n4swkrfzrs2x
+  post_url: https://bsky.app/profile/did:plc:cz73r7iyiqn26upot4jtjdhk/post/3n4swkrfzrs2x
+  post_date: '2026-12-16T21:40:59.656Z'
+  liked_at: '2026-12-17T05:05:30.941518+00:00'
+  author_handle: xkcd.com
+  author_did: did:plc:cz73r7iyiqn26upot4jtjdhk
+  post_text: "Internet Friends\n\nView full comic at: \nxkcd.com/3338/"
+  links:
+  - url: https://xkcd.com/3338/
+    source: facet
+    card_title: null
+    card_description: null
+    citoid:
+      raw:
+        key: 77UU2FQK
+        version: 0
+        itemType: webpage
+        creators:
+        - name: About
+          creatorType: author
+        tags: []
+        title: Internet Friends
+        websiteTitle: xkcd
+        url: https://xkcd.com/3338/
+        accessDate: '2026-12-17'
+      title: Internet Friends
+      item_type: webpage
+  all_post_uris:
+  - at://did:plc:cz73r7iyiqn26upot4jtjdhk/app.bsky.feed.post/3n4swkrfzrs2x
+- post_uri: at://did:plc:e6ewzleebkdi2y2bxhjxoknt/app.bsky.feed.post/3n3mhdacins2b
+  thread_root_uri: at://did:plc:e6ewzleebkdi2y2bxhjxoknt/app.bsky.feed.post/3n3mhdacins2b
+  post_url: https://bsky.app/profile/did:plc:e6ewzleebkdi2y2bxhjxoknt/post/3n3mhdacins2b
+  post_date: '2026-12-01T14:27:10.649Z'
+  liked_at: '2026-12-17T01:58:46.878553+00:00'
+  author_handle: lampinen.bsky.social
+  author_did: did:plc:e6ewzleebkdi2y2bxhjxoknt
+  post_text: 'New blog post: "Setting your own homework" — returning to some themes
+    from my earlier posts about cognitive science, I focus on how experimental paradigms
+    can limit our inferences, and how I see these limitations affecting symbolic accounts
+    of cognition: infinitefaculty.substack.'
+  links:
+  - url: https://infinitefaculty.substack.com/p/setting-your-own-homework-some-reflections
+    source: card
+    card_title: 'Setting your own homework: some reflections on symbolic accounts
+      of cognition'
+    card_description: In this blog post, I want to talk about “setting your own homework”
+      — i.e., focusing on experimental paradigms that implicitly favor your preferred
+      model or theory.
+    citoid:
+      raw:
+        key: W857C3CF
+        version: 0
+        itemType: blogPost
+        creators:
+        - firstName: Andrew
+          lastName: Lampinen
+          creatorType: author
+        tags: []
+        title: 'Setting your own homework: some reflections on symbolic accounts of
+          cognition'
+        abstractNote: In this blog post, I want to talk about “setting your own homework”
+          — i.e., focusing on experimental paradigms that implicitly favor your preferred
+          model or theory.
+        date: '2026-12-01'
+        blogTitle: Infinite Faculty
+        url: https://infinitefaculty.substack.com/p/setting-your-own-homework-some-reflections
+        websiteType: Substack newsletter
+        accessDate: '2026-12-17'
+        shortTitle: Setting your own homework
+      title: 'Setting your own homework: some reflections on symbolic accounts of
+        cognition'
+      authors:
+      - last: Lampinen
+        first: Andrew
+      date: '2026-12-01'
+      item_type: blogPost
+      publisher: Infinite Faculty
+      abstract: In this blog post, I want to talk about “setting your own homework”
+        — i.e., focusing on experimental paradigms that implicitly favor your preferred
+        model or theory.
+  all_post_uris:
+  - at://did:plc:e6ewzleebkdi2y2bxhjxoknt/app.bsky.feed.post/3n3mhdacins2b
+- post_uri: at://did:plc:qwf4izoyeyesijdeyjlity7g/app.bsky.feed.post/3mypcwhvwtc2c
+  thread_root_uri: at://did:plc:qwf4izoyeyesijdeyjlity7g/app.bsky.feed.post/3mypcwhvwtc2c
+  post_url: https://bsky.app/profile/did:plc:qwf4izoyeyesijdeyjlity7g/post/3mypcwhvwtc2c
+  post_date: '2026-10-25T13:30:51.784Z'
+  liked_at: '2026-12-17T01:50:20.866487+00:00'
+  author_handle: shimmermathlabs.com
+  author_did: did:plc:qwf4izoyeyesijdeyjlity7g
+  post_text: 'what makes claudish different from human text? we''re getting real psycholinguistic
+    research!
+
+
+    idea is that models are optimizing for information density rather than human understanding.
+    consequences flow from that. i think i buy it.
+
+
+    arxiv.org/abs/2610.29162'
+  links:
+  - url: https://arxiv.org/abs/2610.29162
+    source: card
+    card_title: Why is AI-generated language so hard to understand?
+    card_description: There is a widespread sense that AI-generated text has recently
+      become harder to understand. In this study, we investigate a set of psycholinguistic
+      features that are known to correlate with human pro...
+    citoid:
+      raw:
+        key: 8JCYPSWK
+        version: 0
+        itemType: preprint
+        creators:
+        - firstName: Thomas Hikaru
+          lastName: Clark
+          creatorType: author
+        - firstName: Matias B.
+          lastName: Martin
+          creatorType: author
+        - firstName: Kyle
+          lastName: Mahowald
+          creatorType: author
+        tags:
+        - tag: Computation and Language (cs.CL)
+          type: 1
+        - tag: Artificial Intelligence (cs.AI)
+          type: 1
+        - tag: 'FOS: Computer and information sciences'
+          type: 1
+        title: Why is AI-generated language so hard to understand?
+        repository: arXiv
+        date: '2026-10-22'
+        DOI: 10.48550/ARXIV.2610.29162
+        url: https://arxiv.org/abs/2610.29162
+        rights: Creative Commons Attribution 4.0 International
+        abstractNote: 'There is a widespread sense that AI-generated text has recently
+          become harder to understand. In this study, we investigate a set of psycholinguistic
+          features that are known to correlate with human processing difficulty (e.g.,
+          object relative clauses, long syntactic dependencies, low-frequency n-grams).
+          Using a novel corpus of AI-generated text across diverse domains, we find
+          that AI models use these difficult features more often than paraphrases
+          generated by round-trip translation. Compared with human writing, all nine
+          frontier and near-frontier models use more inanimate subjects with animate
+          verbs and more low-frequency n-grams, and most also use longer dependencies,
+          more stacked nouns, and more reduced object relatives in conversation; we
+          also demonstrate substantial variation across model families. We propose
+          and test a hypothesis as to why: while human language is optimized for successful
+          communication, AI-generated text is increasingly optimized for other goals
+          like math, code, and reasoning, in which there is a pressure for \textit{information
+          density} rather than successful communication. We provide a proof-of-concept
+          for this hypothesis by fine-tuning a language model under a length penalty,
+          which leads to a divergence from human-like linguistic behavior. Our findings
+          highlight the axes of misalignment between linguistic processing demands
+          in humans and LLMs, and point toward possible remedies.'
+        libraryCatalog: DOI.org (Datacite)
+        accessDate: '2026-12-17'
+      title: Why is AI-generated language so hard to understand?
+      authors:
+      - last: Clark
+        first: Thomas Hikaru
+      - last: Martin
+        first: Matias B.
+      - last: Mahowald
+        first: Kyle
+      date: '2026-10-22'
+      item_type: preprint
+      doi: 10.48550/ARXIV.2610.29162
+      publisher: arXiv
+      abstract: 'There is a widespread sense that AI-generated text has recently become
+        harder to understand. In this study, we investigate a set of psycholinguistic
+        features that are known to correlate with human processing difficulty (e.g.,
+        object relative clauses, long syntactic dependencies, low-frequency n-grams).
+        Using a novel corpus of AI-generated text across diverse domains, we find
+        that AI models use these difficult features more often than paraphrases generated
+        by round-trip translation. Compared with human writing, all nine frontier
+        and near-frontier models use more inanimate subjects with animate verbs and
+        more low-frequency n-grams, and most also use longer dependencies, more stacked
+        nouns, and more reduced object relatives in conversation; we also demonstrate
+        substantial variation across model families. We propose and test a hypothesis
+        as to why: while human language is optimized for successful communication,
+        AI-generated text is increasingly optimized for other goals like math, code,
+        and reasoning, in which there is a pressure for \textit{information density}
+        rather than successful communication. We provide a proof-of-concept for this
+        hypothesis by fine-tuning a language model under a length penalty, which leads
+        to a divergence from human-like linguistic behavior. Our findings highlight
+        the axes of misalignment between linguistic processing demands in humans and
+        LLMs, and point toward possible remedies.'
+  all_post_uris:
+  - at://did:plc:qwf4izoyeyesijdeyjlity7g/app.bsky.feed.post/3mypcwhvwtc2c
+- post_uri: at://did:plc:6647tx44spwppvqz65t3kagy/app.bsky.feed.post/3n4jbnjgdi22o
+  thread_root_uri: at://did:plc:6647tx44spwppvqz65t3kagy/app.bsky.feed.post/3n4jbnjgdi22o
+  post_url: https://bsky.app/profile/did:plc:6647tx44spwppvqz65t3kagy/post/3n4jbnjgdi22o
+  post_date: '2026-12-13T01:32:45.719Z'
+  liked_at: '2026-12-17T01:49:34.637486+00:00'
+  author_handle: ayourtch.bsky.social
+  author_did: did:plc:6647tx44spwppvqz65t3kagy
+  post_text: 'Seeing folks go wild with Astra 6.3 couldn’t miss a chance to participate:
+    a HTML game that allows you to build various transformer architectures: tensor-foundry-9da9eb.stablestar1024.chatgpt.site'
+  links:
+  - url: https://tensor-foundry-9da9eb.stablestar1024.chatgpt.site
+    source: card
+    card_title: Tensor Foundry
+    card_description: ''
+    citoid:
+      raw:
+        key: Y4QFHGNH
+        version: 0
+        itemType: webpage
+        url: https://tensor-foundry-9da9eb.stablestar1024.chatgpt.site/
+        title: Tensor Foundry
+        accessDate: '2026-12-17'
+        websiteTitle: tensor-foundry-9da9eb.stablestar1024.chatgpt.site
+      title: Tensor Foundry
+      item_type: webpage
+  all_post_uris:
+  - at://did:plc:6647tx44spwppvqz65t3kagy/app.bsky.feed.post/3n4jbnjgdi22o
+- post_uri: at://did:plc:ucct3fwwarzd7rety6nzq4cc/app.bsky.feed.post/3n4nnlmz4t22x
+  thread_root_uri: at://did:plc:ucct3fwwarzd7rety6nzq4cc/app.bsky.feed.post/3n4nnlmz4t22x
+  post_url: https://bsky.app/profile/did:plc:ucct3fwwarzd7rety6nzq4cc/post/3n4nnlmz4t22x
+  post_date: '2026-12-14T19:17:06.227Z'
+  liked_at: '2026-12-17T01:47:53.751500+00:00'
+  author_handle: bcantrill.bsky.social
+  author_did: did:plc:ucct3fwwarzd7rety6nzq4cc
+  post_text: 'RFD 801 Technical Review at Oxide
+
+    rfd.shared.oxide.computer/rfd/0801'
+  links:
+  - url: https://rfd.shared.oxide.computer/rfd/0801
+    source: card
+    card_title: RFD 801 Technical Review at Oxide | Oxide
+    card_description: ''
+    citoid:
+      raw:
+        key: NJNRHSFU
+        version: 0
+        itemType: webpage
+        creators: []
+        tags: []
+        title: RFD 801 Technical Review at Oxide | Oxide
+        websiteTitle: Oxide Computer Company
+        url: https://rfd.shared.oxide.computer/rfd/0801
+        language: en
+        accessDate: '2026-12-17'
+      title: RFD 801 Technical Review at Oxide | Oxide
+      item_type: webpage
+  all_post_uris:
+  - at://did:plc:ucct3fwwarzd7rety6nzq4cc/app.bsky.feed.post/3n4nnlmz4t22x
+- post_uri: at://did:plc:y7e3mcqeuzcgvagpds5ixywn/app.bsky.feed.post/3n4slgqtfus2o
+  thread_root_uri: at://did:plc:y7e3mcqeuzcgvagpds5ixywn/app.bsky.feed.post/3n4slgqtfus2o
+  post_url: https://bsky.app/profile/did:plc:y7e3mcqeuzcgvagpds5ixywn/post/3n4slgqtfus2o
+  post_date: '2026-12-16T18:21:53.669Z'
+  liked_at: '2026-12-17T01:29:49.717483+00:00'
+  author_handle: jbakcoleman.bsky.social
+  author_did: did:plc:y7e3mcqeuzcgvagpds5ixywn
+  post_text: 'Could we understand the effects of climate change by randomly assigning
+    a few thousand people to bike to work and measuring the temperature near their
+    homes?
+
+
+    This is roughly how we''ve studied the societal impacts of social media.
+
+
+    Our new paper in @natcomms.nature.com 🧵
+
+
+    rdcu.be'
+  links:
+  - url: https://rdcu.be/cgUiXjmyUD5a
+    source: facet
+    card_title: null
+    card_description: null
+    citoid:
+      citoid_status: blocked
+  all_post_uris:
+  - at://did:plc:y7e3mcqeuzcgvagpds5ixywn/app.bsky.feed.post/3n4slgqtfus2o
+- post_uri: at://did:plc:vksrbj3uhjpzqe42stamobyw/app.bsky.feed.post/3n4senxqbyc2y
+  thread_root_uri: at://did:plc:vksrbj3uhjpzqe42stamobyw/app.bsky.feed.post/3n4senxqbyc2y
+  post_url: https://bsky.app/profile/did:plc:vksrbj3uhjpzqe42stamobyw/post/3n4senxqbyc2y
+  post_date: '2026-12-16T16:20:39.595Z'
+  liked_at: '2026-12-17T01:27:07.689472+00:00'
+  author_handle: mattbarnum.bsky.social
+  author_did: did:plc:vksrbj3uhjpzqe42stamobyw
+  post_text: 'New: These days everyone seems to agrees that the college-for-all mindset
+    was deeply mistaken. So I was intrigued to hear about a charter network that still
+    promotes college as the single path to success. I went to a high school in Newark
+    to learn how it''s working.
+
+
+    www.chalkbeat'
+  links:
+  - url: https://www.chalkbeat.org/2026/12/15/uncommon-schools-college-for-all-philosophy/
+    source: card
+    card_title: These schools are still betting on college for all — will it pay off?
+    card_description: A generation ago, these charter schools helped popularize the
+      idea that every student should go to college. Now, that same philosophy puts
+      them at odds with much of the education world.
+    citoid:
+      raw:
+        key: ULWAMJ6B
+        version: 0
+        itemType: webpage
+        creators: []
+        tags: []
+        title: These schools are still betting on college for all — will it pay off?
+        websiteTitle: Chalkbeat
+        date: '2026-12-15'
+        url: https://www.chalkbeat.org/2026/12/15/uncommon-schools-college-for-all-philosophy/
+        abstractNote: A generation ago, these charter schools helped popularize the
+          idea that every student should go to college. Now, that same philosophy
+          puts them at odds with much of the education world.
+        language: en
+        accessDate: '2026-12-17'
+      title: These schools are still betting on college for all — will it pay off?
+      date: '2026-12-15'
+      item_type: webpage
+      abstract: A generation ago, these charter schools helped popularize the idea
+        that every student should go to college. Now, that same philosophy puts them
+        at odds with much of the education world.
+  all_post_uris:
+  - at://did:plc:vksrbj3uhjpzqe42stamobyw/app.bsky.feed.post/3n4senxqbyc2y
+- post_uri: at://did:plc:73aicoale2mqwrap63rdzwep/app.bsky.feed.post/3n3riy7sfc22y
+  thread_root_uri: at://did:plc:73aicoale2mqwrap63rdzwep/app.bsky.feed.post/3n3riy7sfc22y
+  post_url: https://bsky.app/profile/did:plc:73aicoale2mqwrap63rdzwep/post/3n3riy7sfc22y
+  post_date: '2026-12-03T14:40:07.195Z'
+  liked_at: '2026-12-17T01:26:10.834603+00:00'
+  author_handle: scientificdiscovery.dev
+  author_did: did:plc:73aicoale2mqwrap63rdzwep
+  post_text: 'Big new piece by me!
+
+
+    Wiping out smallpox cost under two billion dollars in today’s money, roughly the
+    cost of building one large bridge.
+
+
+    But most people didn’t believe it could be eradicated until a few years before
+    it happened.
+
+
+    This is how the most ambitious project in histor'
+  links:
+  - url: https://worksinprogress.co/issue/how-the-world-wiped-out-smallpox/
+    source: card
+    card_title: How the world wiped out smallpox for under two billion dollars - Works
+      in Progress Magazine
+    card_description: Eradicating smallpox cost the price of a dozen miles of highway.
+      But it almost didn’t happen at all.
+    citoid:
+      raw:
+        key: V2VFT5K4
+        version: 0
+        itemType: webpage
+        creators: []
+        tags: []
+        title: The best money ever spent - Works in Progress Magazine
+        abstractNote: Eradicating smallpox cost the price of a dozen miles of highway
+          today. But it almost didn’t happen at all.
+        url: https://worksinprogress.co/issue/how-the-world-wiped-out-smallpox/
+        language: en-US
+        accessDate: '2026-12-17'
+        websiteTitle: worksinprogress.co
+      title: The best money ever spent - Works in Progress Magazine
+      item_type: webpage
+      abstract: Eradicating smallpox cost the price of a dozen miles of highway today.
+        But it almost didn’t happen at all.
+  all_post_uris:
+  - at://did:plc:73aicoale2mqwrap63rdzwep/app.bsky.feed.post/3n3riy7sfc22y
+- post_uri: at://did:plc:ixxitznrkq3opo763lmoycwk/app.bsky.feed.post/3n4sho4biyc2g
+  thread_root_uri: at://did:plc:ixxitznrkq3opo763lmoycwk/app.bsky.feed.post/3n4sho4biyc2g
+  post_url: https://bsky.app/profile/did:plc:ixxitznrkq3opo763lmoycwk/post/3n4sho4biyc2g
+  post_date: '2026-12-16T17:14:25.580Z'
+  liked_at: '2026-12-16T21:49:08.449474+00:00'
+  author_handle: vauhinivara.bsky.social
+  author_did: did:plc:ixxitznrkq3opo763lmoycwk
+  post_text: 'in which you can learn about: the caine prize demanding a retraction
+    of my atlantic article about its recent winner; the georgia review firing me from
+    judging their 2027 prose prize because i use pangram, after which it turned out
+    pangram flags the 2026 prose prize winner for pro'
+  links:
+  - url: https://www.theatlantic.com/ideas/2026/12/pangram-ai-literature-denial/689790/?gift=Afjo8ZWiYsxozi9wkwT7E17ChZGkAE9VDiikrwkNp9g
+    source: card
+    card_title: The Literary Industry Is Destroying Its Own Credibility
+    card_description: People who claim that AI detectors don’t work are the best friends
+      a chatbot author could ask for.
+    citoid:
+      raw:
+        key: YCYNULRJ
+        version: 0
+        itemType: webpage
+        creators:
+        - firstName: Gilad
+          lastName: Edelman
+          creatorType: author
+        tags: []
+        title: The Literary Industry Is Destroying Its Own Credibility
+        websiteTitle: The Atlantic
+        date: '2026-12-16'
+        url: https://www.theatlantic.com/ideas/2026/12/pangram-ai-literature-denial/689790/
+        abstractNote: People who claim that AI detectors don’t work are the best friends
+          a chatbot author could ask for.
+        language: en
+        accessDate: '2026-12-17'
+      title: The Literary Industry Is Destroying Its Own Credibility
+      authors:
+      - last: Edelman
+        first: Gilad
+      date: '2026-12-16'
+      item_type: webpage
+      abstract: People who claim that AI detectors don’t work are the best friends
+        a chatbot author could ask for.
+  all_post_uris:
+  - at://did:plc:ixxitznrkq3opo763lmoycwk/app.bsky.feed.post/3n4sho4biyc2g
 - post_uri: at://did:plc:vksrbj3uhjpzqe42stamobyw/app.bsky.feed.post/3n3r7m72xus22
   thread_root_uri: at://did:plc:vksrbj3uhjpzqe42stamobyw/app.bsky.feed.post/3n3r7m72xus22
   post_url: https://bsky.app/profile/did:plc:vksrbj3uhjpzqe42stamobyw/post/3n3r7m72xus22
