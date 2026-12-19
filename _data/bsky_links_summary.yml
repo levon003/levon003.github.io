@@ -1,6 +1,6 @@
-entries_with_links: 2753
-total_links: 3364
-unique_domains: 1096
+entries_with_links: 2755
+total_links: 3367
+unique_domains: 1097
 top_domains:
 - domain: arxiv.org
   count: 262
@@ -13,7 +13,7 @@ top_domains:
 - domain: simonwillison.net
   count: 84
 - domain: huggingface.co
-  count: 58
+  count: 59
 - domain: acm.org
   count: 56
 - domain: doi.org

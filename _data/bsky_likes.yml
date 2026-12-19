@@ -1,3 +1,190 @@
+- post_uri: at://did:plc:xfbmksnykel6qbq7cs4geveg/app.bsky.feed.post/3n4y3bnjgfs2e
+  thread_root_uri: at://did:plc:xfbmksnykel6qbq7cs4geveg/app.bsky.feed.post/3n4y3bnjgfs2e
+  post_url: https://bsky.app/profile/did:plc:xfbmksnykel6qbq7cs4geveg/post/3n4y3bnjgfs2e
+  post_date: '2026-12-18T22:48:40.983Z'
+  liked_at: '2026-12-19T00:49:12.421008+00:00'
+  author_handle: unsloth.ai
+  author_did: did:plc:xfbmksnykel6qbq7cs4geveg
+  post_text: 'Meta releases Muse Glimmer 1.5, a 30B open model that runs on 17GB RAM.
+
+
+    At only 30B parameters, Muse Glimmer 1.5 is the strongest model under 95B, scoring
+    34.9 on Terminal-Bench 4.1.
+
+
+    Run and train faster via Unsloth.
+
+
+    GGUF: huggingface.co/unsloth/Muse...
+
+    Guide: unsloth.ai/docs/'
+  links:
+  - url: https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF
+    source: facet
+    card_title: null
+    card_description: null
+    citoid:
+      raw:
+        key: C6DW3A84
+        version: 0
+        itemType: webpage
+        creators: []
+        tags: []
+        title: unsloth/Muse-Glimmer-1.5-30B-GGUF · Hugging Face
+        url: https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF
+        abstractNote: Image-Text-to-Text model with 28B parameters. Download, explore
+          files and run it on Hugging Face.
+        date: '2026-12-18'
+        language: en
+        accessDate: '2026-12-19'
+        websiteTitle: huggingface.co
+      title: unsloth/Muse-Glimmer-1.5-30B-GGUF · Hugging Face
+      date: '2026-12-18'
+      item_type: webpage
+      abstract: Image-Text-to-Text model with 28B parameters. Download, explore files
+        and run it on Hugging Face.
+  - url: https://unsloth.ai/docs/models/muse-glimmer
+    source: facet
+    card_title: null
+    card_description: null
+    citoid:
+      raw:
+        key: VVWEEDFP
+        version: 0
+        itemType: webpage
+        creators: []
+        tags: []
+        title: Muse Glimmer 1.5 - How to Run Locally | Unsloth Documentation
+        url: https://unsloth.ai/docs/models/muse-glimmer
+        abstractNote: Learn how to run Meta’s Muse Glimmer 1.5 30B locally with Unsloth
+          Dynamic GGUFs, Unsloth Desktop and llama.cpp.
+        date: '2025-05-28'
+        language: en
+        accessDate: '2026-12-19'
+        websiteTitle: unsloth.ai
+      title: Muse Glimmer 1.5 - How to Run Locally | Unsloth Documentation
+      date: '2025-05-28'
+      item_type: webpage
+      abstract: Learn how to run Meta’s Muse Glimmer 1.5 30B locally with Unsloth
+        Dynamic GGUFs, Unsloth Desktop and llama.cpp.
+  all_post_uris:
+  - at://did:plc:xfbmksnykel6qbq7cs4geveg/app.bsky.feed.post/3n4y3bnjgfs2e
+- post_uri: at://did:plc:565ebob5f6hw33hjdkxty6qj/app.bsky.feed.post/3n4xhskqbys2v
+  thread_root_uri: at://did:plc:565ebob5f6hw33hjdkxty6qj/app.bsky.feed.post/3n4xhskqbys2v
+  post_url: https://bsky.app/profile/did:plc:565ebob5f6hw33hjdkxty6qj/post/3n4xhskqbys2v
+  post_date: '2026-12-18T17:00:13.655Z'
+  liked_at: '2026-12-18T20:57:25.866076+00:00'
+  author_handle: tedunderwood.com
+  author_did: did:plc:565ebob5f6hw33hjdkxty6qj
+  post_text: 'We should demand 100% human-written recommendations and evaluations.
+
+
+    But here''s the catch: if we want that, in 2027, we cannot keep expecting human
+    beings to produce lengthy boilerplate as proof of effort. It is no longer proof
+    of effort; it is now a meaningless hoop and ppl wil'
+  links: []
+  all_post_uris:
+  - at://did:plc:565ebob5f6hw33hjdkxty6qj/app.bsky.feed.post/3n4xhskqbys2v
+- post_uri: at://did:plc:5hnika5hsjnw3c4z3v7rjby7/app.bsky.feed.post/3n4wdfq2ogc2w
+  thread_root_uri: at://did:plc:5hnika5hsjnw3c4z3v7rjby7/app.bsky.feed.post/3n4wdfq2ogc2w
+  post_url: https://bsky.app/profile/did:plc:5hnika5hsjnw3c4z3v7rjby7/post/3n4wdfq2ogc2w
+  post_date: '2026-12-18T06:08:48.320Z'
+  liked_at: '2026-12-18T19:30:05.115944+00:00'
+  author_handle: jtlg.bsky.social
+  author_did: did:plc:5hnika5hsjnw3c4z3v7rjby7
+  post_text: 'I wasn’t there and I have great respect for my Cornell colleagues who
+    work on AI-related issues, but still, this is an incredibly damning take on this
+    May’s workshop on Community-Centered AI.
+
+
+    idlewords.com/2026/12/note...'
+  links:
+  - url: https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm
+    source: card
+    card_title: Notes From Atop the AI Summit (Idle Words)
+    card_description: ''
+    citoid:
+      raw:
+        key: XSS9C4VE
+        version: 0
+        itemType: webpage
+        url: https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm
+        title: Notes From Atop the AI Summit (Idle Words)
+        accessDate: '2026-12-19'
+        websiteTitle: idlewords.com
+      title: Notes From Atop the AI Summit (Idle Words)
+      item_type: webpage
+  all_post_uris:
+  - at://did:plc:5hnika5hsjnw3c4z3v7rjby7/app.bsky.feed.post/3n4wdfq2ogc2w
+- post_uri: at://did:plc:57vlzz2egy6eqr4nksacmbht/app.bsky.feed.post/3n4wuwouxzk2n
+  thread_root_uri: at://did:plc:57vlzz2egy6eqr4nksacmbht/app.bsky.feed.post/3n4wuwouxzk2n
+  post_url: https://bsky.app/profile/did:plc:57vlzz2egy6eqr4nksacmbht/post/3n4wuwouxzk2n
+  post_date: '2026-12-18T11:22:31.125Z'
+  liked_at: '2026-12-18T19:26:46.331058+00:00'
+  author_handle: carnage4life.bsky.social
+  author_did: did:plc:57vlzz2egy6eqr4nksacmbht
+  post_text: 'A Meta engineer describes a year of AI adoption in Big Tech.
+
+
+    It’s been strange to see AI get to the point where you feel it can do 50%-80%
+    of the work of people making high six to low seven figures in just a year.
+
+
+    The maternity leave story resonates. Had a similar experience wi'
+  links: []
+  all_post_uris:
+  - at://did:plc:57vlzz2egy6eqr4nksacmbht/app.bsky.feed.post/3n4wuwouxzk2n
+- post_uri: at://did:plc:vlblikmsgpx2i7fvxinrsvzu/app.bsky.feed.post/3n4s52usqsc2p
+  thread_root_uri: at://did:plc:vlblikmsgpx2i7fvxinrsvzu/app.bsky.feed.post/3n4s52usqsc2p
+  post_url: https://bsky.app/profile/did:plc:vlblikmsgpx2i7fvxinrsvzu/post/3n4s52usqsc2p
+  post_date: '2026-12-16T14:04:42.806Z'
+  liked_at: '2026-12-18T19:14:48.807047+00:00'
+  author_handle: moll.dev
+  author_did: did:plc:vlblikmsgpx2i7fvxinrsvzu
+  post_text: the best part is when he put on a makeshift mocap suit and told astro
+    to make animations for a table tennis game while shouting instructions at it
+  links: []
+  all_post_uris:
+  - at://did:plc:vlblikmsgpx2i7fvxinrsvzu/app.bsky.feed.post/3n4s52usqsc2p
+- post_uri: at://did:plc:ta2whs6wjtpljvpqgs5leu36/app.bsky.feed.post/3n4wzi7kll22v
+  thread_root_uri: at://did:plc:ta2whs6wjtpljvpqgs5leu36/app.bsky.feed.post/3n4wzi7kll22v
+  post_url: https://bsky.app/profile/did:plc:ta2whs6wjtpljvpqgs5leu36/post/3n4wzi7kll22v
+  post_date: '2026-12-18T12:43:54.002Z'
+  liked_at: '2026-12-18T16:01:42.597029+00:00'
+  author_handle: rmcelreath.bsky.social
+  author_did: did:plc:ta2whs6wjtpljvpqgs5leu36
+  post_text: Quiet week before the last advent, and I am grabbing some time to work
+    on workflow. I've added tactic propagation to the workflow graph, so nodes without
+    valid tactics contaminate all descendants. In this example, the tests don't have
+    stated tactics, so they are flagged in red.
+  links: []
+  all_post_uris:
+  - at://did:plc:ta2whs6wjtpljvpqgs5leu36/app.bsky.feed.post/3n4wzi7kll22v
+- post_uri: at://did:plc:iwjcgn5pt2krm2lmav2mdcyz/app.bsky.feed.post/3n4vimq5fkk27
+  thread_root_uri: at://did:plc:iwjcgn5pt2krm2lmav2mdcyz/app.bsky.feed.post/3n4vimq5fkk27
+  post_url: https://bsky.app/profile/did:plc:iwjcgn5pt2krm2lmav2mdcyz/post/3n4vimq5fkk27
+  post_date: '2026-12-17T22:09:32.263Z'
+  liked_at: '2026-12-18T12:36:47.791866+00:00'
+  author_handle: philipncohen.com
+  author_did: did:plc:iwjcgn5pt2krm2lmav2mdcyz
+  post_text: Remembering my favorite rejection today
+  links: []
+  all_post_uris:
+  - at://did:plc:iwjcgn5pt2krm2lmav2mdcyz/app.bsky.feed.post/3n4vimq5fkk27
+- post_uri: at://did:plc:l4m4motbkkyq3d6p5coojqws/app.bsky.feed.post/3n4w23zeams2i
+  thread_root_uri: at://did:plc:l4m4motbkkyq3d6p5coojqws/app.bsky.feed.post/3n4w23zeams2i
+  post_url: https://bsky.app/profile/did:plc:l4m4motbkkyq3d6p5coojqws/post/3n4w23zeams2i
+  post_date: '2026-12-18T03:22:18.852Z'
+  liked_at: '2026-12-18T12:19:34.673869+00:00'
+  author_handle: kalealex.bsky.social
+  author_did: did:plc:l4m4motbkkyq3d6p5coojqws
+  post_text: I have to admit that I’ve never been more afraid of getting scooped.
+    I don’t like the feeling of having to choose between mentoring a student slowly
+    on a project vs using AI to rush ahead before someone else prompts their way to
+    a result that eats our moat.
+  links: []
+  all_post_uris:
+  - at://did:plc:l4m4motbkkyq3d6p5coojqws/app.bsky.feed.post/3n4w23zeams2i
 - post_uri: at://did:plc:izc4epknbvpf2hk3gq7evk4k/app.bsky.feed.post/3n4vi52dwos24
   thread_root_uri: at://did:plc:izc4epknbvpf2hk3gq7evk4k/app.bsky.feed.post/3n4vi52dwos24
   post_url: https://bsky.app/profile/did:plc:izc4epknbvpf2hk3gq7evk4k/post/3n4vi52dwos24
