@@ -1,11 +1,11 @@
-entries_with_links: 2755
-total_links: 3367
-unique_domains: 1097
+entries_with_links: 2763
+total_links: 3375
+unique_domains: 1100
 top_domains:
 - domain: arxiv.org
   count: 262
 - domain: substack.com
-  count: 195
+  count: 196
 - domain: github.com
   count: 110
 - domain: github.io
@@ -25,19 +25,19 @@ top_domains:
 top_accounts:
 - handle: davidcrespo.bsky.social
   did: did:plc:ctphcgyhnllfluywokibtrgb
-  count: 85
+  count: 86
 - handle: simonwillison.net
   did: did:plc:kft6lu4trxowqmter2b6vg6z
   count: 75
 - handle: emollick.bsky.social
   did: did:plc:flxq4uyjfotciovpw3x3fxnu
   count: 43
+- handle: tedunderwood.com
+  did: did:plc:565ebob5f6hw33hjdkxty6qj
+  count: 41
 - handle: gracekind.net
   did: did:plc:p572wxnsuoogcrhlfrlizlrb
   count: 41
-- handle: tedunderwood.com
-  did: did:plc:565ebob5f6hw33hjdkxty6qj
-  count: 40
 - handle: timkellogg.me
   did: did:plc:ckaz32jwl6t2cno6fmuw2nhn
   count: 38

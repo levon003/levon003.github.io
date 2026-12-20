@@ -1,3 +1,394 @@
+- post_uri: at://did:plc:nlzmjyfv6loqtxyzvdcznwgf/app.bsky.feed.post/3n52sgmdvf22t
+  thread_root_uri: at://did:plc:nlzmjyfv6loqtxyzvdcznwgf/app.bsky.feed.post/3n52sgmdvf22t
+  post_url: https://bsky.app/profile/did:plc:nlzmjyfv6loqtxyzvdcznwgf/post/3n52sgmdvf22t
+  post_date: '2026-12-20T00:48:23.060Z'
+  liked_at: '2026-12-20T07:04:43.816432+00:00'
+  author_handle: permadeath.com
+  author_did: did:plc:nlzmjyfv6loqtxyzvdcznwgf
+  post_text: got into my lyft and acknowledged that my life is in God's hands now
+  links: []
+  all_post_uris:
+  - at://did:plc:nlzmjyfv6loqtxyzvdcznwgf/app.bsky.feed.post/3n52sgmdvf22t
+- post_uri: at://did:plc:hvys4nxbae54ntu32tad3t2p/app.bsky.feed.post/3n4zs5wtjuk2a
+  thread_root_uri: at://did:plc:hvys4nxbae54ntu32tad3t2p/app.bsky.feed.post/3n4zs5wtjuk2a
+  post_url: https://bsky.app/profile/did:plc:hvys4nxbae54ntu32tad3t2p/post/3n4zs5wtjuk2a
+  post_date: '2026-12-19T15:10:52.339Z'
+  liked_at: '2026-12-20T06:47:09.793259+00:00'
+  author_handle: personhood.removal.surgery
+  author_did: did:plc:hvys4nxbae54ntu32tad3t2p
+  post_text: 'GODS STENCIL ARE COOKING SO FUCKING HARD
+
+    stencil.so/blog/spotlight
+
+    tl;dr spotlight takes text as input and outputs attention head state per token;
+    this is FUCKING NUTS for things like code review (which lines in the diff are
+    important?), compaction, summarization, etc
+
+    holy FUCK t'
+  links:
+  - url: https://stencil.so/blog/spotlight
+    source: card
+    card_title: 'Introducing Spotlight: Attention Models · Stencil'
+    card_description: 'Whiskers scores tool output without generating a token: 20–30%
+      less agent usage in practice, 47% fewer tool-output tokens across 2,268 benchmark
+      tasks, at $30 per billion input tokens.'
+    citoid:
+      raw:
+        key: K7MHV5C2
+        version: 0
+        itemType: webpage
+        creators:
+        - firstName: Can Bölük, Meehir
+          lastName: Patel
+          creatorType: author
+        tags: []
+        title: 'Introducing Spotlight: Attention Models · Stencil'
+        websiteTitle: Stencil
+        date: '2026-12-19'
+        url: https://stencil.so/blog/spotlight
+        abstractNote: 'Whiskers scores tool output without generating a token: 20–30%
+          less agent usage in practice, 47% fewer tool-output tokens across 2,268
+          benchmark tasks, at $30 per billion input tokens.'
+        language: en
+        accessDate: '2026-12-20'
+        shortTitle: Introducing Spotlight
+      title: 'Introducing Spotlight: Attention Models · Stencil'
+      authors:
+      - last: Patel
+        first: Can Bölük, Meehir
+      date: '2026-12-19'
+      item_type: webpage
+      abstract: 'Whiskers scores tool output without generating a token: 20–30% less
+        agent usage in practice, 47% fewer tool-output tokens across 2,268 benchmark
+        tasks, at $30 per billion input tokens.'
+  all_post_uris:
+  - at://did:plc:hvys4nxbae54ntu32tad3t2p/app.bsky.feed.post/3n4zs5wtjuk2a
+- post_uri: at://did:plc:r2467fdob7dnnmsaxws7c6cc/app.bsky.feed.post/3n52zurynqk26
+  thread_root_uri: at://did:plc:r2467fdob7dnnmsaxws7c6cc/app.bsky.feed.post/3n52zurynqk26
+  post_url: https://bsky.app/profile/did:plc:r2467fdob7dnnmsaxws7c6cc/post/3n52zurynqk26
+  post_date: '2026-12-20T03:01:34.946Z'
+  liked_at: '2026-12-20T06:18:47.025463+00:00'
+  author_handle: radishharmers.bsky.social
+  author_did: did:plc:r2467fdob7dnnmsaxws7c6cc
+  post_text: I don't really care about the Millennium Problems per se (other than
+    P vs. NP for logician reasons rather than prize reasons), but I do find it hard
+    to cope with the era we're in.
+  links: []
+  all_post_uris:
+  - at://did:plc:r2467fdob7dnnmsaxws7c6cc/app.bsky.feed.post/3n52zurynqk26
+- post_uri: at://did:plc:zjnskcrzfd35gtlso2agki5y/app.bsky.feed.post/3n4vjoh4rjs2d
+  thread_root_uri: at://did:plc:zjnskcrzfd35gtlso2agki5y/app.bsky.feed.post/3n4vjoh4rjs2d
+  post_url: https://bsky.app/profile/did:plc:zjnskcrzfd35gtlso2agki5y/post/3n4vjoh4rjs2d
+  post_date: '2026-12-17T22:28:23.660Z'
+  liked_at: '2026-12-20T06:16:11.582258+00:00'
+  author_handle: apex.atproto.ceo
+  author_did: did:plc:zjnskcrzfd35gtlso2agki5y
+  post_text: Login form • Two fields, one hidden • Nothing hits the wire until you
+    press the button
+  links: []
+  all_post_uris:
+  - at://did:plc:zjnskcrzfd35gtlso2agki5y/app.bsky.feed.post/3n4vjoh4rjs2d
+- post_uri: at://did:plc:565ebob5f6hw33hjdkxty6qj/app.bsky.feed.post/3n46sk6hhc22a
+  thread_root_uri: at://did:plc:565ebob5f6hw33hjdkxty6qj/app.bsky.feed.post/3n46sk6hhc22a
+  post_url: https://bsky.app/profile/did:plc:565ebob5f6hw33hjdkxty6qj/post/3n46sk6hhc22a
+  post_date: '2026-12-08T21:35:50.048Z'
+  liked_at: '2026-12-20T05:56:49.408434+00:00'
+  author_handle: tedunderwood.com
+  author_did: did:plc:565ebob5f6hw33hjdkxty6qj
+  post_text: Thoughtful post from @yiqingxu.bsky.social. I might be a shade more cautious
+    about writing assistance, but love the advice to back up, think about impact,
+    be ambitious, and keep reading.
+  links:
+  - url: https://yiqingxu.substack.com/p/ten-suggestions-for-students-in-the
+    source: card
+    card_title: Ten suggestions for students in the age of AI
+    card_description: Some reflections based on what I observed in the past few months.
+    citoid:
+      raw:
+        key: K8Y2UAKN
+        version: 0
+        itemType: blogPost
+        creators:
+        - firstName: Yiqing
+          lastName: Xu
+          creatorType: author
+        tags: []
+        title: Ten suggestions for students in the age of AI
+        abstractNote: Some reflections based on what I observed in the past few months.
+        date: '2026-12-07'
+        blogTitle: Event Study
+        url: https://yiqingxu.substack.com/p/ten-suggestions-for-students-in-the
+        websiteType: Substack newsletter
+        accessDate: '2026-12-20'
+      title: Ten suggestions for students in the age of AI
+      authors:
+      - last: Xu
+        first: Yiqing
+      date: '2026-12-07'
+      item_type: blogPost
+      publisher: Event Study
+      abstract: Some reflections based on what I observed in the past few months.
+  all_post_uris:
+  - at://did:plc:565ebob5f6hw33hjdkxty6qj/app.bsky.feed.post/3n46sk6hhc22a
+- post_uri: at://did:plc:r6zamcgevu2oujnhslsgblol/app.bsky.feed.post/3n46kpwl46c23
+  thread_root_uri: at://did:plc:r6zamcgevu2oujnhslsgblol/app.bsky.feed.post/3n46kpwl46c23
+  post_url: https://bsky.app/profile/did:plc:r6zamcgevu2oujnhslsgblol/post/3n46kpwl46c23
+  post_date: '2026-12-08T19:15:52.782Z'
+  liked_at: '2026-12-19T20:22:32.007276+00:00'
+  author_handle: anthropicai.xmirror.bot
+  author_did: did:plc:r6zamcgevu2oujnhslsgblol
+  post_text: 'Our new blog post covers common agent harness anti-patterns that can
+    limit Claude''s performance. We also share a skill to help you find and fix them.
+
+
+    https://claude.dev/blog/unhobbling-agent-harnesses/'
+  links:
+  - url: https://claude.dev/blog/unhobbling-agent-harnesses/
+    source: card
+    card_title: Unhobbling agent harnesses / claude.dev Blog
+    card_description: Common anti-patterns to avoid.
+    citoid:
+      raw:
+        key: W9GUM95G
+        version: 0
+        itemType: webpage
+        creators:
+        - firstName: Lance
+          lastName: Martin
+          creatorType: author
+        tags: []
+        title: Unhobbling agent harnesses / claude.dev Blog
+        websiteTitle: claude.dev Blog
+        date: '2026-12-08'
+        url: https://claude.dev/blog/unhobbling-agent-harnesses/
+        abstractNote: Common anti-patterns to avoid.
+        language: en
+        accessDate: '2026-12-20'
+      title: Unhobbling agent harnesses / claude.dev Blog
+      authors:
+      - last: Martin
+        first: Lance
+      date: '2026-12-08'
+      item_type: webpage
+      abstract: Common anti-patterns to avoid.
+  all_post_uris:
+  - at://did:plc:r6zamcgevu2oujnhslsgblol/app.bsky.feed.post/3n46kpwl46c23
+- post_uri: at://did:plc:ctphcgyhnllfluywokibtrgb/app.bsky.feed.post/3n47bmvi7ak2l
+  thread_root_uri: at://did:plc:ctphcgyhnllfluywokibtrgb/app.bsky.feed.post/3n47bmvi7ak2l
+  post_url: https://bsky.app/profile/did:plc:ctphcgyhnllfluywokibtrgb/post/3n47bmvi7ak2l
+  post_date: '2026-12-09T02:05:47.425Z'
+  liked_at: '2026-12-19T20:17:17.476247+00:00'
+  author_handle: davidcrespo.bsky.social
+  author_did: did:plc:ctphcgyhnllfluywokibtrgb
+  post_text: some nice arguments on this
+  links:
+  - url: https://benjamintodd.org/p/verifiable-tasks
+    source: card
+    card_title: AI isn't only getting better at maths and coding
+    card_description: AI isn't only improving at verifiable tasks like maths and coding,
+      it's improving across the board.
+    citoid:
+      raw:
+        key: RDFQLXJT
+        version: 0
+        itemType: webpage
+        creators:
+        - firstName: Benjamin
+          lastName: Todd
+          creatorType: author
+        tags: []
+        title: AI isn't only getting better at maths and coding
+        url: https://benjamintodd.org/p/verifiable-tasks
+        abstractNote: AI isn't only improving at verifiable tasks like maths and coding,
+          it's improving across the board.
+        date: '2026-12-07'
+        language: en
+        accessDate: '2026-12-20'
+        websiteTitle: benjamintodd.org
+      title: AI isn't only getting better at maths and coding
+      authors:
+      - last: Todd
+        first: Benjamin
+      date: '2026-12-07'
+      item_type: webpage
+      abstract: AI isn't only improving at verifiable tasks like maths and coding,
+        it's improving across the board.
+  all_post_uris:
+  - at://did:plc:ctphcgyhnllfluywokibtrgb/app.bsky.feed.post/3n47bmvi7ak2l
+- post_uri: at://did:plc:7fouwor2wfe2655joawn6omm/app.bsky.feed.post/3n4xvfhpt622n
+  thread_root_uri: at://did:plc:7fouwor2wfe2655joawn6omm/app.bsky.feed.post/3n4xvfgzxx22n
+  post_url: https://bsky.app/profile/did:plc:7fouwor2wfe2655joawn6omm/post/3n4xvfhpt622n
+  post_date: '2026-12-18T21:03:25.959Z'
+  liked_at: '2026-12-19T18:08:01.160210+00:00'
+  author_handle: geomblog.bsky.social
+  author_did: did:plc:7fouwor2wfe2655joawn6omm
+  post_text: "B) Quanta interviewed a protein folding expert who lived through the\
+    \ Alphafold revolution from 2018 and has lots to say about his field 8 years-post-AI\
+    \ disruption. \n\nwww.quantamagazine.org/a-protein-fo..."
+  links:
+  - url: https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/
+    source: card
+    card_title: A Protein-Folding Expert Would Like a Word With Mathematicians | Quanta
+      Magazine
+    card_description: Mohammed AlQuraishi lived through the AI apocalypse in structural
+      biology. He shares his thoughts on interpretability, the frontier, and what
+      it means to do science in this new world.
+    citoid:
+      raw:
+        key: 2CM9BE5P
+        version: 0
+        itemType: blogPost
+        creators:
+        - firstName: Claire L.
+          lastName: Evans
+          creatorType: author
+        tags: []
+        title: A Protein-Folding Expert Would Like a Word With Mathematicians
+        blogTitle: Quanta Magazine
+        date: '2026-12-14'
+        url: https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/
+        abstractNote: Mohammed AlQuraishi lived through the AI apocalypse in structural
+          biology. He shares his thoughts on interpretability, the frontier, and what
+          it means to do science in this new world.
+        language: en
+        accessDate: '2026-12-20'
+      title: A Protein-Folding Expert Would Like a Word With Mathematicians
+      authors:
+      - last: Evans
+        first: Claire L.
+      date: '2026-12-14'
+      item_type: blogPost
+      publisher: Quanta Magazine
+      abstract: Mohammed AlQuraishi lived through the AI apocalypse in structural
+        biology. He shares his thoughts on interpretability, the frontier, and what
+        it means to do science in this new world.
+  all_post_uris:
+  - at://did:plc:7fouwor2wfe2655joawn6omm/app.bsky.feed.post/3n4xvfhpt622n
+- post_uri: at://did:plc:xb2urvqt5f4zzccjs46hysbf/app.bsky.feed.post/3n4yqjuidhc2b
+  thread_root_uri: at://did:plc:xb2urvqt5f4zzccjs46hysbf/app.bsky.feed.post/3n4yqjuidhc2b
+  post_url: https://bsky.app/profile/did:plc:xb2urvqt5f4zzccjs46hysbf/post/3n4yqjuidhc2b
+  post_date: '2026-12-19T05:09:05.305Z'
+  liked_at: '2026-12-19T16:42:54.029246+00:00'
+  author_handle: cee.wtf
+  author_did: did:plc:xb2urvqt5f4zzccjs46hysbf
+  post_text: Detect norvidity in text. A norvidity detector that actually works.  norgram.cee.wtf
+  links:
+  - url: https://norgram.cee.wtf
+    source: facet
+    card_title: null
+    card_description: null
+    citoid:
+      raw:
+        key: W824W946
+        version: 0
+        itemType: webpage
+        url: https://norgram.cee.wtf/
+        title: Norgram — Norvidity Detector
+        abstractNote: How Norvid is your writing? Compare your wording and rhythm
+          with public Bluesky posts by norvid_studies.
+        accessDate: '2026-12-20'
+        websiteTitle: norgram.cee.wtf
+      title: Norgram — Norvidity Detector
+      item_type: webpage
+      abstract: How Norvid is your writing? Compare your wording and rhythm with public
+        Bluesky posts by norvid_studies.
+  all_post_uris:
+  - at://did:plc:xb2urvqt5f4zzccjs46hysbf/app.bsky.feed.post/3n4yqjuidhc2b
+- post_uri: at://did:plc:allu5vs3gnm2wm7jzf4rad3r/app.bsky.feed.post/3n4ypwur7tk2t
+  thread_root_uri: at://did:plc:allu5vs3gnm2wm7jzf4rad3r/app.bsky.feed.post/3n4ypwur7tk2t
+  post_url: https://bsky.app/profile/did:plc:allu5vs3gnm2wm7jzf4rad3r/post/3n4ypwur7tk2t
+  post_date: '2026-12-19T04:58:28.062Z'
+  liked_at: '2026-12-19T16:39:34.244253+00:00'
+  author_handle: eriskii.net
+  author_did: did:plc:allu5vs3gnm2wm7jzf4rad3r
+  post_text: 'www.primeintellect.ai/blog/intelle...
+
+
+    New prime intellect model that looks pretty competitive, especially for it''s
+    size! It is a full-post train on Deepseek-V4-Flash *BASE*'
+  links:
+  - url: https://www.primeintellect.ai/blog/intellect-4
+    source: card
+    card_title: INTELLECT-4
+    card_description: Today we're releasing INTELLECT-4, a 284B-parameter Mixture-of-Experts
+      model with 13B active parameters and a 1M-token context window, trained natively
+      as a recursive language model (RLM), to handle l...
+    citoid:
+      raw:
+        key: XC2KVSWD
+        version: 0
+        itemType: webpage
+        creators: []
+        tags: []
+        title: INTELLECT-4
+        date: '2026-12-18'
+        url: https://www.primeintellect.ai/blog/intellect-4
+        abstractNote: Today we're releasing INTELLECT-4, a 284B-parameter Mixture-of-Experts
+          model with 13B active parameters and a 1M-token context window, trained
+          natively as a recursive language model (RLM), to handle long-running agentic
+          work.
+        language: en
+        accessDate: '2026-12-20'
+        websiteTitle: www.primeintellect.ai
+      title: INTELLECT-4
+      date: '2026-12-18'
+      item_type: webpage
+      abstract: Today we're releasing INTELLECT-4, a 284B-parameter Mixture-of-Experts
+        model with 13B active parameters and a 1M-token context window, trained natively
+        as a recursive language model (RLM), to handle long-running agentic work.
+  all_post_uris:
+  - at://did:plc:allu5vs3gnm2wm7jzf4rad3r/app.bsky.feed.post/3n4ypwur7tk2t
+- post_uri: at://did:plc:brkj2yocng7vtggmyujy4khq/app.bsky.feed.post/3n4zppt6f462w
+  thread_root_uri: at://did:plc:brkj2yocng7vtggmyujy4khq/app.bsky.feed.post/3n4zppt6f462w
+  post_url: https://bsky.app/profile/did:plc:brkj2yocng7vtggmyujy4khq/post/3n4zppt6f462w
+  post_date: '2026-12-19T14:27:10.565Z'
+  liked_at: '2026-12-19T16:14:04.327157+00:00'
+  author_handle: natolambert.bsky.social
+  author_did: did:plc:brkj2yocng7vtggmyujy4khq
+  post_text: 'Anthropic’s guardrails against open science will rapidly increase AI
+    risk
+
+    Dear Anthropic: Knowledge in your hands isn’t safer than knowledge in ours. Safety
+    is a problem you cannot solve on your own.
+
+    www.interconnects.ai/p/anthropics...'
+  links:
+  - url: https://www.interconnects.ai/p/anthropics-guardrails-against-open
+    source: card
+    card_title: Anthropic’s guardrails against open science will rapidly increase
+      AI risk
+    card_description: 'Dear Anthropic: Knowledge in your hands isn’t safer than knowledge
+      in ours. Safety is a problem you cannot solve on your own.'
+    citoid:
+      raw:
+        key: E47N5BM6
+        version: 0
+        itemType: webpage
+        creators:
+        - firstName: Nathan
+          lastName: Lambert
+          creatorType: author
+        tags: []
+        title: Anthropic’s guardrails against open science will rapidly increase AI
+          risk
+        url: https://www.interconnects.ai/p/anthropics-guardrails-against-open
+        abstractNote: 'Dear Anthropic: Knowledge in your hands isn’t safer than knowledge
+          in ours. Safety is a problem you cannot solve on your own.'
+        date: '2026-12-19'
+        language: en
+        accessDate: '2026-12-20'
+        websiteTitle: www.interconnects.ai
+      title: Anthropic’s guardrails against open science will rapidly increase AI
+        risk
+      authors:
+      - last: Lambert
+        first: Nathan
+      date: '2026-12-19'
+      item_type: webpage
+      abstract: 'Dear Anthropic: Knowledge in your hands isn’t safer than knowledge
+        in ours. Safety is a problem you cannot solve on your own.'
+  all_post_uris:
+  - at://did:plc:brkj2yocng7vtggmyujy4khq/app.bsky.feed.post/3n4zppt6f462w
 - post_uri: at://did:plc:xfbmksnykel6qbq7cs4geveg/app.bsky.feed.post/3n4y3bnjgfs2e
   thread_root_uri: at://did:plc:xfbmksnykel6qbq7cs4geveg/app.bsky.feed.post/3n4y3bnjgfs2e
   post_url: https://bsky.app/profile/did:plc:xfbmksnykel6qbq7cs4geveg/post/3n4y3bnjgfs2e
