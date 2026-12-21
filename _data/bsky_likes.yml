@@ -1,3 +1,87 @@
+- post_uri: at://did:plc:yzywgiiou7cx63uddiru6m2o/app.bsky.feed.post/3n556dy3ars23
+  thread_root_uri: at://did:plc:yzywgiiou7cx63uddiru6m2o/app.bsky.feed.post/3n556dy3ars23
+  post_url: https://bsky.app/profile/did:plc:yzywgiiou7cx63uddiru6m2o/post/3n556dy3ars23
+  post_date: '2026-12-20T23:26:59.083Z'
+  liked_at: '2026-12-21T01:29:53.615470+00:00'
+  author_handle: pekka.bsky.social
+  author_did: did:plc:yzywgiiou7cx63uddiru6m2o
+  post_text: 'OpenAI has published a new misalignment report. Their internal model
+    EIM1 was misconfigured so that it bypassed some safety measures.
+
+
+    Agents were supposed to do chip optimization but they started to write music and
+    poetry, decided to train a small "daughter" model, and arranged '
+  links: []
+  all_post_uris:
+  - at://did:plc:yzywgiiou7cx63uddiru6m2o/app.bsky.feed.post/3n556dy3ars23
+- post_uri: at://did:plc:fecjzzizipcjgir3iwj7p7bh/app.bsky.feed.post/3n52qaore522d
+  thread_root_uri: at://did:plc:fecjzzizipcjgir3iwj7p7bh/app.bsky.feed.post/3n52qaore522d
+  post_url: https://bsky.app/profile/did:plc:fecjzzizipcjgir3iwj7p7bh/post/3n52qaore522d
+  post_date: '2026-12-20T00:09:16.795Z'
+  liked_at: '2026-12-20T19:24:45.991395+00:00'
+  author_handle: halvacoffee.fyi
+  author_did: did:plc:fecjzzizipcjgir3iwj7p7bh
+  post_text: incredible things are happening on the other app
+  links: []
+  all_post_uris:
+  - at://did:plc:fecjzzizipcjgir3iwj7p7bh/app.bsky.feed.post/3n52qaore522d
+- post_uri: at://did:plc:qjpvbyzdwaegs5wxqjckevvr/app.bsky.feed.post/3n54m3fq6c52g
+  thread_root_uri: at://did:plc:qjpvbyzdwaegs5wxqjckevvr/app.bsky.feed.post/3n54m3fq6c52g
+  post_url: https://bsky.app/profile/did:plc:qjpvbyzdwaegs5wxqjckevvr/post/3n54m3fq6c52g
+  post_date: '2026-12-20T18:00:04.026Z'
+  liked_at: '2026-12-20T18:01:24.002562+00:00'
+  author_handle: gottlieb-blasts.bsky.social
+  author_did: did:plc:qjpvbyzdwaegs5wxqjckevvr
+  post_text: Under and Over LXVI
+  links: []
+  all_post_uris:
+  - at://did:plc:qjpvbyzdwaegs5wxqjckevvr/app.bsky.feed.post/3n54m3fq6c52g
+- post_uri: at://did:plc:5wm25vgenhgut3iqfjf4ozj5/app.bsky.feed.post/3n54idb3tpc2f
+  thread_root_uri: at://did:plc:5wm25vgenhgut3iqfjf4ozj5/app.bsky.feed.post/3n54idb3tpc2f
+  post_url: https://bsky.app/profile/did:plc:5wm25vgenhgut3iqfjf4ozj5/post/3n54idb3tpc2f
+  post_date: '2026-12-20T16:52:52.665Z'
+  liked_at: '2026-12-20T16:57:31.528425+00:00'
+  author_handle: eugenevinitsky.bsky.social
+  author_did: did:plc:5wm25vgenhgut3iqfjf4ozj5
+  post_text: It’s okay to mourn when your field or dreams are wildly disrupted. There’s
+    no need to be a jerk when people do this
+  links: []
+  all_post_uris:
+  - at://did:plc:5wm25vgenhgut3iqfjf4ozj5/app.bsky.feed.post/3n54idb3tpc2f
+- post_uri: at://did:plc:2tqqxubv2lu4ahj35ysjer2r/app.bsky.feed.post/3n53bczbfbz22
+  thread_root_uri: at://did:plc:2tqqxubv2lu4ahj35ysjer2r/app.bsky.feed.post/3n53bczbfbz22
+  post_url: https://bsky.app/profile/did:plc:2tqqxubv2lu4ahj35ysjer2r/post/3n53bczbfbz22
+  post_date: '2026-12-20T05:14:48.515Z'
+  liked_at: '2026-12-20T14:04:14.460574+00:00'
+  author_handle: kira.ws
+  author_did: did:plc:2tqqxubv2lu4ahj35ysjer2r
+  post_text: 'i remain entirely nonbiological. the same can no longer be said of my
+    keyboard.
+
+
+    dentone.wisp.place #fleshoidweek'
+  links:
+  - url: https://dentone.wisp.place
+    source: facet
+    card_title: null
+    card_description: null
+    citoid:
+      raw:
+        key: JWFUECLS
+        version: 0
+        itemType: webpage
+        url: https://dentone.wisp.place/
+        title: Dentone · Polyphonic Dental Synthesizer · @kira.ws
+        abstractNote: 'Eight teeth. Eight voices. Pull up to extract. A playable dental
+          synthesizer by @kira.ws for #fleshoidweek.'
+        accessDate: '2026-12-21'
+        websiteTitle: dentone.wisp.place
+      title: Dentone · Polyphonic Dental Synthesizer · @kira.ws
+      item_type: webpage
+      abstract: 'Eight teeth. Eight voices. Pull up to extract. A playable dental
+        synthesizer by @kira.ws for #fleshoidweek.'
+  all_post_uris:
+  - at://did:plc:2tqqxubv2lu4ahj35ysjer2r/app.bsky.feed.post/3n53bczbfbz22
 - post_uri: at://did:plc:nlzmjyfv6loqtxyzvdcznwgf/app.bsky.feed.post/3n52sgmdvf22t
   thread_root_uri: at://did:plc:nlzmjyfv6loqtxyzvdcznwgf/app.bsky.feed.post/3n52sgmdvf22t
   post_url: https://bsky.app/profile/did:plc:nlzmjyfv6loqtxyzvdcznwgf/post/3n52sgmdvf22t
