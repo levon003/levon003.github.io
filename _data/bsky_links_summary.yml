@@ -1,6 +1,6 @@
-entries_with_links: 2764
-total_links: 3376
-unique_domains: 1101
+entries_with_links: 2767
+total_links: 3380
+unique_domains: 1102
 top_domains:
 - domain: arxiv.org
   count: 262
@@ -20,12 +20,12 @@ top_domains:
   count: 55
 - domain: nytimes.com
   count: 45
-- domain: youtube.com
-  count: 43
+- domain: youtu.be
+  count: 44
 top_accounts:
 - handle: davidcrespo.bsky.social
   did: did:plc:ctphcgyhnllfluywokibtrgb
-  count: 86
+  count: 87
 - handle: simonwillison.net
   did: did:plc:kft6lu4trxowqmter2b6vg6z
   count: 75

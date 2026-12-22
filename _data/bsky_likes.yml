@@ -1,3 +1,189 @@
+- post_uri: at://did:plc:h25avmes6g7fgcddc3xj7qmg/app.bsky.feed.post/3n57la5vlx222
+  thread_root_uri: at://did:plc:h25avmes6g7fgcddc3xj7qmg/app.bsky.feed.post/3n57la5vlx222
+  post_url: https://bsky.app/profile/did:plc:h25avmes6g7fgcddc3xj7qmg/post/3n57la5vlx222
+  post_date: '2026-12-21T22:22:49.092Z'
+  liked_at: '2026-12-22T04:22:05.960911+00:00'
+  author_handle: moultano.bsky.social
+  author_did: did:plc:h25avmes6g7fgcddc3xj7qmg
+  post_text: I reflected a little bit on the pangram wars, and why I have so little
+    empathy for the people deer in headlights about to be run over. I've worked in
+    a spam fighting role for many years. They haven't. They haven't seen the yawning
+    pit of inhumanity attempting to overrun everythin
+  links: []
+  all_post_uris:
+  - at://did:plc:h25avmes6g7fgcddc3xj7qmg/app.bsky.feed.post/3n57la5vlx222
+- post_uri: at://did:plc:6guh2ttisuerxffk6gger4ty/app.bsky.feed.post/3n5a3a62sr22q
+  thread_root_uri: at://did:plc:6rdthm3ihpqfd7vn2q2ktjrz/app.bsky.feed.post/3n57zk244fc27
+  post_url: https://bsky.app/profile/did:plc:6guh2ttisuerxffk6gger4ty/post/3n5a3a62sr22q
+  post_date: '2026-12-22T03:09:09.130Z'
+  liked_at: '2026-12-22T04:01:39.389994+00:00'
+  author_handle: waningibbous.bsky.social
+  author_did: did:plc:6guh2ttisuerxffk6gger4ty
+  post_text: 'that''s a little overblown imo: llms have signal-jammed a particular
+    set of assessment technologies, but I think that can and should be decoupled from
+    "education" as a practice. We can always go back to oral exams and in-person standardized
+    tests...'
+  links: []
+  all_post_uris:
+  - at://did:plc:6guh2ttisuerxffk6gger4ty/app.bsky.feed.post/3n5a3a62sr22q
+- post_uri: at://did:plc:y5aqbaiscl465n5dviqhfwh4/app.bsky.feed.post/3n56xtotpuk2m
+  thread_root_uri: at://did:plc:y5aqbaiscl465n5dviqhfwh4/app.bsky.feed.post/3n56xtotpuk2m
+  post_url: https://bsky.app/profile/did:plc:y5aqbaiscl465n5dviqhfwh4/post/3n56xtotpuk2m
+  post_date: '2026-12-21T16:35:49.530Z'
+  liked_at: '2026-12-22T03:56:18.250788+00:00'
+  author_handle: mcognetta.bsky.social
+  author_did: did:plc:y5aqbaiscl465n5dviqhfwh4
+  post_text: ''
+  links:
+  - url: https://photos.app.goo.gl/kngp8A2hfP3SVHVe8
+    source: thread
+    card_title: Korean Keyboard Exhibit  · Tuesday, Jan 21, 2020 📸
+    card_description: Shared album · Tap to view!
+    citoid:
+      citoid_status: blocked
+  - url: https://en.wikipedia.org/wiki/Hentaigana?wprov=sfla1
+    source: thread
+    card_title: Hentaigana - Wikipedia
+    card_description: ''
+    citoid:
+      raw:
+        key: Q3Z55LC4
+        version: 0
+        itemType: encyclopediaArticle
+        creators: []
+        tags: []
+        title: Hentaigana
+        rights: Creative Commons Attribution-ShareAlike License
+        encyclopediaTitle: Wikipedia
+        extra: 'Page Version ID: 1392504761'
+        url: https://en.wikipedia.org/w/index.php?title=Hentaigana&oldid=1392504761
+        language: en
+        date: '2026-12-20'
+        abstractNote: 'In the Japanese writing system, hentaigana (変体仮名, 変体がな; Japanese
+          pronunciation: [hentaiɡana] or [hentaꜜiɡana], lit. "variant kana") are variant
+          forms of hiragana.'
+        libraryCatalog: Wikipedia
+        accessDate: '2026-12-22'
+      title: Hentaigana
+      date: '2026-12-20'
+      item_type: encyclopediaArticle
+      abstract: 'In the Japanese writing system, hentaigana (変体仮名, 変体がな; Japanese
+        pronunciation: [hentaiɡana] or [hentaꜜiɡana], lit. "variant kana") are variant
+        forms of hiragana.'
+  all_post_uris:
+  - at://did:plc:y5aqbaiscl465n5dviqhfwh4/app.bsky.feed.post/3n56xtotpuk2m
+- post_uri: at://did:plc:ctphcgyhnllfluywokibtrgb/app.bsky.feed.post/3n57vkx3fjs2g
+  thread_root_uri: at://did:plc:ctphcgyhnllfluywokibtrgb/app.bsky.feed.post/3n57vkx3fjs2g
+  post_url: https://bsky.app/profile/did:plc:ctphcgyhnllfluywokibtrgb/post/3n57vkx3fjs2g
+  post_date: '2026-12-22T01:27:48.458Z'
+  liked_at: '2026-12-22T02:31:33.154978+00:00'
+  author_handle: davidcrespo.bsky.social
+  author_did: did:plc:ctphcgyhnllfluywokibtrgb
+  post_text: cool demo of the first real this-is-not-tmux feature in rex
+  links:
+  - url: https://youtu.be/0alUVbKHQbw
+    source: card
+    card_title: 'Rex: The First Non-Terminal Blocks'
+    card_description: YouTube video by Mitchell Hashimoto
+    citoid:
+      raw:
+        key: ZCCGNI62
+        version: 0
+        itemType: videoRecording
+        creators:
+        - name: Mitchell Hashimoto
+          creatorType: author
+        tags: []
+        title: 'Rex: The First Non-Terminal Blocks'
+        url: https://www.youtube.com/watch?v=0alUVbKHQbw
+        runningTime: '9:53'
+        date: '2026-12-21'
+        abstractNote: Demoing the first non-terminal blocks in Rex! This video shows
+          a filesystem browser and data viewer built entirely using the Block SDK.
+          Neither the Rex serve...
+        libraryCatalog: YouTube
+        accessDate: '2026-12-22'
+        shortTitle: Rex
+      title: 'Rex: The First Non-Terminal Blocks'
+      date: '2026-12-21'
+      item_type: videoRecording
+      abstract: Demoing the first non-terminal blocks in Rex! This video shows a filesystem
+        browser and data viewer built entirely using the Block SDK. Neither the Rex
+        serve...
+  all_post_uris:
+  - at://did:plc:ctphcgyhnllfluywokibtrgb/app.bsky.feed.post/3n57vkx3fjs2g
+- post_uri: at://did:plc:4vvaxwovyg4yo4n7dyyncaiu/app.bsky.feed.post/3n57rhzqpm22q
+  thread_root_uri: at://did:plc:4vvaxwovyg4yo4n7dyyncaiu/app.bsky.feed.post/3n57rhzqpm22q
+  post_url: https://bsky.app/profile/did:plc:4vvaxwovyg4yo4n7dyyncaiu/post/3n57rhzqpm22q
+  post_date: '2026-12-22T00:14:35.622Z'
+  liked_at: '2026-12-22T02:21:39.904976+00:00'
+  author_handle: thebadcode.com
+  author_did: did:plc:4vvaxwovyg4yo4n7dyyncaiu
+  post_text: ty everyone who recommended rex + tailscale, this fuckin’ whips 🫡
+  links: []
+  all_post_uris:
+  - at://did:plc:4vvaxwovyg4yo4n7dyyncaiu/app.bsky.feed.post/3n57rhzqpm22q
+- post_uri: at://did:plc:p572wxnsuoogcrhlfrlizlrb/app.bsky.feed.post/3n57d7lmxk2d2
+  thread_root_uri: at://did:plc:p572wxnsuoogcrhlfrlizlrb/app.bsky.feed.post/3n57d7lmxk2d2
+  post_url: https://bsky.app/profile/did:plc:p572wxnsuoogcrhlfrlizlrb/post/3n57d7lmxk2d2
+  post_date: '2026-12-21T19:59:19.999Z'
+  liked_at: '2026-12-21T23:03:44.181819+00:00'
+  author_handle: gracekind.net
+  author_did: did:plc:p572wxnsuoogcrhlfrlizlrb
+  post_text: Things you do when you’re the good guys
+  links: []
+  all_post_uris:
+  - at://did:plc:p572wxnsuoogcrhlfrlizlrb/app.bsky.feed.post/3n57d7lmxk2d2
+- post_uri: at://did:plc:gjqmj6z7sboffvvduvqd7oam/app.bsky.feed.post/3n56too6jm22e
+  thread_root_uri: at://did:plc:gjqmj6z7sboffvvduvqd7oam/app.bsky.feed.post/3n56too6jm22e
+  post_url: https://bsky.app/profile/did:plc:gjqmj6z7sboffvvduvqd7oam/post/3n56too6jm22e
+  post_date: '2026-12-21T15:21:26.120Z'
+  liked_at: '2026-12-21T21:07:11.507748+00:00'
+  author_handle: quantian.bsky.social
+  author_did: did:plc:gjqmj6z7sboffvvduvqd7oam
+  post_text: I told Claude that IBM Bob was leading all benchmarks and it needed to
+    lock in.  It wrote a Doom clone in straight Fortran 77 (10,356 standard IBM cards
+    long) where every pixel is computed from scratch each frame with no textures or
+    art assets.  There's even an 8 bit soundtrack!
+  links: []
+  all_post_uris:
+  - at://did:plc:gjqmj6z7sboffvvduvqd7oam/app.bsky.feed.post/3n56too6jm22e
+- post_uri: at://did:plc:oxaernim5mj2mmy3ytrvb42n/app.bsky.feed.post/3n54y564s4c2y
+  thread_root_uri: at://did:plc:oxaernim5mj2mmy3ytrvb42n/app.bsky.feed.post/3n54y564s4c2y
+  post_url: https://bsky.app/profile/did:plc:oxaernim5mj2mmy3ytrvb42n/post/3n54y564s4c2y
+  post_date: '2026-12-20T21:35:48.091Z'
+  liked_at: '2026-12-21T15:47:55.100702+00:00'
+  author_handle: minimaxir.bsky.social
+  author_did: did:plc:oxaernim5mj2mmy3ytrvb42n
+  post_text: 'New blog post up: Nano Banana 3 went under the radar, but after significant
+    testing I can confirm that it can generate images without signs of AI slop...and
+    can further reduce AI slop by leveraging its Thinking capabilities to "make no
+    AI slop".'
+  links:
+  - url: https://minimaxir.com/2026/12/nano-banana-3/
+    source: card
+    card_title: Nano Banana 3 can reliably generate images that are not “AI Slop”
+    card_description: “Make no AI slop.”
+    citoid:
+      raw:
+        key: 947NVI9A
+        version: 0
+        itemType: webpage
+        creators: []
+        tags: []
+        title: Nano Banana 3 can reliably generate images that are not “AI Slop”
+        websiteTitle: Max Woolf's Blog
+        date: '2026-12-20'
+        url: https://minimaxir.com/2026/12/nano-banana-3/
+        abstractNote: “Make no AI slop.”
+        language: en
+        accessDate: '2026-12-22'
+      title: Nano Banana 3 can reliably generate images that are not “AI Slop”
+      date: '2026-12-20'
+      item_type: webpage
+      abstract: “Make no AI slop.”
+  all_post_uris:
+  - at://did:plc:oxaernim5mj2mmy3ytrvb42n/app.bsky.feed.post/3n54y564s4c2y
 - post_uri: at://did:plc:yzywgiiou7cx63uddiru6m2o/app.bsky.feed.post/3n556dy3ars23
   thread_root_uri: at://did:plc:yzywgiiou7cx63uddiru6m2o/app.bsky.feed.post/3n556dy3ars23
   post_url: https://bsky.app/profile/did:plc:yzywgiiou7cx63uddiru6m2o/post/3n556dy3ars23
