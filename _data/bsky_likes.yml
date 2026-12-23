@@ -1,3 +1,88 @@
+- post_uri: at://did:plc:qjpvbyzdwaegs5wxqjckevvr/app.bsky.feed.post/3n5bcxf3s7p2y
+  thread_root_uri: at://did:plc:qjpvbyzdwaegs5wxqjckevvr/app.bsky.feed.post/3n5bcxf3s7p2y
+  post_url: https://bsky.app/profile/did:plc:qjpvbyzdwaegs5wxqjckevvr/post/3n5bcxf3s7p2y
+  post_date: '2026-12-22T15:00:04.149Z'
+  liked_at: '2026-12-23T02:16:59.471940+00:00'
+  author_handle: gottlieb-blasts.bsky.social
+  author_did: did:plc:qjpvbyzdwaegs5wxqjckevvr
+  post_text: Under and Over LXXI
+  links: []
+  all_post_uris:
+  - at://did:plc:qjpvbyzdwaegs5wxqjckevvr/app.bsky.feed.post/3n5bcxf3s7p2y
+- post_uri: at://did:plc:myqic77tkmdhmaufgkvj43hr/app.bsky.feed.post/3n5bagifjos2f
+  thread_root_uri: at://did:plc:3iwge6tzr76tkt6xdwyfs6mr/app.bsky.feed.post/3n5b6rdiysc2q
+  post_url: https://bsky.app/profile/did:plc:myqic77tkmdhmaufgkvj43hr/post/3n5bagifjos2f
+  post_date: '2026-12-22T14:14:49.743Z'
+  liked_at: '2026-12-23T00:38:20.815024+00:00'
+  author_handle: kjhealy.co
+  author_did: did:plc:myqic77tkmdhmaufgkvj43hr
+  post_text: the concept of “cheating” is itself an expression of surveillant power
+    legitimated by a defective and indeed corrupt pedagogy
+  links: []
+  all_post_uris:
+  - at://did:plc:myqic77tkmdhmaufgkvj43hr/app.bsky.feed.post/3n5bagifjos2f
+  - at://did:plc:3iwge6tzr76tkt6xdwyfs6mr/app.bsky.feed.post/3n5b6rdiysc2q
+- post_uri: at://did:plc:ldmcdu57vnkqriwqojr2lcqc/app.bsky.feed.post/3n5bblz3xbc2q
+  thread_root_uri: at://did:plc:ldmcdu57vnkqriwqojr2lcqc/app.bsky.feed.post/3n5bblz3xbc2q
+  post_url: https://bsky.app/profile/did:plc:ldmcdu57vnkqriwqojr2lcqc/post/3n5bblz3xbc2q
+  post_date: '2026-12-22T14:35:48.768Z'
+  liked_at: '2026-12-23T00:36:25.611045+00:00'
+  author_handle: kennypeng.bsky.social
+  author_did: did:plc:ldmcdu57vnkqriwqojr2lcqc
+  post_text: '🧵 We’re releasing a new kind of foundation model: Universal Concept
+    Encoders.
+
+
+    UCEs annotate unstructured inputs with 60,000+ general-purpose concepts, efficiently
+    converting unstructured data into rich structured datasets. They run on your laptop.
+    (1/n)'
+  links:
+  - url: https://kennypeng.me/uce
+    source: thread
+    card_title: Universal Concept Encoders
+    card_description: We introduce a new class of foundation models for exploring
+      and analyzing unstructured data through standardized universal concepts.
+    citoid:
+      raw:
+        key: 6SUTVNSH
+        version: 0
+        itemType: webpage
+        creators: []
+        tags: []
+        title: Universal Concept Encoders
+        websiteTitle: Universal Concept Encoders
+        url: https://kennypeng.me/uce
+        abstractNote: We introduce a new class of foundation models for exploring
+          and analyzing unstructured data through standardized universal concepts.
+        accessDate: '2026-12-23'
+      title: Universal Concept Encoders
+      item_type: webpage
+      abstract: We introduce a new class of foundation models for exploring and analyzing
+        unstructured data through standardized universal concepts.
+  - url: https://huggingface.co/klpeng/uce-gemma
+    source: thread
+    card_title: null
+    card_description: null
+    citoid:
+      raw:
+        key: PND4ZI3H
+        version: 0
+        itemType: webpage
+        creators: []
+        tags: []
+        title: klpeng/uce-gemma · Hugging Face
+        url: https://huggingface.co/klpeng/uce-gemma
+        abstractNote: Machine learning model. Download, explore files and run it on
+          Hugging Face.
+        language: en
+        accessDate: '2026-12-23'
+        websiteTitle: huggingface.co
+      title: klpeng/uce-gemma · Hugging Face
+      item_type: webpage
+      abstract: Machine learning model. Download, explore files and run it on Hugging
+        Face.
+  all_post_uris:
+  - at://did:plc:ldmcdu57vnkqriwqojr2lcqc/app.bsky.feed.post/3n5bblz3xbc2q
 - post_uri: at://did:plc:h25avmes6g7fgcddc3xj7qmg/app.bsky.feed.post/3n57la5vlx222
   thread_root_uri: at://did:plc:h25avmes6g7fgcddc3xj7qmg/app.bsky.feed.post/3n57la5vlx222
   post_url: https://bsky.app/profile/did:plc:h25avmes6g7fgcddc3xj7qmg/post/3n57la5vlx222
