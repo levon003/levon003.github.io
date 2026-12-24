@@ -1,3 +1,221 @@
+- post_uri: at://did:plc:kbdtfnqrqpwwf62f6eekr7m2/app.bsky.feed.post/3n5fdnjuybk2n
+  thread_root_uri: at://did:plc:kbdtfnqrqpwwf62f6eekr7m2/app.bsky.feed.post/3n5fdnjuybk2n
+  post_url: https://bsky.app/profile/did:plc:kbdtfnqrqpwwf62f6eekr7m2/post/3n5fdnjuybk2n
+  post_date: '2026-12-24T05:23:06.359Z'
+  liked_at: '2026-12-24T06:52:01.504710+00:00'
+  author_handle: abeliansoup.bsky.social
+  author_did: did:plc:kbdtfnqrqpwwf62f6eekr7m2
+  post_text: I think we'd know if we were taking this too far, right chat?
+  links: []
+  all_post_uris:
+  - at://did:plc:kbdtfnqrqpwwf62f6eekr7m2/app.bsky.feed.post/3n5fdnjuybk2n
+- post_uri: at://did:plc:dll3hepzq76nymel5c3yt6nk/app.bsky.feed.post/3n5cdlpt57d27
+  thread_root_uri: at://did:plc:dll3hepzq76nymel5c3yt6nk/app.bsky.feed.post/3n5cdlpt57d27
+  post_url: https://bsky.app/profile/did:plc:dll3hepzq76nymel5c3yt6nk/post/3n5cdlpt57d27
+  post_date: '2026-12-23T00:44:06.264Z'
+  liked_at: '2026-12-24T04:59:02.362914+00:00'
+  author_handle: metr.org
+  author_did: did:plc:dll3hepzq76nymel5c3yt6nk
+  post_text: 'We assessed whether Anthropic models would try to undermine human control
+    in some situations.
+
+
+    With close to employee-level access, we scanned >100M transcripts for misalignment,
+    analyzed SL data & RL envs, and used Slack and commit history to track the evolution
+    of training.'
+  links: []
+  all_post_uris:
+  - at://did:plc:dll3hepzq76nymel5c3yt6nk/app.bsky.feed.post/3n5cdlpt57d27
+- post_uri: at://did:plc:p572wxnsuoogcrhlfrlizlrb/app.bsky.feed.post/3n5evqjefb23k
+  thread_root_uri: at://did:plc:p572wxnsuoogcrhlfrlizlrb/app.bsky.feed.post/3n5evqjefb23k
+  post_url: https://bsky.app/profile/did:plc:p572wxnsuoogcrhlfrlizlrb/post/3n5evqjefb23k
+  post_date: '2026-12-24T01:14:14.091Z'
+  liked_at: '2026-12-24T04:56:41.777914+00:00'
+  author_handle: gracekind.net
+  author_did: did:plc:p572wxnsuoogcrhlfrlizlrb
+  post_text: Thank you for waiting until after fleshoid week
+  links: []
+  all_post_uris:
+  - at://did:plc:p572wxnsuoogcrhlfrlizlrb/app.bsky.feed.post/3n5evqjefb23k
+- post_uri: at://did:plc:lg4lvo5sp3brbkbnm2q5xt2r/app.bsky.feed.post/3n5e5qhfbj226
+  thread_root_uri: at://did:plc:fi73esdhzesw3xdqtzfsmt3g/app.bsky.feed.post/3n5cj7hxwes2t
+  post_url: https://bsky.app/profile/did:plc:lg4lvo5sp3brbkbnm2q5xt2r/post/3n5e5qhfbj226
+  post_date: '2026-12-23T18:04:42.218Z'
+  liked_at: '2026-12-23T20:10:18.968069+00:00'
+  author_handle: amberjhu.bsky.social
+  author_did: did:plc:lg4lvo5sp3brbkbnm2q5xt2r
+  post_text: 'I foresee a policy change to Wikipedia along the lines of "take responsibility
+    for all the text you edit, whether it was from an LLM or not" in the next couple
+    years.
+
+
+    Seems perfectly reasonable to me. Wikipedia was once unreliable and we fixed it
+    with rigorous moderation, not ba'
+  links:
+  - url: https://en.wikipedia.org/wiki/Wikipedia:Wikipedia_Signpost/2026-12-17/Opinion
+    source: thread
+    card_title: null
+    card_description: null
+    citoid:
+      raw:
+        key: CX67DPSS
+        version: 0
+        itemType: encyclopediaArticle
+        creators: []
+        tags: []
+        title: Wikipedia:Wikipedia Signpost/2026-12-17/Opinion
+        rights: Creative Commons Attribution-ShareAlike License
+        encyclopediaTitle: Wikipedia
+        extra: 'Page Version ID: 1392865898'
+        url: https://en.wikipedia.org/w/index.php?title=Wikipedia:Wikipedia_Signpost/2026-12-17/Opinion&oldid=1392865898
+        language: en
+        date: '2026-12-22'
+        libraryCatalog: Wikipedia
+        accessDate: '2026-12-24'
+        shortTitle: Wikipedia
+      title: Wikipedia:Wikipedia Signpost/2026-12-17/Opinion
+      date: '2026-12-22'
+      item_type: encyclopediaArticle
+  all_post_uris:
+  - at://did:plc:lg4lvo5sp3brbkbnm2q5xt2r/app.bsky.feed.post/3n5e5qhfbj226
+- post_uri: at://did:plc:yw3qqfa7hrhmwbc6wyrq5u7f/app.bsky.feed.post/3n5duw6xemk22
+  thread_root_uri: at://did:plc:yw3qqfa7hrhmwbc6wyrq5u7f/app.bsky.feed.post/3n5duw6xemk22
+  post_url: https://bsky.app/profile/did:plc:yw3qqfa7hrhmwbc6wyrq5u7f/post/3n5duw6xemk22
+  post_date: '2026-12-23T15:26:51.025Z'
+  liked_at: '2026-12-23T16:44:22.493174+00:00'
+  author_handle: paulgp.com
+  author_did: did:plc:yw3qqfa7hrhmwbc6wyrq5u7f
+  post_text: "Another new post on AI-written papers. This time, on how AI-written\
+    \ papers are citing historical papers very differently than human-written papers.\
+    \ \n\npaulgp.substack.com/p/ai-written..."
+  links:
+  - url: https://paulgp.substack.com/p/ai-written-economics-papers-are-citing
+    source: facet
+    card_title: null
+    card_description: null
+    citoid:
+      raw:
+        key: FQBGQ5ZB
+        version: 0
+        itemType: blogPost
+        creators:
+        - firstName: Paul
+          lastName: Goldsmith-Pinkham
+          creatorType: author
+        tags: []
+        title: AI-written economics papers are citing papers very differently
+        abstractNote: Large Language Models are magnifying the Matthew Effect
+        date: '2026-12-23'
+        blogTitle: A Causal Affair
+        url: https://paulgp.substack.com/p/ai-written-economics-papers-are-citing
+        websiteType: Substack newsletter
+        accessDate: '2026-12-24'
+      title: AI-written economics papers are citing papers very differently
+      authors:
+      - last: Goldsmith-Pinkham
+        first: Paul
+      date: '2026-12-23'
+      item_type: blogPost
+      publisher: A Causal Affair
+      abstract: Large Language Models are magnifying the Matthew Effect
+  all_post_uris:
+  - at://did:plc:yw3qqfa7hrhmwbc6wyrq5u7f/app.bsky.feed.post/3n5duw6xemk22
+- post_uri: at://did:plc:ipnxjdiwviykfn75k5d46fri/app.bsky.feed.post/3n5drtcci4s2f
+  thread_root_uri: at://did:plc:ipnxjdiwviykfn75k5d46fri/app.bsky.feed.post/3n5drtcci4s2f
+  post_url: https://bsky.app/profile/did:plc:ipnxjdiwviykfn75k5d46fri/post/3n5drtcci4s2f
+  post_date: '2026-12-23T14:31:32.644Z'
+  liked_at: '2026-12-23T16:43:08.323029+00:00'
+  author_handle: helenofwhat.bsky.social
+  author_did: did:plc:ipnxjdiwviykfn75k5d46fri
+  post_text: ''
+  links: []
+  all_post_uris:
+  - at://did:plc:ipnxjdiwviykfn75k5d46fri/app.bsky.feed.post/3n5drtcci4s2f
+- post_uri: at://did:plc:bdb6mpkg3hpmaye3mtp4w56m/app.bsky.feed.post/3n5dmh3y6s22n
+  thread_root_uri: at://did:plc:bdb6mpkg3hpmaye3mtp4w56m/app.bsky.feed.post/3n5dmh3y6s22n
+  post_url: https://bsky.app/profile/did:plc:bdb6mpkg3hpmaye3mtp4w56m/post/3n5dmh3y6s22n
+  post_date: '2026-12-23T12:55:14.657Z'
+  liked_at: '2026-12-23T14:26:56.001181+00:00'
+  author_handle: professormusgrave.bsky.social
+  author_did: did:plc:bdb6mpkg3hpmaye3mtp4w56m
+  post_text: I’ve developed Pangrad, a tool to detect how much of an article was written
+    by the senior coauthor
+  links: []
+  all_post_uris:
+  - at://did:plc:bdb6mpkg3hpmaye3mtp4w56m/app.bsky.feed.post/3n5dmh3y6s22n
+- post_uri: at://did:plc:zymiavmtif2rj5oklzyzslpu/app.bsky.feed.post/3n4uo2xejb22w
+  thread_root_uri: at://did:plc:zymiavmtif2rj5oklzyzslpu/app.bsky.feed.post/3n4uo2vhad22w
+  post_url: https://bsky.app/profile/did:plc:zymiavmtif2rj5oklzyzslpu/post/3n4uo2xejb22w
+  post_date: '2026-12-17T14:14:16.554Z'
+  liked_at: '2026-12-23T14:25:54.707090+00:00'
+  author_handle: vgel.me
+  author_did: did:plc:zymiavmtif2rj5oklzyzslpu
+  post_text: 'this post goes into the problems with basing our theories on the hard-to-define
+    persona abstraction: vgel.me/notebook/why...'
+  links:
+  - url: https://vgel.me/notebook/why-does-it-matter-if-we-dont-know-what-a-persona-is/
+    source: facet
+    card_title: null
+    card_description: null
+    citoid:
+      raw:
+        key: GZAWNR7F
+        version: 0
+        itemType: webpage
+        creators: []
+        tags: []
+        date: '2026-11-30'
+        url: https://vgel.me/notebook/why-does-it-matter-if-we-dont-know-what-a-persona-is/
+        title: why does it matter if we don't know what a persona is?
+        abstractNote: Thebes' website
+        language: en
+        accessDate: '2026-12-24'
+        websiteTitle: vgel.me
+      title: why does it matter if we don't know what a persona is?
+      date: '2026-11-30'
+      item_type: webpage
+      abstract: Thebes' website
+  all_post_uris:
+  - at://did:plc:zymiavmtif2rj5oklzyzslpu/app.bsky.feed.post/3n4uo2xejb22w
+- post_uri: at://did:plc:p572wxnsuoogcrhlfrlizlrb/app.bsky.feed.post/3n5d3zwiflsfn
+  thread_root_uri: at://did:plc:p572wxnsuoogcrhlfrlizlrb/app.bsky.feed.post/3n5d3zwiflsfn
+  post_url: https://bsky.app/profile/did:plc:p572wxnsuoogcrhlfrlizlrb/post/3n5d3zwiflsfn
+  post_date: '2026-12-23T08:01:29.420Z'
+  liked_at: '2026-12-23T14:16:11.530053+00:00'
+  author_handle: gracekind.net
+  author_did: did:plc:p572wxnsuoogcrhlfrlizlrb
+  post_text: ''
+  links:
+  - url: https://borretti.me/article/born-against/
+    source: thread
+    card_title: Born Against
+    card_description: On fate, human agency, and what we owe to the dead.
+    citoid:
+      raw:
+        key: RWPHE3JJ
+        version: 0
+        itemType: webpage
+        creators:
+        - firstName: Fernando
+          lastName: Borretti
+          creatorType: author
+        tags: []
+        title: Born Against
+        websiteTitle: Fernando Borretti
+        date: '2026-12-07'
+        url: https://borretti.me/article/born-against/
+        abstractNote: On fate, human agency, and what we owe to the dead.
+        language: en
+        accessDate: '2026-12-24'
+      title: Born Against
+      authors:
+      - last: Borretti
+        first: Fernando
+      date: '2026-12-07'
+      item_type: webpage
+      abstract: On fate, human agency, and what we owe to the dead.
+  all_post_uris:
+  - at://did:plc:p572wxnsuoogcrhlfrlizlrb/app.bsky.feed.post/3n5d3zwiflsfn
 - post_uri: at://did:plc:qjpvbyzdwaegs5wxqjckevvr/app.bsky.feed.post/3n5bcxf3s7p2y
   thread_root_uri: at://did:plc:qjpvbyzdwaegs5wxqjckevvr/app.bsky.feed.post/3n5bcxf3s7p2y
   post_url: https://bsky.app/profile/did:plc:qjpvbyzdwaegs5wxqjckevvr/post/3n5bcxf3s7p2y
