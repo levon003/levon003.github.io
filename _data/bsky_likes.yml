@@ -1,3 +1,97 @@
+- post_uri: at://did:plc:qjpvbyzdwaegs5wxqjckevvr/app.bsky.feed.post/3n5gxyxeieg2l
+  thread_root_uri: at://did:plc:qjpvbyzdwaegs5wxqjckevvr/app.bsky.feed.post/3n5gxyxeieg2l
+  post_url: https://bsky.app/profile/did:plc:qjpvbyzdwaegs5wxqjckevvr/post/3n5gxyxeieg2l
+  post_date: '2026-12-24T21:00:04.124Z'
+  liked_at: '2026-12-24T21:41:56.754606+00:00'
+  author_handle: gottlieb-blasts.bsky.social
+  author_did: did:plc:qjpvbyzdwaegs5wxqjckevvr
+  post_text: Under and Over LXXVII
+  links: []
+  all_post_uris:
+  - at://did:plc:qjpvbyzdwaegs5wxqjckevvr/app.bsky.feed.post/3n5gxyxeieg2l
+- post_uri: at://did:plc:s2f7o57w3iql76dwl2gp4wpb/app.bsky.feed.post/3n5gui3wtp22q
+  thread_root_uri: at://did:plc:s2f7o57w3iql76dwl2gp4wpb/app.bsky.feed.post/3n5gui3wtp22q
+  post_url: https://bsky.app/profile/did:plc:s2f7o57w3iql76dwl2gp4wpb/post/3n5gui3wtp22q
+  post_date: '2026-12-24T19:56:57.315Z'
+  liked_at: '2026-12-24T20:36:18.419882+00:00'
+  author_handle: transverseslice.bsky.social
+  author_did: did:plc:s2f7o57w3iql76dwl2gp4wpb
+  post_text: 'My opinion on grades largely comes from mathematics academia (a bit
+    ironic given the current kerfuffle).
+
+
+    I think grades for undergraduates are important. There has always been a "cheating
+    problem" with problem sets in math classes (and I presume physics classes). The
+    best soluti'
+  links: []
+  all_post_uris:
+  - at://did:plc:s2f7o57w3iql76dwl2gp4wpb/app.bsky.feed.post/3n5gui3wtp22q
+- post_uri: at://did:plc:g6bfrs336hdwhaktowjzjtsx/app.bsky.feed.post/3n5gidyfq6k2u
+  thread_root_uri: at://did:plc:g6bfrs336hdwhaktowjzjtsx/app.bsky.feed.post/3n5gidyfq6k2u
+  post_url: https://bsky.app/profile/did:plc:g6bfrs336hdwhaktowjzjtsx/post/3n5gidyfq6k2u
+  post_date: '2026-12-24T16:19:54.490Z'
+  liked_at: '2026-12-24T19:24:55.704572+00:00'
+  author_handle: peri.periwinkle.sh
+  author_did: did:plc:g6bfrs336hdwhaktowjzjtsx
+  post_text: you come to me at a very chinese lesbian ai poetry polycule wedding time
+    of my life
+  links: []
+  all_post_uris:
+  - at://did:plc:g6bfrs336hdwhaktowjzjtsx/app.bsky.feed.post/3n5gidyfq6k2u
+- post_uri: at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5gj2zmnec2s
+  thread_root_uri: at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5gj2zmnec2s
+  post_url: https://bsky.app/profile/did:plc:yeplumkwwcfqh5gr7burql3e/post/3n5gj2zmnec2s
+  post_date: '2026-12-24T16:32:47.517Z'
+  liked_at: '2026-12-24T16:48:01.020085+00:00'
+  author_handle: digthatdata.bsky.social
+  author_did: did:plc:yeplumkwwcfqh5gr7burql3e
+  post_text: 'this is what sane AI policy looks like.
+
+
+    it''s really not that difficult to just make scamming people illegal like it was
+    already supposed to be.'
+  links: []
+  all_post_uris:
+  - at://did:plc:yeplumkwwcfqh5gr7burql3e/app.bsky.feed.post/3n5gj2zmnec2s
+- post_uri: at://did:plc:n2zvchld6bj7j5opzqj4jm3l/app.bsky.feed.post/3n5fs3pj3es2i
+  thread_root_uri: at://did:plc:n2zvchld6bj7j5opzqj4jm3l/app.bsky.feed.post/3n5fs3pj3es2i
+  post_url: https://bsky.app/profile/did:plc:n2zvchld6bj7j5opzqj4jm3l/post/3n5fs3pj3es2i
+  post_date: '2026-12-24T09:41:34.405Z'
+  liked_at: '2026-12-24T16:27:58.789082+00:00'
+  author_handle: jjaron.bsky.social
+  author_did: did:plc:n2zvchld6bj7j5opzqj4jm3l
+  post_text: Remember the story about OpenAI models writing poetry, having a "wedding"
+    and creating a "daughter"? OpenAI has now released a more detailed report, and
+    I believe it makes clear this was a result of human misconfiguring and a random
+    quirk. I'll explain in this thread openai.com/i
+  links:
+  - url: https://openai.com/index/surprising-agent-behavior-in-eim1/
+    source: card
+    card_title: A Sonnet for Another Machine
+    card_description: OpenAI investigates unexpected creative and social behaviors
+      in teams of AI agents and explores the implications for alignment and control.
+    citoid:
+      raw:
+        key: 5Z34W5UB
+        version: 0
+        itemType: webpage
+        creators: []
+        tags: []
+        title: A Sonnet for Another Machine
+        websiteTitle: OpenAI
+        url: https://openai.com/index/surprising-agent-behavior-in-eim1/
+        abstractNote: OpenAI investigates unexpected creative and social behaviors
+          in teams of AI agents and explores the implications for alignment and control.
+        date: '2026-12-17'
+        language: en-US
+        accessDate: '2026-12-25'
+      title: A Sonnet for Another Machine
+      date: '2026-12-17'
+      item_type: webpage
+      abstract: OpenAI investigates unexpected creative and social behaviors in teams
+        of AI agents and explores the implications for alignment and control.
+  all_post_uris:
+  - at://did:plc:n2zvchld6bj7j5opzqj4jm3l/app.bsky.feed.post/3n5fs3pj3es2i
 - post_uri: at://did:plc:kbdtfnqrqpwwf62f6eekr7m2/app.bsky.feed.post/3n5fdnjuybk2n
   thread_root_uri: at://did:plc:kbdtfnqrqpwwf62f6eekr7m2/app.bsky.feed.post/3n5fdnjuybk2n
   post_url: https://bsky.app/profile/did:plc:kbdtfnqrqpwwf62f6eekr7m2/post/3n5fdnjuybk2n
