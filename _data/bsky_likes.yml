@@ -1,3 +1,99 @@
+- post_uri: at://did:plc:pozsbyxw5vxtkkupaiirgfi3/app.bsky.feed.post/3n5itvlwvvk2v
+  thread_root_uri: at://did:plc:pozsbyxw5vxtkkupaiirgfi3/app.bsky.feed.post/3n5itvlwvvk2v
+  post_url: https://bsky.app/profile/did:plc:pozsbyxw5vxtkkupaiirgfi3/post/3n5itvlwvvk2v
+  post_date: '2026-12-25T14:51:56.038Z'
+  liked_at: '2026-12-25T20:52:51.327381+00:00'
+  author_handle: sarmatianbunnygirl.bsky.social
+  author_did: did:plc:pozsbyxw5vxtkkupaiirgfi3
+  post_text: this is killing me
+  links: []
+  all_post_uris:
+  - at://did:plc:pozsbyxw5vxtkkupaiirgfi3/app.bsky.feed.post/3n5itvlwvvk2v
+- post_uri: at://did:plc:eqh433fdh2bqhvt455e3tg67/app.bsky.feed.post/3n5iz5bywjs2g
+  thread_root_uri: at://did:plc:eqh433fdh2bqhvt455e3tg67/app.bsky.feed.post/3n5iz5bywjs2g
+  post_url: https://bsky.app/profile/did:plc:eqh433fdh2bqhvt455e3tg67/post/3n5iz5bywjs2g
+  post_date: '2026-12-25T16:25:42.762Z'
+  liked_at: '2026-12-25T17:05:49.953051+00:00'
+  author_handle: leyawn.bsky.social
+  author_did: did:plc:eqh433fdh2bqhvt455e3tg67
+  post_text: 'Linked Claude to my son''s iPad and optimized a gift list based on his
+    likes.
+
+
+    Alexa ordered and delivered the gifts.
+
+
+    Gemini created personas for me and my wife over Google Home.
+
+
+    Which means I got to spend today working, and my wife got a last minute session
+    with her fitness tra'
+  links: []
+  all_post_uris:
+  - at://did:plc:eqh433fdh2bqhvt455e3tg67/app.bsky.feed.post/3n5iz5bywjs2g
+- post_uri: at://did:plc:iq6aw4tscf5n5oplggiyjfyl/app.bsky.feed.post/3n5iu7ngrss2u
+  thread_root_uri: at://did:plc:iq6aw4tscf5n5oplggiyjfyl/app.bsky.feed.post/3n5iu7ngrss2u
+  post_url: https://bsky.app/profile/did:plc:iq6aw4tscf5n5oplggiyjfyl/post/3n5iu7ngrss2u
+  post_date: '2026-12-25T14:57:33.151Z'
+  liked_at: '2026-12-25T16:55:32.046095+00:00'
+  author_handle: lastpositivist.bsky.social
+  author_did: did:plc:iq6aw4tscf5n5oplggiyjfyl
+  post_text: I read Financial Times for the articles.
+  links:
+  - url: https://mrf.lu/GtNh7
+    source: quoted_facet
+    card_title: null
+    card_description: null
+    citoid:
+      raw:
+        url: https://www.ft.com/content/01f258f0-41e9-4c0f-a1c0-90ce0830e80d?utm_campaign=mrf-bluesky-financialtimes.com&utm_source=bluesky&utm_medium=social&mrfcid=202612256b2120a2a1a5a15dde1217a6
+        itemType: webpage
+        title: India’s female bodybuilders
+        abstractNote: Across Kerala, women from often conservative backgrounds are
+          embracing bodybuilding, finding community and overturning gender expectations
+          in the process
+        language: en-GB
+        accessDate: '2026-12-26'
+        websiteTitle: www.ft.com
+      title: India’s female bodybuilders
+      item_type: webpage
+      abstract: Across Kerala, women from often conservative backgrounds are embracing
+        bodybuilding, finding community and overturning gender expectations in the
+        process
+  all_post_uris:
+  - at://did:plc:iq6aw4tscf5n5oplggiyjfyl/app.bsky.feed.post/3n5iu7ngrss2u
+- post_uri: at://did:plc:6rdthm3ihpqfd7vn2q2ktjrz/app.bsky.feed.post/3n5gxt3jjp22n
+  thread_root_uri: at://did:plc:7umvpuxe2vbrc3zrzuquzniu/app.bsky.feed.post/3n5gqwmdnv22r
+  post_url: https://bsky.app/profile/did:plc:6rdthm3ihpqfd7vn2q2ktjrz/post/3n5gxt3jjp22n
+  post_date: '2026-12-24T20:56:47.203Z'
+  liked_at: '2026-12-25T14:19:08.660912+00:00'
+  author_handle: colin-fraser.net
+  author_did: did:plc:6rdthm3ihpqfd7vn2q2ktjrz
+  post_text: here you go. 300 words of pure organic unassisted Pangram false positive
+    directly from my brain
+  links:
+  - url: https://www.pangram.com/history/885962c5-5ebd-45bc-95c2-c1dd2c2ddd4a?ucc=ui37utJR3hF
+    source: card
+    card_title: AI detection report
+    card_description: View the results of a Pangram AI detection scan.
+    citoid:
+      raw:
+        key: 24F3RVPW
+        version: 0
+        itemType: webpage
+        creators: []
+        tags: []
+        title: AI detection report
+        abstractNote: View the results of a Pangram AI detection scan.
+        url: https://www.pangram.com/history/885962c5-5ebd-45bc-95c2-c1dd2c2ddd4a
+        language: en
+        accessDate: '2026-12-26'
+        websiteTitle: www.pangram.com
+      title: AI detection report
+      item_type: webpage
+      abstract: View the results of a Pangram AI detection scan.
+  all_post_uris:
+  - at://did:plc:6rdthm3ihpqfd7vn2q2ktjrz/app.bsky.feed.post/3n5gxt3jjp22n
 - post_uri: at://did:plc:qjpvbyzdwaegs5wxqjckevvr/app.bsky.feed.post/3n5gxyxeieg2l
   thread_root_uri: at://did:plc:qjpvbyzdwaegs5wxqjckevvr/app.bsky.feed.post/3n5gxyxeieg2l
   post_url: https://bsky.app/profile/did:plc:qjpvbyzdwaegs5wxqjckevvr/post/3n5gxyxeieg2l
