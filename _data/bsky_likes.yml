@@ -1,3 +1,111 @@
+- post_uri: at://did:plc:jxvgifk5oykcvaijxxlukzqc/app.bsky.feed.post/3n5mjrx7t7k2y
+  thread_root_uri: at://did:plc:jxvgifk5oykcvaijxxlukzqc/app.bsky.feed.post/3n5mjrx7t7k2y
+  post_url: https://bsky.app/profile/did:plc:jxvgifk5oykcvaijxxlukzqc/post/3n5mjrx7t7k2y
+  post_date: '2026-12-27T02:01:35.182Z'
+  liked_at: '2026-12-27T07:58:40.480796+00:00'
+  author_handle: ctrlcreep.bsky.social
+  author_did: did:plc:jxvgifk5oykcvaijxxlukzqc
+  post_text: 'stop cow tools
+
+    how to stop cow using tools
+
+    prevent external tool calls, cow
+
+    cow network permissions
+
+    are cow tools safe on virtual machine
+
+    cow massive breach'
+  links: []
+  all_post_uris:
+  - at://did:plc:jxvgifk5oykcvaijxxlukzqc/app.bsky.feed.post/3n5mjrx7t7k2y
+- post_uri: at://did:plc:7dc2ec7iadso4vahsndlpofu/app.bsky.feed.post/3n5maxarpkc2y
+  thread_root_uri: at://did:plc:7dc2ec7iadso4vahsndlpofu/app.bsky.feed.post/3n5maxarpkc2y
+  post_url: https://bsky.app/profile/did:plc:7dc2ec7iadso4vahsndlpofu/post/3n5maxarpkc2y
+  post_date: '2026-12-26T23:23:29.297Z'
+  liked_at: '2026-12-27T05:59:05.024169+00:00'
+  author_handle: amybrown.xyz
+  author_did: did:plc:7dc2ec7iadso4vahsndlpofu
+  post_text: drafting my 2027 predictions
+  links: []
+  all_post_uris:
+  - at://did:plc:7dc2ec7iadso4vahsndlpofu/app.bsky.feed.post/3n5maxarpkc2y
+- post_uri: at://did:plc:qbim5usypxqjsxb27zjxn733/app.bsky.feed.post/3n5lmyuuprc25
+  thread_root_uri: at://did:plc:qbim5usypxqjsxb27zjxn733/app.bsky.feed.post/3n5lmyuuprc25
+  post_url: https://bsky.app/profile/did:plc:qbim5usypxqjsxb27zjxn733/post/3n5lmyuuprc25
+  post_date: '2026-12-26T17:26:29.089Z'
+  liked_at: '2026-12-27T01:10:01.233316+00:00'
+  author_handle: jeremymorrell.dev
+  author_did: did:plc:qbim5usypxqjsxb27zjxn733
+  post_text: This starts to capture the vertigo that I’m currently feeling www.highcaffeinecontent.com/blog/2026122...
+    ￼
+  links:
+  - url: https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era
+    source: card
+    card_title: End Of An Era
+    card_description: ''
+    citoid:
+      raw:
+        key: 4X85565C
+        version: 0
+        itemType: webpage
+        creators: []
+        tags: []
+        title: End Of An Era
+        websiteTitle: High Caffeine Content
+        url: https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era
+        language: en
+        accessDate: '2026-12-27'
+      title: End Of An Era
+      item_type: webpage
+  all_post_uris:
+  - at://did:plc:qbim5usypxqjsxb27zjxn733/app.bsky.feed.post/3n5lmyuuprc25
+- post_uri: at://did:plc:7jyg4n5nnipzzy2zhn4jesrf/app.bsky.feed.post/3n5bwfyxotc26
+  thread_root_uri: at://did:plc:7jyg4n5nnipzzy2zhn4jesrf/app.bsky.feed.post/3n5bwfyxotc26
+  post_url: https://bsky.app/profile/did:plc:7jyg4n5nnipzzy2zhn4jesrf/post/3n5bwfyxotc26
+  post_date: '2026-12-22T20:48:15.882Z'
+  liked_at: '2026-12-26T20:59:42.837488+00:00'
+  author_handle: maxdubler.com
+  author_did: did:plc:7jyg4n5nnipzzy2zhn4jesrf
+  post_text: Banning Pangram and abolishing grades means that smart, honest, hard-working
+    strivers straight up cannot compete with cheaters and nepotism cases. While the
+    pseudo-meritocracy we have today is wildly imperfect, it is nonetheless fairer
+    than a world without quantitative student pe
+  links:
+  - url: https://tuhinchakrabarty.substack.com/p/are-ai-detectors-really-racist-or
+    source: thread
+    card_title: Are AI Detectors really racist or is it a false narrative ?
+    card_description: I’ve been busy, and maybe also a bit angry, which, as any academic
+      will tell you, is the most productive combination.
+    citoid:
+      raw:
+        key: 9SAI5YHM
+        version: 0
+        itemType: blogPost
+        creators:
+        - firstName: Tuhin
+          lastName: Chakrabarty
+          creatorType: author
+        tags: []
+        title: Are AI Detectors really racist or is it a false narrative ?
+        abstractNote: I’ve been busy, and maybe also a bit angry, which, as any academic
+          will tell you, is the most productive combination.
+        date: '2026-11-17'
+        blogTitle: Tuhin's Substack
+        url: https://tuhinchakrabarty.substack.com/p/are-ai-detectors-really-racist-or
+        websiteType: Substack newsletter
+        accessDate: '2026-11-18'
+      title: Are AI Detectors really racist or is it a false narrative ?
+      authors:
+      - last: Chakrabarty
+        first: Tuhin
+      date: '2026-11-17'
+      item_type: blogPost
+      publisher: Tuhin's Substack
+      abstract: I’ve been busy, and maybe also a bit angry, which, as any academic
+        will tell you, is the most productive combination.
+  all_post_uris:
+  - at://did:plc:7jyg4n5nnipzzy2zhn4jesrf/app.bsky.feed.post/3n5bwfyxotc26
 - post_uri: at://did:plc:pozsbyxw5vxtkkupaiirgfi3/app.bsky.feed.post/3n5itvlwvvk2v
   thread_root_uri: at://did:plc:pozsbyxw5vxtkkupaiirgfi3/app.bsky.feed.post/3n5itvlwvvk2v
   post_url: https://bsky.app/profile/did:plc:pozsbyxw5vxtkkupaiirgfi3/post/3n5itvlwvvk2v
