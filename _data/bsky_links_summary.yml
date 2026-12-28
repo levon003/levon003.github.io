@@ -1,13 +1,13 @@
-entries_with_links: 2777
-total_links: 3391
-unique_domains: 1106
+entries_with_links: 2780
+total_links: 3395
+unique_domains: 1107
 top_domains:
 - domain: arxiv.org
   count: 262
 - domain: substack.com
   count: 198
 - domain: github.com
-  count: 110
+  count: 111
 - domain: github.io
   count: 84
 - domain: simonwillison.net

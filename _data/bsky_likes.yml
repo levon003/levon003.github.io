@@ -1,3 +1,223 @@
+- post_uri: at://did:plc:p572wxnsuoogcrhlfrlizlrb/app.bsky.feed.post/3n5oxizinvc7s
+  thread_root_uri: at://did:plc:p572wxnsuoogcrhlfrlizlrb/app.bsky.feed.post/3n5oxizinvc7s
+  post_url: https://bsky.app/profile/did:plc:p572wxnsuoogcrhlfrlizlrb/post/3n5oxizinvc7s
+  post_date: '2026-12-28T01:12:26.663Z'
+  liked_at: '2026-12-28T04:18:32.712555+00:00'
+  author_handle: gracekind.net
+  author_did: did:plc:p572wxnsuoogcrhlfrlizlrb
+  post_text: I've probably sustained lasting brain damage from manually reviewing
+    every account on this list
+  links: []
+  all_post_uris:
+  - at://did:plc:p572wxnsuoogcrhlfrlizlrb/app.bsky.feed.post/3n5oxizinvc7s
+- post_uri: at://did:plc:i4tfenpfog244rxry5uz4vtk/app.bsky.feed.post/3n5oq2xmeys2r
+  thread_root_uri: at://did:plc:i4tfenpfog244rxry5uz4vtk/app.bsky.feed.post/3n5ocya5hc22k
+  post_url: https://bsky.app/profile/did:plc:i4tfenpfog244rxry5uz4vtk/post/3n5oq2xmeys2r
+  post_date: '2026-12-27T22:59:19.510Z'
+  liked_at: '2026-12-28T01:59:39.169566+00:00'
+  author_handle: lizthegrey.com
+  author_did: did:plc:i4tfenpfog244rxry5uz4vtk
+  post_text: yep. I'm coming around to that view. You can respect the maintainers'
+    desire to not hear about AI-found security bugs by treating them and their policy
+    as damage and routing around it, for the sake of their users. what they choose
+    to do in response to a 0-day is their choice.
+  links: []
+  all_post_uris:
+  - at://did:plc:i4tfenpfog244rxry5uz4vtk/app.bsky.feed.post/3n5oq2xmeys2r
+- post_uri: at://did:plc:5wm25vgenhgut3iqfjf4ozj5/app.bsky.feed.post/3n5og5vtjht2l
+  thread_root_uri: at://did:plc:5wm25vgenhgut3iqfjf4ozj5/app.bsky.feed.post/3n5og5vtjht2l
+  post_url: https://bsky.app/profile/did:plc:5wm25vgenhgut3iqfjf4ozj5/post/3n5og5vtjht2l
+  post_date: '2026-12-27T20:02:00.707Z'
+  liked_at: '2026-12-28T01:55:34.736699+00:00'
+  author_handle: eugenevinitsky.bsky.social
+  author_did: did:plc:5wm25vgenhgut3iqfjf4ozj5
+  post_text: Posting from the Lea iOS app! https://apps.apple.com/us/app/lea-community/id6813678790
+  links:
+  - url: https://apps.apple.com/us/app/lea-community/id6813678790
+    source: card
+    card_title: Lea Community App - App Store
+    card_description: Download Lea Community by Eugene Vinitsky on the App Store.
+      See screenshots, ratings and reviews, user tips, and more apps like Lea Community.
+    citoid:
+      raw:
+        key: JPK4IBBC
+        version: 0
+        itemType: webpage
+        creators: []
+        tags: []
+        title: Lea Community App
+        websiteTitle: App Store
+        url: https://apps.apple.com/us/app/lea-community/id6813678790
+        abstractNote: Download Lea Community by Eugene Vinitsky on the App Store.
+          See screenshots, ratings and reviews, user tips, and more apps like Lea
+          Community.
+        date: '2026-12-27'
+        language: en-US
+        accessDate: '2026-12-28'
+      title: Lea Community App
+      date: '2026-12-27'
+      item_type: webpage
+      abstract: Download Lea Community by Eugene Vinitsky on the App Store. See screenshots,
+        ratings and reviews, user tips, and more apps like Lea Community.
+  all_post_uris:
+  - at://did:plc:5wm25vgenhgut3iqfjf4ozj5/app.bsky.feed.post/3n5og5vtjht2l
+- post_uri: at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n5odxszhz22t
+  thread_root_uri: at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n5odxszhz22t
+  post_url: https://bsky.app/profile/did:plc:sl3g3nhnad34sfhjnqdivbzd/post/3n5odxszhz22t
+  post_date: '2026-12-27T19:22:49.128Z'
+  liked_at: '2026-12-27T21:27:02.901314+00:00'
+  author_handle: sunshowers.io
+  author_did: did:plc:sl3g3nhnad34sfhjnqdivbzd
+  post_text: Some thoughts
+  links:
+  - url: https://lobste.rs/s/e7py4w/rust_s_llm_policy_doesn_t_work#c_6n4beb
+    source: thread
+    card_title: Rust’s LLM policy doesn’t work
+    card_description: 25 comments
+    citoid:
+      raw:
+        key: 9PKFSR73
+        version: 0
+        itemType: webpage
+        creators:
+        - name: Archive.org
+          creatorType: author
+        - name: Ghostarchive
+          creatorType: author
+        tags: []
+        title: Rust’s LLM policy doesn’t work
+        websiteTitle: Lobsters
+        abstractNote: 43 comments
+        date: '2026-12-27'
+        url: https://lobste.rs/s/e7py4w/rust_s_llm_policy_doesn_t_work#c_6n4beb
+        language: en
+        accessDate: '2026-12-28'
+      title: Rust’s LLM policy doesn’t work
+      date: '2026-12-27'
+      item_type: webpage
+      abstract: 43 comments
+  all_post_uris:
+  - at://did:plc:sl3g3nhnad34sfhjnqdivbzd/app.bsky.feed.post/3n5odxszhz22t
+- post_uri: at://did:plc:eoooajucmmecvjwzzg25g5jd/app.bsky.feed.post/3n5ibejmgbs27
+  thread_root_uri: at://did:plc:eoooajucmmecvjwzzg25g5jd/app.bsky.feed.post/3n5hns2a3t22c
+  post_url: https://bsky.app/profile/did:plc:eoooajucmmecvjwzzg25g5jd/post/3n5ibejmgbs27
+  post_date: '2026-12-25T09:20:15.383Z'
+  liked_at: '2026-12-27T16:04:44.219048+00:00'
+  author_handle: dolphin-emu.org
+  author_did: did:plc:eoooajucmmecvjwzzg25g5jd
+  post_text: Our Gen-AI policy is not perfect, and we are constantly revising and
+    debating it, but some members of our team wish to allow it so we're trying to
+    do the best we can without outright banning the technology.
+  links:
+  - url: https://github.com/dolphin-emu/dolphin/pull/15094
+    source: thread
+    card_title: 'State: Fix Load State Last N loading one state too old by skirklin
+      · Pull Request #15094 · dolphin-emu/dolphin'
+    card_description: 'LoadLastSaved receives a 1-based index but since the savestate
+      cleanup in #13594 it indexed the newest-first slot list as if it were 0-based.
+      Load State Last 1 loaded the second-most-recent state, ...'
+    citoid:
+      raw:
+        key: XPYF3HWX
+        version: 0
+        itemType: webpage
+        creators: []
+        tags: []
+        title: 'State: Fix Load State Last N loading one state too old by skirklin
+          · Pull Request #15094 · dolphin-emu/dolphin'
+        websiteTitle: GitHub
+        url: https://github.com/dolphin-emu/dolphin/pull/15094
+        abstractNote: 'LoadLastSaved receives a 1-based index but since the savestate
+          cleanup in #13594 it indexed the newest-first slot list as if it were 0-based.
+          Load State Last 1 loaded the second-most-recent state, ...'
+        language: en
+        accessDate: '2026-12-28'
+        shortTitle: State
+      title: 'State: Fix Load State Last N loading one state too old by skirklin ·
+        Pull Request #15094 · dolphin-emu/dolphin'
+      item_type: webpage
+      abstract: 'LoadLastSaved receives a 1-based index but since the savestate cleanup
+        in #13594 it indexed the newest-first slot list as if it were 0-based. Load
+        State Last 1 loaded the second-most-recent state, ...'
+  - url: https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/
+    source: thread
+    card_title: 'Dolphin Progress Report: Release 2612'
+    card_description: As we go through this holiday season, the Dolphin Team has just
+      the present to lift your spirits. Regardless of whether you've been naughty
+      or nice, these improvements are available to everyone. By no...
+    citoid:
+      raw:
+        key: QSYSJIUP
+        version: 0
+        itemType: webpage
+        creators: []
+        tags: []
+        title: 'Dolphin Progress Report: Release 2612'
+        websiteTitle: Dolphin Emulator
+        date: '2026-12-25'
+        abstractNote: 'As we go through this holiday season, the Dolphin Team has
+          just the present to lift your spirits. Regardless of whether you''ve been
+          naughty or nice, these improvements are available to everyone. By now, we''ve
+          made quite the fuss about shader generation/compilation stutter, but some
+          of the remaining hitches in Dolphin are on the other side of emulation:
+          the JIT. This time around, a lot of optimization has been done to CPU emulation
+          to make sure users get a faster, smoother experience without drops in performance
+          that take you out of the experience. To explain these details we go incredibly
+          in-depth, explaining CPU emulation details and how our developers continue
+          to squeeze out more performance. It''s the later half of this Report!
+
+          But before that, a color bug with the official Adreno drivers has been solved...
+          by working around a baffling driver behavior. If you''re looking to play
+          Four Swords Adventures or other GBA linking games, a new feature to pipe
+          GBA audio to secondary outputs allows users to split off audio however they
+          want! And our Android users finally got one of their biggest wishes with
+          hotkeys getting delivered.
+
+          From games abusing Dolphin to esoteric bug fixes to whole new features,
+          we have something for everyone in this Report. With that, please enjoy the
+          Dolphin 2612 Progress Report!'
+        url: https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/
+        language: en-us
+        accessDate: '2026-12-28'
+        shortTitle: Dolphin Progress Report
+      title: 'Dolphin Progress Report: Release 2612'
+      date: '2026-12-25'
+      item_type: webpage
+      abstract: 'As we go through this holiday season, the Dolphin Team has just the
+        present to lift your spirits. Regardless of whether you''ve been naughty or
+        nice, these improvements are available to everyone. By now, we''ve made quite
+        the fuss about shader generation/compilation stutter, but some of the remaining
+        hitches in Dolphin are on the other side of emulation: the JIT. This time
+        around, a lot of optimization has been done to CPU emulation to make sure
+        users get a faster, smoother experience without drops in performance that
+        take you out of the experience. To explain these details we go incredibly
+        in-depth, explaining CPU emulation details and how our developers continue
+        to squeeze out more performance. It''s the later half of this Report!
+
+        But before that, a color bug with the official Adreno drivers has been solved...
+        by working around a baffling driver behavior. If you''re looking to play Four
+        Swords Adventures or other GBA linking games, a new feature to pipe GBA audio
+        to secondary outputs allows users to split off audio however they want! And
+        our Android users finally got one of their biggest wishes with hotkeys getting
+        delivered.
+
+        From games abusing Dolphin to esoteric bug fixes to whole new features, we
+        have something for everyone in this Report. With that, please enjoy the Dolphin
+        2612 Progress Report!'
+  all_post_uris:
+  - at://did:plc:eoooajucmmecvjwzzg25g5jd/app.bsky.feed.post/3n5ibejmgbs27
+- post_uri: at://did:plc:o72ypk5c474zqklkukaphuy3/app.bsky.feed.post/3n5nth7evts2h
+  thread_root_uri: at://did:plc:o72ypk5c474zqklkukaphuy3/app.bsky.feed.post/3n5nth7evts2h
+  post_url: https://bsky.app/profile/did:plc:o72ypk5c474zqklkukaphuy3/post/3n5nth7evts2h
+  post_date: '2026-12-27T14:27:11.793Z'
+  liked_at: '2026-12-27T15:55:53.487903+00:00'
+  author_handle: zachweinersmith.bsky.social
+  author_did: did:plc:o72ypk5c474zqklkukaphuy3
+  post_text: Got pretty far on this before finding out this joke has already been
+    made a bunch. SO, I share it with you.
+  links: []
+  all_post_uris:
+  - at://did:plc:o72ypk5c474zqklkukaphuy3/app.bsky.feed.post/3n5nth7evts2h
 - post_uri: at://did:plc:jxvgifk5oykcvaijxxlukzqc/app.bsky.feed.post/3n5mjrx7t7k2y
   thread_root_uri: at://did:plc:jxvgifk5oykcvaijxxlukzqc/app.bsky.feed.post/3n5mjrx7t7k2y
   post_url: https://bsky.app/profile/did:plc:jxvgifk5oykcvaijxxlukzqc/post/3n5mjrx7t7k2y
