@@ -1,6 +1,6 @@
-entries_with_links: 2780
-total_links: 3395
-unique_domains: 1107
+entries_with_links: 2785
+total_links: 3403
+unique_domains: 1109
 top_domains:
 - domain: arxiv.org
   count: 262
@@ -13,15 +13,15 @@ top_domains:
 - domain: simonwillison.net
   count: 84
 - domain: huggingface.co
-  count: 60
+  count: 61
 - domain: acm.org
   count: 56
 - domain: doi.org
   count: 55
+- domain: youtu.be
+  count: 46
 - domain: nytimes.com
   count: 45
-- domain: youtu.be
-  count: 44
 top_accounts:
 - handle: davidcrespo.bsky.social
   did: did:plc:ctphcgyhnllfluywokibtrgb
@@ -44,11 +44,11 @@ top_accounts:
 - handle: beenwrekt.bsky.social
   did: did:plc:oogxmzmgauh5ug2tfe5vc7wm
   count: 34
-- handle: sungkim.bsky.social
-  did: did:plc:cq4gg3odxz2pzmkx2fuac3u3
-  count: 31
 - handle: dingdingpeng.the100.ci
   did: did:plc:gz53felr7btxgmbxae5aooxi
+  count: 32
+- handle: sungkim.bsky.social
+  did: did:plc:cq4gg3odxz2pzmkx2fuac3u3
   count: 31
 - handle: mariaa.bsky.social
   did: did:plc:y32vdst3y7r4f4pkrveb7jhi

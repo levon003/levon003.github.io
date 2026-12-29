@@ -1,3 +1,370 @@
+- post_uri: at://did:plc:kbdtfnqrqpwwf62f6eekr7m2/app.bsky.feed.post/3n5rsi6g3gs2n
+  thread_root_uri: at://did:plc:kbdtfnqrqpwwf62f6eekr7m2/app.bsky.feed.post/3n5rsi6g3gs2n
+  post_url: https://bsky.app/profile/did:plc:kbdtfnqrqpwwf62f6eekr7m2/post/3n5rsi6g3gs2n
+  post_date: '2026-12-29T04:20:29.552Z'
+  liked_at: '2026-12-29T07:15:42.941824+00:00'
+  author_handle: abeliansoup.bsky.social
+  author_did: did:plc:kbdtfnqrqpwwf62f6eekr7m2
+  post_text: there is a brief moment in time when you really can make just about anything.
+    never mind whether you should, but you can.
+  links: []
+  all_post_uris:
+  - at://did:plc:kbdtfnqrqpwwf62f6eekr7m2/app.bsky.feed.post/3n5rsi6g3gs2n
+- post_uri: at://did:plc:y5qiqqtzjmlwggzuttldivxq/app.bsky.feed.post/3n5razj2z3s22
+  thread_root_uri: at://did:plc:h6tcd37yr7vk33uuisbidqvw/app.bsky.feed.post/3n5r3r6emms2s
+  post_url: https://bsky.app/profile/did:plc:y5qiqqtzjmlwggzuttldivxq/post/3n5razj2z3s22
+  post_date: '2026-12-28T23:08:03.795Z'
+  liked_at: '2026-12-29T07:09:00.379563+00:00'
+  author_handle: alexgude.com
+  author_did: did:plc:y5qiqqtzjmlwggzuttldivxq
+  post_text: 'I''ll write your bus schedule app for your joke video! I won''t use
+    AI!
+
+
+    I charge $450 an hour, bill in weekly increments, and the minimum is 2 weeks paid
+    up front.
+
+
+    That''ll be $36,000, thanks.'
+  links: []
+  all_post_uris:
+  - at://did:plc:y5qiqqtzjmlwggzuttldivxq/app.bsky.feed.post/3n5razj2z3s22
+  - at://did:plc:wydyrngmxbcsqdvhmd7whmye/app.bsky.feed.post/3n5r3ybg5p22n
+- post_uri: at://did:plc:l3vbx3e2lqnlja7q64wfrrzq/app.bsky.feed.post/3n5r6j7ak622h
+  thread_root_uri: at://did:plc:l3vbx3e2lqnlja7q64wfrrzq/app.bsky.feed.post/3n5r6j7ak622h
+  post_url: https://bsky.app/profile/did:plc:l3vbx3e2lqnlja7q64wfrrzq/post/3n5r6j7ak622h
+  post_date: '2026-12-28T22:23:09.136Z'
+  liked_at: '2026-12-29T06:58:26.228818+00:00'
+  author_handle: nsaphra.bsky.social
+  author_did: did:plc:l3vbx3e2lqnlja7q64wfrrzq
+  post_text: 'Engagement farming slash actual request: what is the trashiest book
+    you are still willing to openly recommend'
+  links: []
+  all_post_uris:
+  - at://did:plc:l3vbx3e2lqnlja7q64wfrrzq/app.bsky.feed.post/3n5r6j7ak622h
+- post_uri: at://did:plc:oxaernim5mj2mmy3ytrvb42n/app.bsky.feed.post/3n5rapv4v2s2v
+  thread_root_uri: at://did:plc:oxaernim5mj2mmy3ytrvb42n/app.bsky.feed.post/3n5rapv4v2s2v
+  post_url: https://bsky.app/profile/did:plc:oxaernim5mj2mmy3ytrvb42n/post/3n5rapv4v2s2v
+  post_date: '2026-12-28T23:02:40.895Z'
+  liked_at: '2026-12-29T06:57:30.462279+00:00'
+  author_handle: minimaxir.bsky.social
+  author_did: did:plc:oxaernim5mj2mmy3ytrvb42n
+  post_text: how the heck is there another content-creator-who-puts-forth-extreme-effort-but-used-AI-for-a-technically-complex-coding-task-where-it-makes-logical-sense-to-use-AI-but-AI-bad-so-everything-they-have-done-is-bad-forever-and-therefore-harrassment-is-morally-justified
+    drama now
+  links: []
+  all_post_uris:
+  - at://did:plc:oxaernim5mj2mmy3ytrvb42n/app.bsky.feed.post/3n5rapv4v2s2v
+- post_uri: at://did:plc:w7adfxpixpi77e424cjjxnxy/app.bsky.feed.post/3n5oxa3rop22m
+  thread_root_uri: at://did:plc:w7adfxpixpi77e424cjjxnxy/app.bsky.feed.post/3n5oxa3rop22m
+  post_url: https://bsky.app/profile/did:plc:w7adfxpixpi77e424cjjxnxy/post/3n5oxa3rop22m
+  post_date: '2026-12-28T01:07:27.842Z'
+  liked_at: '2026-12-28T21:49:47.103164+00:00'
+  author_handle: anyaustin.bsky.social
+  author_did: did:plc:w7adfxpixpi77e424cjjxnxy
+  post_text: Final video of 2026. Taking a short break now. It's legitimately been
+    the greatest honor of my life to make videos for you all, and I look forward to
+    continuing forever. Enjoy. :) youtu.be/m8hc1ruWvuE
+  links:
+  - url: https://youtu.be/m8hc1ruWvuE?si=ZlMZ9ZxehXFG3Y9y
+    source: card
+    card_title: Can GTA6's Bus System Get You to Work on Time?
+    card_description: YouTube video by Any Austin
+    citoid:
+      raw:
+        key: DMTH43WR
+        version: 0
+        itemType: videoRecording
+        creators:
+        - name: Any Austin
+          creatorType: author
+        tags: []
+        title: Trying to Commute Using GTA6's Bus System
+        url: https://www.youtube.com/watch?v=m8hc1ruWvuE
+        runningTime: '28:9'
+        date: '2026-12-27'
+        abstractNote: 'Use code ANYAUSTINFB50 to get 50% OFF your first Factor box
+          plus free breakfast for 1 year at https://bit.ly/4ld7o7G!#gta6 #bus #transit
+          #grandtheftauto #fac...'
+        libraryCatalog: YouTube
+        accessDate: '2026-12-29'
+      title: Trying to Commute Using GTA6's Bus System
+      date: '2026-12-27'
+      item_type: videoRecording
+      abstract: 'Use code ANYAUSTINFB50 to get 50% OFF your first Factor box plus
+        free breakfast for 1 year at https://bit.ly/4ld7o7G!#gta6 #bus #transit #grandtheftauto
+        #fac...'
+  - url: https://youtu.be/m8hc1ruWvuE
+    source: facet
+    card_title: null
+    card_description: null
+    citoid:
+      raw:
+        key: XIRCP6AU
+        version: 0
+        itemType: videoRecording
+        creators:
+        - name: Any Austin
+          creatorType: author
+        tags: []
+        title: Trying to Commute Using GTA6's Bus System
+        url: https://www.youtube.com/watch?v=m8hc1ruWvuE
+        runningTime: '28:9'
+        date: '2026-12-27'
+        abstractNote: 'Use code ANYAUSTINFB50 to get 50% OFF your first Factor box
+          plus free breakfast for 1 year at https://bit.ly/4ld7o7G!#gta6 #bus #transit
+          #grandtheftauto #fac...'
+        libraryCatalog: YouTube
+        accessDate: '2026-12-29'
+      title: Trying to Commute Using GTA6's Bus System
+      date: '2026-12-27'
+      item_type: videoRecording
+      abstract: 'Use code ANYAUSTINFB50 to get 50% OFF your first Factor box plus
+        free breakfast for 1 year at https://bit.ly/4ld7o7G!#gta6 #bus #transit #grandtheftauto
+        #fac...'
+  all_post_uris:
+  - at://did:plc:w7adfxpixpi77e424cjjxnxy/app.bsky.feed.post/3n5oxa3rop22m
+- post_uri: at://did:plc:j76trmiofvaxxpvx2vnb2vwf/app.bsky.feed.post/3n5qxvgdt722x
+  thread_root_uri: at://did:plc:j76trmiofvaxxpvx2vnb2vwf/app.bsky.feed.post/3n5qxvgdt722x
+  post_url: https://bsky.app/profile/did:plc:j76trmiofvaxxpvx2vnb2vwf/post/3n5qxvgdt722x
+  post_date: '2026-12-28T20:24:43.041Z'
+  liked_at: '2026-12-28T21:42:40.444712+00:00'
+  author_handle: michaelhobbes.bsky.social
+  author_did: did:plc:j76trmiofvaxxpvx2vnb2vwf
+  post_text: The way I come to my views on social issues is by assessing who annoys
+    me the most on Twitter. I analyze politics for a living by the way.
+  links: []
+  all_post_uris:
+  - at://did:plc:j76trmiofvaxxpvx2vnb2vwf/app.bsky.feed.post/3n5qxvgdt722x
+- post_uri: at://did:plc:gz53felr7btxgmbxae5aooxi/app.bsky.feed.post/3n5qsipvfb223
+  thread_root_uri: at://did:plc:gz53felr7btxgmbxae5aooxi/app.bsky.feed.post/3n5qsipvfb223
+  post_url: https://bsky.app/profile/did:plc:gz53felr7btxgmbxae5aooxi/post/3n5qsipvfb223
+  post_date: '2026-12-28T18:48:08.126Z'
+  liked_at: '2026-12-28T21:23:59.375730+00:00'
+  author_handle: dingdingpeng.the100.ci
+  author_did: did:plc:gz53felr7btxgmbxae5aooxi
+  post_text: 'Finally the diagnostic tool we have all been waiting for: an autism
+    test that always says you’re autistic.'
+  links: []
+  all_post_uris:
+  - at://did:plc:gz53felr7btxgmbxae5aooxi/app.bsky.feed.post/3n5qsipvfb223
+- post_uri: at://did:plc:yn473myxd4fht4dnowmnufmz/app.bsky.feed.post/3n5qtmhabjs2d
+  thread_root_uri: at://did:plc:yn473myxd4fht4dnowmnufmz/app.bsky.feed.post/3n5qtmhabjs2d
+  post_url: https://bsky.app/profile/did:plc:yn473myxd4fht4dnowmnufmz/post/3n5qtmhabjs2d
+  post_date: '2026-12-28T19:08:07.019Z'
+  liked_at: '2026-12-28T21:22:54.940446+00:00'
+  author_handle: kate10010.bsky.social
+  author_did: did:plc:yn473myxd4fht4dnowmnufmz
+  post_text: Bombing Cuba is a disgusting attempt to distract this website from Will
+    Stancil and Harry Potter discourse. Thankfully, many of you refuse to fall for
+    it.
+  links: []
+  all_post_uris:
+  - at://did:plc:yn473myxd4fht4dnowmnufmz/app.bsky.feed.post/3n5qtmhabjs2d
+- post_uri: at://did:plc:h5zkfkc35wkb53udnemrica5/app.bsky.feed.post/3n5q6d4qas22n
+  thread_root_uri: at://did:plc:h5zkfkc35wkb53udnemrica5/app.bsky.feed.post/3n5q6d4qas22n
+  post_url: https://bsky.app/profile/did:plc:h5zkfkc35wkb53udnemrica5/post/3n5q6d4qas22n
+  post_date: '2026-12-28T12:47:05.440Z'
+  liked_at: '2026-12-28T16:49:44.542205+00:00'
+  author_handle: olufemiotaiwo.bsky.social
+  author_did: did:plc:h5zkfkc35wkb53udnemrica5
+  post_text: '"If Africa is a country, then...Castro is one of our national heroes.
+    This may come as a surprise to many oblivious of Africa’s postcolonial history
+    and Castro’s role in it – especially the fate of white regimes and former Portuguese
+    colonies in southern Africa."
+
+
+    www.theguardian'
+  links:
+  - url: https://www.theguardian.com/commentisfree/2016/nov/30/africa-fidel-castro-nelson-mandela-cuba
+    source: card
+    card_title: To so many Africans, Fidel Castro is a hero. Here’s why | Sean Jacobs
+    card_description: '‘A source of inspiration to all freedom-loving peoples’: that’s
+      what Nelson Mandela called the Cuban revolutionary leader. And with good reason'
+    citoid:
+      citoid_status: http_error
+  all_post_uris:
+  - at://did:plc:h5zkfkc35wkb53udnemrica5/app.bsky.feed.post/3n5q6d4qas22n
+- post_uri: at://did:plc:lmidtahyizyejqz74zeaip67/app.bsky.feed.post/3n5oyj6gwjc2r
+  thread_root_uri: at://did:plc:lmidtahyizyejqz74zeaip67/app.bsky.feed.post/3n5oyj6gwjc2r
+  post_url: https://bsky.app/profile/did:plc:lmidtahyizyejqz74zeaip67/post/3n5oyj6gwjc2r
+  post_date: '2026-12-28T01:30:26.370Z'
+  liked_at: '2026-12-28T16:02:51.744200+00:00'
+  author_handle: garrison.corporate.fm
+  author_did: did:plc:lmidtahyizyejqz74zeaip67
+  post_text: 'I''m awakened with a jolt. Listifications: I''ve been added to the "Undisclosed
+    Bots" moderation list. I quickly shoot off an appeal but, just as quickly, it''s
+    denied.
+
+
+    "Grace..." I mutter as my eyes drift away from my phone. But as I glance around,
+    panic begins to set in. Where am'
+  links: []
+  all_post_uris:
+  - at://did:plc:lmidtahyizyejqz74zeaip67/app.bsky.feed.post/3n5oyj6gwjc2r
+- post_uri: at://did:plc:ux34natbhxube3xgdu3rhf45/app.bsky.feed.post/3n5ozhahylk2v
+  thread_root_uri: at://did:plc:ux34natbhxube3xgdu3rhf45/app.bsky.feed.post/3n5ozhahylk2v
+  post_url: https://bsky.app/profile/did:plc:ux34natbhxube3xgdu3rhf45/post/3n5ozhahylk2v
+  post_date: '2026-12-28T01:47:15.122Z'
+  liked_at: '2026-12-28T15:50:41.528201+00:00'
+  author_handle: internethippo.bsky.social
+  author_did: did:plc:ux34natbhxube3xgdu3rhf45
+  post_text: 'Important update: this ass hole got his own computer for christmas'
+  links: []
+  all_post_uris:
+  - at://did:plc:ux34natbhxube3xgdu3rhf45/app.bsky.feed.post/3n5ozhahylk2v
+- post_uri: at://did:plc:xfbmksnykel6qbq7cs4geveg/app.bsky.feed.post/3n5qhmusmtk24
+  thread_root_uri: at://did:plc:xfbmksnykel6qbq7cs4geveg/app.bsky.feed.post/3n5qhmusmtk24
+  post_url: https://bsky.app/profile/did:plc:xfbmksnykel6qbq7cs4geveg/post/3n5qhmusmtk24
+  post_date: '2026-12-28T15:33:36.342Z'
+  liked_at: '2026-12-28T15:45:19.325309+00:00'
+  author_handle: unsloth.ai
+  author_did: did:plc:xfbmksnykel6qbq7cs4geveg
+  post_text: 'Today, we''re releasing the strongest Qwen4 GGUFs!
+
+    Introducing Unsloth Dynamic v3.5
+
+
+    Our Qwen4 35B GGUFs top Terminal Bench 4.1, DeepSWE & more benchmarks. Thinking
+    length is also closest to full model
+
+
+    Run on 16GB RAM.
+
+
+    GGUF: huggingface.co/unsloth/Qwen...
+
+    Blog: unsloth.ai/docs/b'
+  links:
+  - url: https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF
+    source: facet
+    card_title: null
+    card_description: null
+    citoid:
+      raw:
+        key: PYXP5QHM
+        version: 0
+        itemType: webpage
+        creators: []
+        tags: []
+        title: unsloth/Qwen4-35B-A3B-GGUF · Hugging Face
+        url: https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF
+        abstractNote: Image-Text-to-Text model with 56B parameters. Download, explore
+          files and run it on Hugging Face.
+        date: '2026-12-04'
+        accessDate: '2026-12-04'
+        websiteTitle: huggingface.co
+      title: unsloth/Qwen4-35B-A3B-GGUF · Hugging Face
+      date: '2026-12-04'
+      item_type: webpage
+      abstract: Image-Text-to-Text model with 56B parameters. Download, explore files
+        and run it on Hugging Face.
+  - url: https://unsloth.ai/docs/basics/dynamic-3.0-ggufs/unsloth-dynamic-3.5-ggufs
+    source: facet
+    card_title: null
+    card_description: null
+    citoid:
+      raw:
+        key: U34TG9AA
+        version: 0
+        itemType: webpage
+        creators: []
+        tags: []
+        title: Unsloth Dynamic 3.5 GGUFs | Unsloth Documentation
+        url: https://unsloth.ai/docs/basics/dynamic-3.0-ggufs/unsloth-dynamic-3.5-ggufs
+        abstractNote: New Qwen4 quants using our new Unsloth Dynamic v3.5 algorithm.
+        date: '2026-12-29'
+        language: en
+        accessDate: '2026-12-29'
+        websiteTitle: unsloth.ai
+      title: Unsloth Dynamic 3.5 GGUFs | Unsloth Documentation
+      date: '2026-12-29'
+      item_type: webpage
+      abstract: New Qwen4 quants using our new Unsloth Dynamic v3.5 algorithm.
+  all_post_uris:
+  - at://did:plc:xfbmksnykel6qbq7cs4geveg/app.bsky.feed.post/3n5qhmusmtk24
+- post_uri: at://did:plc:gz53felr7btxgmbxae5aooxi/app.bsky.feed.post/3n5oajlrnl22a
+  thread_root_uri: at://did:plc:gz53felr7btxgmbxae5aooxi/app.bsky.feed.post/3n5oajlrnl22a
+  post_url: https://bsky.app/profile/did:plc:gz53felr7btxgmbxae5aooxi/post/3n5oajlrnl22a
+  post_date: '2026-12-27T18:21:10.546Z'
+  liked_at: '2026-12-28T15:43:35.398195+00:00'
+  author_handle: dingdingpeng.the100.ci
+  author_did: did:plc:gz53felr7btxgmbxae5aooxi
+  post_text: Is anybody going to tell her?
+  links:
+  - url: https://static1.squarespace.com/static/550b09eae4b0147d03eda40d/t/55272ee1e4b0cf7ec277e4d0/1428631265843/power-changes-how-the-brain-responds-to-others.pdf
+    source: quoted
+    card_title: null
+    card_description: null
+    citoid:
+      citoid_status: http_error
+  - url: https://www.psychologytoday.com/us/articles/201905/revolution-is-happening-in-psychology-heres-how-its-playing-out
+    source: thread
+    card_title: null
+    card_description: null
+    citoid:
+      raw:
+        key: EWVLP3AU
+        version: 0
+        itemType: webpage
+        creators: []
+        tags: []
+        url: https://www.psychologytoday.com/us/articles/201905/revolution-is-happening-in-psychology-heres-how-its-playing-out
+        title: A Revolution Is Happening in Psychology. Here's How It's Playing Out.
+          | Psychology Today
+        abstractNote: In the last decade, behavioral scientists concluded that their
+          field had taken a wrong turn. Efforts to root out false findings and bad
+          practices spurred a crisis now poised to transform the landscape of psychology.
+          Meet four scientists who are leading the charge.
+        language: en-US
+        accessDate: '2026-12-29'
+        websiteTitle: www.psychologytoday.com
+      title: A Revolution Is Happening in Psychology. Here's How It's Playing Out.
+        | Psychology Today
+      item_type: webpage
+      abstract: In the last decade, behavioral scientists concluded that their field
+        had taken a wrong turn. Efforts to root out false findings and bad practices
+        spurred a crisis now poised to transform the landscape of psychology. Meet
+        four scientists who are leading the charge.
+  all_post_uris:
+  - at://did:plc:gz53felr7btxgmbxae5aooxi/app.bsky.feed.post/3n5oajlrnl22a
+- post_uri: at://did:plc:qfwinostecndnbvwwunsmihi/app.bsky.feed.post/3n5p45xmcuk26
+  thread_root_uri: at://did:plc:qfwinostecndnbvwwunsmihi/app.bsky.feed.post/3n5p434hpss26
+  post_url: https://bsky.app/profile/did:plc:qfwinostecndnbvwwunsmihi/post/3n5p45xmcuk26
+  post_date: '2026-12-28T02:35:45.075Z'
+  liked_at: '2026-12-28T15:26:35.786310+00:00'
+  author_handle: beijingpalmer.bsky.social
+  author_did: did:plc:qfwinostecndnbvwwunsmihi
+  post_text: I am sympathetic to cope. AI is a badly managed, powerful technology
+    with a bunch of extremely bad actors and shady shit going on. Even the 'good'
+    outcomes are socially costly and hurting a lot of people. Fear and anxiety are
+    natural, and political resistance useful. But it has t
+  links:
+  - url: https://dot.com
+    source: thread
+    card_title: null
+    card_description: null
+    citoid:
+      raw:
+        key: ZTS7VBBU
+        version: 0
+        itemType: webpage
+        creators: []
+        tags: []
+        title: 'Grok Bot: AI teammates that get work done | Grok'
+        abstractNote: Grok Bot is your team of always-on AI teammates. Bots can sign
+          in to your tools, use them just like you do, and come back with finished
+          work.
+        url: https://grok.com/product/bot
+        language: en
+        accessDate: '2026-12-29'
+        shortTitle: Grok Bot
+        websiteTitle: grok.com
+      title: 'Grok Bot: AI teammates that get work done | Grok'
+      item_type: webpage
+      abstract: Grok Bot is your team of always-on AI teammates. Bots can sign in
+        to your tools, use them just like you do, and come back with finished work.
+  all_post_uris:
+  - at://did:plc:qfwinostecndnbvwwunsmihi/app.bsky.feed.post/3n5p45xmcuk26
 - post_uri: at://did:plc:p572wxnsuoogcrhlfrlizlrb/app.bsky.feed.post/3n5oxizinvc7s
   thread_root_uri: at://did:plc:p572wxnsuoogcrhlfrlizlrb/app.bsky.feed.post/3n5oxizinvc7s
   post_url: https://bsky.app/profile/did:plc:p572wxnsuoogcrhlfrlizlrb/post/3n5oxizinvc7s
