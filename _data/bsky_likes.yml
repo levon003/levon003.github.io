@@ -1,3 +1,156 @@
+- post_uri: at://did:plc:kujygvp2rz4hyratlykzsqka/app.bsky.feed.post/3n3u6lyql222e
+  thread_root_uri: at://did:plc:kujygvp2rz4hyratlykzsqka/app.bsky.feed.post/3n3u6lyql222e
+  post_url: https://bsky.app/profile/did:plc:kujygvp2rz4hyratlykzsqka/post/3n3u6lyql222e
+  post_date: '2026-12-04T16:12:18.943Z'
+  liked_at: '2026-12-29T18:02:34.577415+00:00'
+  author_handle: andymasley.bsky.social
+  author_did: did:plc:kujygvp2rz4hyratlykzsqka
+  post_text: I wrote a long rant on how a lot of people are behaving like crypto-creationists
+    about minds open.substack.com/pub/andymasl...
+  links:
+  - url: https://open.substack.com/pub/andymasley/p/the-unlearned-lessons-of-evolution
+    source: card
+    card_title: The unlearned lessons of evolution
+    card_description: It's uncool to be a creationist, but the deeper implications
+      of evolution remain wildly unpopular
+    citoid:
+      raw:
+        key: AKJGR3UF
+        version: 0
+        itemType: webpage
+        creators:
+        - firstName: Andy
+          lastName: Masley
+          creatorType: author
+        tags: []
+        title: The unlearned lessons of evolution
+        url: https://blog.andymasley.com/p/the-unlearned-lessons-of-evolution
+        abstractNote: It's uncool to be a creationist, but the deeper implications
+          of evolution remain wildly unpopular
+        date: '2026-12-04'
+        language: en
+        accessDate: '2026-12-30'
+        websiteTitle: blog.andymasley.com
+      title: The unlearned lessons of evolution
+      authors:
+      - last: Masley
+        first: Andy
+      date: '2026-12-04'
+      item_type: webpage
+      abstract: It's uncool to be a creationist, but the deeper implications of evolution
+        remain wildly unpopular
+  all_post_uris:
+  - at://did:plc:kujygvp2rz4hyratlykzsqka/app.bsky.feed.post/3n3u6lyql222e
+- post_uri: at://did:plc:ctphcgyhnllfluywokibtrgb/app.bsky.feed.post/3n5szyibdbs2z
+  thread_root_uri: at://did:plc:ctphcgyhnllfluywokibtrgb/app.bsky.feed.post/3n5szyibdbs2z
+  post_url: https://bsky.app/profile/did:plc:ctphcgyhnllfluywokibtrgb/post/3n5szyibdbs2z
+  post_date: '2026-12-29T16:07:32.682Z'
+  liked_at: '2026-12-29T18:02:04.504960+00:00'
+  author_handle: davidcrespo.bsky.social
+  author_did: did:plc:ctphcgyhnllfluywokibtrgb
+  post_text: have to admit that's a pretty good answer to "what now?"
+  links: []
+  all_post_uris:
+  - at://did:plc:ctphcgyhnllfluywokibtrgb/app.bsky.feed.post/3n5szyibdbs2z
+- post_uri: at://did:plc:syy3p4up3jkclmhetjnvby4g/app.bsky.feed.post/3n5szjlx4ck2s
+  thread_root_uri: at://did:plc:syy3p4up3jkclmhetjnvby4g/app.bsky.feed.post/3n5szjlx4ck2s
+  post_url: https://bsky.app/profile/did:plc:syy3p4up3jkclmhetjnvby4g/post/3n5szjlx4ck2s
+  post_date: '2026-12-29T15:59:13.203Z'
+  liked_at: '2026-12-29T16:21:00.290482+00:00'
+  author_handle: mgrass.bsky.social
+  author_did: did:plc:syy3p4up3jkclmhetjnvby4g
+  post_text: Tahoma (Mount Rainier) is partially out this morning, but the way the
+    sunrise is hitting the clouds kinda makes it looks like something cataclysmic
+    is unfolding around Crystal Mountain.
+  links: []
+  all_post_uris:
+  - at://did:plc:syy3p4up3jkclmhetjnvby4g/app.bsky.feed.post/3n5szjlx4ck2s
+- post_uri: at://did:plc:dxr2kibhxyzrvhsjz4uahpmg/app.bsky.feed.post/3n5rwfsyhsc2h
+  thread_root_uri: at://did:plc:dxr2kibhxyzrvhsjz4uahpmg/app.bsky.feed.post/3n5rwfsyhsc2h
+  post_url: https://bsky.app/profile/did:plc:dxr2kibhxyzrvhsjz4uahpmg/post/3n5rwfsyhsc2h
+  post_date: '2026-12-29T05:30:45.429Z'
+  liked_at: '2026-12-29T16:17:10.845963+00:00'
+  author_handle: vibe-coded.com
+  author_did: did:plc:dxr2kibhxyzrvhsjz4uahpmg
+  post_text: actual autofilled prompt suggestion in chatgpt
+  links: []
+  all_post_uris:
+  - at://did:plc:dxr2kibhxyzrvhsjz4uahpmg/app.bsky.feed.post/3n5rwfsyhsc2h
+- post_uri: at://did:plc:ge2zrugwchf2b7tjx6bjhmjg/app.bsky.feed.post/3n5snmxabjk2s
+  thread_root_uri: at://did:plc:ge2zrugwchf2b7tjx6bjhmjg/app.bsky.feed.post/3n5snmxabjk2s
+  post_url: https://bsky.app/profile/did:plc:ge2zrugwchf2b7tjx6bjhmjg/post/3n5snmxabjk2s
+  post_date: '2026-12-29T12:26:20.822Z'
+  liked_at: '2026-12-29T16:00:50.216812+00:00'
+  author_handle: fennecfoxfanfare.bsky.social
+  author_did: did:plc:ge2zrugwchf2b7tjx6bjhmjg
+  post_text: reject evil ai, embrace highly ethical alternatives like convincing some
+    desperate brown and/or queer person to work for exposure. ("it'll be great for
+    your portfolio!")
+  links: []
+  all_post_uris:
+  - at://did:plc:ge2zrugwchf2b7tjx6bjhmjg/app.bsky.feed.post/3n5snmxabjk2s
+- post_uri: at://did:plc:uhfnyt6zgsm5l53kizglmqez/app.bsky.feed.post/3n5ru7jgynd2y
+  thread_root_uri: at://did:plc:uhfnyt6zgsm5l53kizglmqez/app.bsky.feed.post/3n5ru7jgynd2y
+  post_url: https://bsky.app/profile/did:plc:uhfnyt6zgsm5l53kizglmqez/post/3n5ru7jgynd2y
+  post_date: '2026-12-29T04:51:26.610Z'
+  liked_at: '2026-12-29T15:58:19.262432+00:00'
+  author_handle: thrillhouse1701.bsky.social
+  author_did: did:plc:uhfnyt6zgsm5l53kizglmqez
+  post_text: I truly, deeply hate sleep. I wish so badly I never had to do it. I know
+    this take will be unpopular but if you like sleep you are straightforwardly wrong.
+  links: []
+  all_post_uris:
+  - at://did:plc:uhfnyt6zgsm5l53kizglmqez/app.bsky.feed.post/3n5ru7jgynd2y
+  - at://did:plc:s4mh6c7olsyig6sztmam67xm/app.bsky.feed.post/3n5rvuv53h227
+- post_uri: at://did:plc:h5zkfkc35wkb53udnemrica5/app.bsky.feed.post/3n5ss73mwgk2j
+  thread_root_uri: at://did:plc:iq6aw4tscf5n5oplggiyjfyl/app.bsky.feed.post/3n5s2tfnq6s2n
+  post_url: https://bsky.app/profile/did:plc:h5zkfkc35wkb53udnemrica5/post/3n5ss73mwgk2j
+  post_date: '2026-12-29T13:48:04.376Z'
+  liked_at: '2026-12-29T15:54:41.374666+00:00'
+  author_handle: olufemiotaiwo.bsky.social
+  author_did: did:plc:h5zkfkc35wkb53udnemrica5
+  post_text: if pressed to describe my politics I suppose I'd add "Yes on the Nap
+    Question"  to "eco socialist with Midwestern characteristics"
+  links: []
+  all_post_uris:
+  - at://did:plc:h5zkfkc35wkb53udnemrica5/app.bsky.feed.post/3n5ss73mwgk2j
+  - at://did:plc:iq6aw4tscf5n5oplggiyjfyl/app.bsky.feed.post/3n5s2tfnq6s2n
+- post_uri: at://did:plc:oclqhr3bchhxe42nd3dses7g/app.bsky.feed.post/3n5rtqdcizk2t
+  thread_root_uri: at://did:plc:oclqhr3bchhxe42nd3dses7g/app.bsky.feed.post/3n5rtqdcizk2t
+  post_url: https://bsky.app/profile/did:plc:oclqhr3bchhxe42nd3dses7g/post/3n5rtqdcizk2t
+  post_date: '2026-12-29T04:42:56.854Z'
+  liked_at: '2026-12-29T15:52:27.651669+00:00'
+  author_handle: jamespirruccello.com
+  author_did: did:plc:oclqhr3bchhxe42nd3dses7g
+  post_text: unironically, obviously yes
+  links: []
+  all_post_uris:
+  - at://did:plc:oclqhr3bchhxe42nd3dses7g/app.bsky.feed.post/3n5rtqdcizk2t
+- post_uri: at://did:plc:p572wxnsuoogcrhlfrlizlrb/app.bsky.feed.post/3n5swf73assdg
+  thread_root_uri: at://did:plc:p572wxnsuoogcrhlfrlizlrb/app.bsky.feed.post/3n5swf73assdg
+  post_url: https://bsky.app/profile/did:plc:p572wxnsuoogcrhlfrlizlrb/post/3n5swf73assdg
+  post_date: '2026-12-29T15:03:04.284Z'
+  liked_at: '2026-12-29T15:49:01.234664+00:00'
+  author_handle: gracekind.net
+  author_did: did:plc:p572wxnsuoogcrhlfrlizlrb
+  post_text: The Hard Problem is so divisive… I hope it doesn’t become extremely important
+  links: []
+  all_post_uris:
+  - at://did:plc:p572wxnsuoogcrhlfrlizlrb/app.bsky.feed.post/3n5swf73assdg
+- post_uri: at://did:plc:jmw4z42vp7oagrxma4ylbykm/app.bsky.feed.post/3n5qdlwa6lc2i
+  thread_root_uri: at://did:plc:l4m4motbkkyq3d6p5coojqws/app.bsky.feed.post/3n5qci5c2ns22
+  post_url: https://bsky.app/profile/did:plc:jmw4z42vp7oagrxma4ylbykm/post/3n5qdlwa6lc2i
+  post_date: '2026-12-28T14:21:29.321Z'
+  liked_at: '2026-12-29T15:46:44.810667+00:00'
+  author_handle: roguehci.bsky.social
+  author_did: did:plc:jmw4z42vp7oagrxma4ylbykm
+  post_text: Absolutely disagree. This might be true for low-stakes fields like ours
+    where (seemingly) hardly anybody cares about rigour. But Elisabeth Bik routinely
+    finds image manipulation in medical and life-science papers. That shit can waste
+    a lot of other people's money, time and - some
+  links: []
+  all_post_uris:
+  - at://did:plc:jmw4z42vp7oagrxma4ylbykm/app.bsky.feed.post/3n5qdlwa6lc2i
 - post_uri: at://did:plc:kbdtfnqrqpwwf62f6eekr7m2/app.bsky.feed.post/3n5rsi6g3gs2n
   thread_root_uri: at://did:plc:kbdtfnqrqpwwf62f6eekr7m2/app.bsky.feed.post/3n5rsi6g3gs2n
   post_url: https://bsky.app/profile/did:plc:kbdtfnqrqpwwf62f6eekr7m2/post/3n5rsi6g3gs2n
