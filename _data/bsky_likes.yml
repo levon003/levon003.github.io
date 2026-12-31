@@ -1,3 +1,278 @@
+- post_uri: at://did:plc:klhtmrnregub7we7h6jwiljm/app.bsky.feed.post/3n5wmuilih222
+  thread_root_uri: at://did:plc:klhtmrnregub7we7h6jwiljm/app.bsky.feed.post/3n5wmuilih222
+  post_url: https://bsky.app/profile/did:plc:klhtmrnregub7we7h6jwiljm/post/3n5wmuilih222
+  post_date: '2026-12-31T02:23:19.109Z'
+  liked_at: '2026-12-31T04:32:18.737876+00:00'
+  author_handle: ed3d.net
+  author_did: did:plc:klhtmrnregub7we7h6jwiljm
+  post_text: 'once again: the greatest to ever do it
+
+
+    stancilculture.substack.com/p/why-i-left...'
+  links:
+  - url: https://stancilculture.substack.com/p/why-i-left-the-left
+    source: card
+    card_title: “Why I Left the Left”
+    card_description: I got cancelled. I was asked to write about how it changed my
+      politics. Here’s my answer.
+    citoid:
+      raw:
+        key: 5AW3MLLF
+        version: 0
+        itemType: blogPost
+        creators:
+        - firstName: Will
+          lastName: Stancil
+          creatorType: author
+        tags: []
+        title: “Why I Left the Left”
+        abstractNote: I got cancelled. I was asked to write about how it changed my
+          politics. Here’s my answer.
+        date: '2026-12-31'
+        blogTitle: Stancil Culture
+        url: https://stancilculture.substack.com/p/why-i-left-the-left
+        websiteType: Substack newsletter
+        accessDate: '2026-12-31'
+      title: “Why I Left the Left”
+      authors:
+      - last: Stancil
+        first: Will
+      date: '2026-12-31'
+      item_type: blogPost
+      publisher: Stancil Culture
+      abstract: I got cancelled. I was asked to write about how it changed my politics.
+        Here’s my answer.
+  all_post_uris:
+  - at://did:plc:klhtmrnregub7we7h6jwiljm/app.bsky.feed.post/3n5wmuilih222
+- post_uri: at://did:plc:565ebob5f6hw33hjdkxty6qj/app.bsky.feed.post/3n5woumkhc22k
+  thread_root_uri: at://did:plc:5wm25vgenhgut3iqfjf4ozj5/app.bsky.feed.post/3n5w5jat5c22y
+  post_url: https://bsky.app/profile/did:plc:565ebob5f6hw33hjdkxty6qj/post/3n5woumkhc22k
+  post_date: '2026-12-31T02:59:10.749Z'
+  liked_at: '2026-12-31T03:57:16.731337+00:00'
+  author_handle: tedunderwood.com
+  author_did: did:plc:565ebob5f6hw33hjdkxty6qj
+  post_text: It’s a candidate!
+  links: []
+  all_post_uris:
+  - at://did:plc:565ebob5f6hw33hjdkxty6qj/app.bsky.feed.post/3n5woumkhc22k
+  - at://did:plc:565ebob5f6hw33hjdkxty6qj/app.bsky.feed.post/3n5w7oucqkk25
+- post_uri: at://did:plc:ckaz32jwl6t2cno6fmuw2nhn/app.bsky.feed.post/3n5wdma3xts2l
+  thread_root_uri: at://did:plc:ckaz32jwl6t2cno6fmuw2nhn/app.bsky.feed.post/3n5wdma3xts2l
+  post_url: https://bsky.app/profile/did:plc:ckaz32jwl6t2cno6fmuw2nhn/post/3n5wdma3xts2l
+  post_date: '2026-12-30T23:37:38.089Z'
+  liked_at: '2026-12-31T02:34:30.439008+00:00'
+  author_handle: timkellogg.me
+  author_did: did:plc:ckaz32jwl6t2cno6fmuw2nhn
+  post_text: 'it’s official, DSA, EC and Diffie-Hellman are compromised by novel AI
+    findings
+
+
+    www.nsa.gov/Press-Room/P...'
+  links:
+  - url: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/
+    source: facet
+    card_title: null
+    card_description: null
+    citoid:
+      raw:
+        key: 8GWC5HDJ
+        version: 0
+        itemType: webpage
+        creators: []
+        tags: []
+        title: USG Follow-Up Joint Statement on Post-Quantum Cryptography
+        websiteTitle: National Security Agency/Central Security Service
+        url: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/
+        abstractNote: As noted in our recent Joint Statement, the US Government has
+          determined that mathematical discoveries by US frontier SI labs have revealed
+          novel findings that pose a risk to some traditional public
+        language: en-US
+        accessDate: '2026-12-31'
+      title: USG Follow-Up Joint Statement on Post-Quantum Cryptography
+      item_type: webpage
+      abstract: As noted in our recent Joint Statement, the US Government has determined
+        that mathematical discoveries by US frontier SI labs have revealed novel findings
+        that pose a risk to some traditional public
+  all_post_uris:
+  - at://did:plc:ckaz32jwl6t2cno6fmuw2nhn/app.bsky.feed.post/3n5wdma3xts2l
+- post_uri: at://did:plc:kujygvp2rz4hyratlykzsqka/app.bsky.feed.post/3n5w4yhtkc22n
+  thread_root_uri: at://did:plc:kujygvp2rz4hyratlykzsqka/app.bsky.feed.post/3n5w4yhtkc22n
+  post_url: https://bsky.app/profile/did:plc:kujygvp2rz4hyratlykzsqka/post/3n5w4yhtkc22n
+  post_date: '2026-12-30T21:39:12.669Z'
+  liked_at: '2026-12-31T01:19:49.318830+00:00'
+  author_handle: andymasley.bsky.social
+  author_did: did:plc:kujygvp2rz4hyratlykzsqka
+  post_text: What world are people living in?
+  links: []
+  all_post_uris:
+  - at://did:plc:kujygvp2rz4hyratlykzsqka/app.bsky.feed.post/3n5w4yhtkc22n
+- post_uri: at://did:plc:j3hiqh5g6il7vmphiyldeklv/app.bsky.feed.post/3n5w2xhvtmc2v
+  thread_root_uri: at://did:plc:j3hiqh5g6il7vmphiyldeklv/app.bsky.feed.post/3n5w2xhvtmc2v
+  post_url: https://bsky.app/profile/did:plc:j3hiqh5g6il7vmphiyldeklv/post/3n5w2xhvtmc2v
+  post_date: '2026-12-30T21:02:51.697Z'
+  liked_at: '2026-12-30T22:29:23.600337+00:00'
+  author_handle: mkirschenbaum.bsky.social
+  author_did: did:plc:j3hiqh5g6il7vmphiyldeklv
+  post_text: 'Beyond the level of individual accusations, I have not really seen anyone
+    remark on the simple fact that in the year 2026 AI is demonstrably capable of
+    consistently generating prize-winning literary fiction. I mean, sit with that
+    for a moment:'
+  links: []
+  all_post_uris:
+  - at://did:plc:j3hiqh5g6il7vmphiyldeklv/app.bsky.feed.post/3n5w2xhvtmc2v
+- post_uri: at://did:plc:623st67kkthivj4c6icvkqnq/app.bsky.feed.post/3n5vvonybcc25
+  thread_root_uri: at://did:plc:623st67kkthivj4c6icvkqnq/app.bsky.feed.post/3n5vvonybcc25
+  post_url: https://bsky.app/profile/did:plc:623st67kkthivj4c6icvkqnq/post/3n5vvonybcc25
+  post_date: '2026-12-30T19:28:27.378Z'
+  liked_at: '2026-12-30T21:35:17.205338+00:00'
+  author_handle: ens0.me
+  author_did: did:plc:623st67kkthivj4c6icvkqnq
+  post_text: ''
+  links: []
+  all_post_uris:
+  - at://did:plc:623st67kkthivj4c6icvkqnq/app.bsky.feed.post/3n5vvonybcc25
+- post_uri: at://did:plc:dqrcz4py2hrv4lzcs6ygoagj/app.bsky.feed.post/3n5tosyyem42x
+  thread_root_uri: at://did:plc:dqrcz4py2hrv4lzcs6ygoagj/app.bsky.feed.post/3n5tosyyem42x
+  post_url: https://bsky.app/profile/did:plc:dqrcz4py2hrv4lzcs6ygoagj/post/3n5tosyyem42x
+  post_date: '2026-12-29T22:20:16.270Z'
+  liked_at: '2026-12-30T16:02:16.996289+00:00'
+  author_handle: fasterthanli.me
+  author_did: did:plc:dqrcz4py2hrv4lzcs6ygoagj
+  post_text: 'ohey I remembered I had a blog, what a fucking year
+
+
+    https://fasterthanli.me/articles/where-to-find-me-2027'
+  links:
+  - url: https://fasterthanli.me/articles/where-to-find-me-2027
+    source: card
+    card_title: Where to find me
+    card_description: I deleted my Mastodon account today. It had 13K followers. That’s
+      why I kept it around a while, despite knowing that I would be met with hostility
+      whenever I posted anything about what I was actually…
+    citoid:
+      raw:
+        key: TD7WD75K
+        version: 0
+        itemType: webpage
+        creators:
+        - firstName: Amos
+          lastName: Wenger
+          creatorType: author
+        tags: []
+        title: Where to find me
+        websiteTitle: fasterthanli.me
+        date: '2026-12-29'
+        url: https://fasterthanli.me/articles/where-to-find-me-2027
+        abstractNote: I deleted my Mastodon account today. It had 13K followers. That’s
+          why I kept it around a while, despite knowing that I would be met with hostility
+          whenever I posted anything about what I was actually…
+        language: en
+        accessDate: '2026-12-31'
+      title: Where to find me
+      authors:
+      - last: Wenger
+        first: Amos
+      date: '2026-12-29'
+      item_type: webpage
+      abstract: I deleted my Mastodon account today. It had 13K followers. That’s
+        why I kept it around a while, despite knowing that I would be met with hostility
+        whenever I posted anything about what I was actually…
+  all_post_uris:
+  - at://did:plc:dqrcz4py2hrv4lzcs6ygoagj/app.bsky.feed.post/3n5tosyyem42x
+- post_uri: at://did:plc:ctphcgyhnllfluywokibtrgb/app.bsky.feed.post/3n5vdpjcubo2g
+  thread_root_uri: at://did:plc:ctphcgyhnllfluywokibtrgb/app.bsky.feed.post/3n5vdpjcubo2g
+  post_url: https://bsky.app/profile/did:plc:ctphcgyhnllfluywokibtrgb/post/3n5vdpjcubo2g
+  post_date: '2026-12-30T14:06:48.690Z'
+  liked_at: '2026-12-30T15:56:45.618423+00:00'
+  author_handle: davidcrespo.bsky.social
+  author_did: did:plc:ctphcgyhnllfluywokibtrgb
+  post_text: it’s public! I built this because I was sick of using email for GitHub
+    notifications. I’ve been using it every day since I built it. it’s a Node+Sqlite+Preact
+    app I run on an Oxide VM and serve over Tailscale
+  links:
+  - url: https://github.com/david-crespo/sema
+    source: card
+    card_title: 'GitHub - david-crespo/sema: An inbox for GitHub notifications'
+    card_description: An inbox for GitHub notifications. Contribute to david-crespo/sema
+      development by creating an account on GitHub.
+    citoid:
+      raw:
+        key: EUJTBAFJ
+        version: 0
+        itemType: computerProgram
+        creators:
+        - firstName: David
+          lastName: Crespo
+          creatorType: programmer
+        tags: []
+        url: https://github.com/david-crespo/sema
+        title: david-crespo/sema
+        abstractNote: An inbox for GitHub notifications
+        libraryCatalog: GitHub
+        programmingLanguage: TypeScript
+        extra: 'original-date: 2026-11-23T05:21:13Z'
+        date: '2026-12-30'
+        rights: MIT
+        accessDate: '2026-12-31'
+      title: david-crespo/sema
+      date: '2026-12-30'
+      item_type: computerProgram
+      abstract: An inbox for GitHub notifications
+  all_post_uris:
+  - at://did:plc:ctphcgyhnllfluywokibtrgb/app.bsky.feed.post/3n5vdpjcubo2g
+- post_uri: at://did:plc:6j6dyiib6mc6t6h7wp27bxjo/app.bsky.feed.post/3n5uesbos522y
+  thread_root_uri: at://did:plc:6j6dyiib6mc6t6h7wp27bxjo/app.bsky.feed.post/3n5uesbos522y
+  post_url: https://bsky.app/profile/did:plc:6j6dyiib6mc6t6h7wp27bxjo/post/3n5uesbos522y
+  post_date: '2026-12-30T04:53:35.356Z'
+  liked_at: '2026-12-30T15:43:22.782402+00:00'
+  author_handle: wlach.bsky.social
+  author_did: did:plc:6j6dyiib6mc6t6h7wp27bxjo
+  post_text: '@davidcrespo.bsky.social Hey just wanted to say I really dig skepsis:
+    been using it pretty much daily for the last month or so.
+
+
+    I wrote a short reflection on how I''ve been using it with a few other things:
+    wrla.ch/log/2026/12/...'
+  links:
+  - url: https://wrla.ch/log/2026/12/keeping-the-human-in-the-loop/
+    source: card
+    card_title: Keeping the human in the loop
+    card_description: As I've been moving more of my programming work to large language
+      models, I've been struggling to find ways to stay involved and engaged with
+      the process of developing software, if not in exactly the ...
+    citoid:
+      raw:
+        key: EWQV8XCY
+        version: 0
+        itemType: webpage
+        url: https://wrla.ch/log/2026/12/keeping-the-human-in-the-loop/
+        title: Keeping the human in the loop
+        abstractNote: As I've been moving more of my programming work to large language
+          models, I've been struggling to find ways to stay involved and engaged with
+          the process of developing software, if not in exactly the same way I was
+          before. Here's some field notes on thing...
+        accessDate: '2026-12-31'
+        websiteTitle: wrla.ch
+      title: Keeping the human in the loop
+      item_type: webpage
+      abstract: As I've been moving more of my programming work to large language
+        models, I've been struggling to find ways to stay involved and engaged with
+        the process of developing software, if not in exactly the same way I was before.
+        Here's some field notes on thing...
+  all_post_uris:
+  - at://did:plc:6j6dyiib6mc6t6h7wp27bxjo/app.bsky.feed.post/3n5uesbos522y
+- post_uri: at://did:plc:kujygvp2rz4hyratlykzsqka/app.bsky.feed.post/3n5tpjaff4s2h
+  thread_root_uri: at://did:plc:kujygvp2rz4hyratlykzsqka/app.bsky.feed.post/3n5tpftwirc2h
+  post_url: https://bsky.app/profile/did:plc:kujygvp2rz4hyratlykzsqka/post/3n5tpjaff4s2h
+  post_date: '2026-12-29T22:32:43.431Z'
+  liked_at: '2026-12-30T15:38:33.894402+00:00'
+  author_handle: andymasley.bsky.social
+  author_did: did:plc:kujygvp2rz4hyratlykzsqka
+  post_text: Like what part of the internet have I stumbled onto? What is going on
+    here? It's like encountering aliens
+  links: []
+  all_post_uris:
+  - at://did:plc:kujygvp2rz4hyratlykzsqka/app.bsky.feed.post/3n5tpjaff4s2h
 - post_uri: at://did:plc:kujygvp2rz4hyratlykzsqka/app.bsky.feed.post/3n3u6lyql222e
   thread_root_uri: at://did:plc:kujygvp2rz4hyratlykzsqka/app.bsky.feed.post/3n3u6lyql222e
   post_url: https://bsky.app/profile/did:plc:kujygvp2rz4hyratlykzsqka/post/3n3u6lyql222e

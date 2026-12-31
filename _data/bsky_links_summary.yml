@@ -1,13 +1,13 @@
-entries_with_links: 2786
-total_links: 3404
-unique_domains: 1109
+entries_with_links: 2791
+total_links: 3409
+unique_domains: 1112
 top_domains:
 - domain: arxiv.org
   count: 262
 - domain: substack.com
-  count: 199
+  count: 200
 - domain: github.com
-  count: 111
+  count: 112
 - domain: github.io
   count: 84
 - domain: simonwillison.net
@@ -25,7 +25,7 @@ top_domains:
 top_accounts:
 - handle: davidcrespo.bsky.social
   did: did:plc:ctphcgyhnllfluywokibtrgb
-  count: 87
+  count: 88
 - handle: simonwillison.net
   did: did:plc:kft6lu4trxowqmter2b6vg6z
   count: 75
@@ -40,7 +40,7 @@ top_accounts:
   count: 41
 - handle: timkellogg.me
   did: did:plc:ckaz32jwl6t2cno6fmuw2nhn
-  count: 38
+  count: 39
 - handle: beenwrekt.bsky.social
   did: did:plc:oogxmzmgauh5ug2tfe5vc7wm
   count: 34
