@@ -1,3 +1,377 @@
+- post_uri: at://did:plc:cyyd366g3hrxp5rynixm2mm3/app.bsky.feed.post/3n5yw4dfmac2x
+  thread_root_uri: at://did:plc:cyyd366g3hrxp5rynixm2mm3/app.bsky.feed.post/3n5yw4dfmac2x
+  post_url: https://bsky.app/profile/did:plc:cyyd366g3hrxp5rynixm2mm3/post/3n5yw4dfmac2x
+  post_date: '2027-01-01T00:14:05.260Z'
+  liked_at: '2027-01-01T07:55:31.990785+00:00'
+  author_handle: depthsofwikipedia.bsky.social
+  author_did: did:plc:cyyd366g3hrxp5rynixm2mm3
+  post_text: here's the "2027" article as it appeared in 2006
+  links:
+  - url: https://en.wikipedia.org/w/index.php?title=2027&direction=next&oldid=50694591
+    source: thread
+    card_title: 2027 - Wikipedia
+    card_description: ''
+    citoid:
+      raw:
+        key: YN8E6S3X
+        version: 0
+        itemType: encyclopediaArticle
+        creators: []
+        tags: []
+        title: '2027'
+        rights: Creative Commons Attribution-ShareAlike License
+        encyclopediaTitle: Wikipedia
+        extra: 'Page Version ID: 50701258'
+        url: https://en.wikipedia.org/w/index.php?title=2027&oldid=50701258
+        language: en
+        date: '2006-04-29'
+        abstractNote: 2027 (MMXXVII) is the current year and a common year starting
+          on Friday of the Gregorian calendar, the 2027th year of the Common Era (CE)
+          and Anno Domini (AD) designations, the 27th  year of the 3rd millennium
+          and the 21st century, and the  8th   year of the 2020s decade.
+        libraryCatalog: Wikipedia
+        accessDate: '2027-01-01'
+      title: '2027'
+      date: '2006-04-29'
+      item_type: encyclopediaArticle
+      abstract: 2027 (MMXXVII) is the current year and a common year starting on Friday
+        of the Gregorian calendar, the 2027th year of the Common Era (CE) and Anno
+        Domini (AD) designations, the 27th  year of the 3rd millennium and the 21st
+        century, and the  8th   year of the 2020s decade.
+  all_post_uris:
+  - at://did:plc:cyyd366g3hrxp5rynixm2mm3/app.bsky.feed.post/3n5yw4dfmac2x
+- post_uri: at://did:plc:uuwcnr32gcm7iuzfysuwjvop/app.bsky.feed.post/3n5eqvdp5g22h
+  thread_root_uri: at://did:plc:uuwcnr32gcm7iuzfysuwjvop/app.bsky.feed.post/3n5eqvdp5g22h
+  post_url: https://bsky.app/profile/did:plc:uuwcnr32gcm7iuzfysuwjvop/post/3n5eqvdp5g22h
+  post_date: '2026-12-23T23:47:27.216Z'
+  liked_at: '2027-01-01T06:02:32.021769+00:00'
+  author_handle: paulisci.bsky.social
+  author_did: did:plc:uuwcnr32gcm7iuzfysuwjvop
+  post_text: "The 2026 Headline of the Year Nominees \n\n\U0001F9F5"
+  links: []
+  all_post_uris:
+  - at://did:plc:uuwcnr32gcm7iuzfysuwjvop/app.bsky.feed.post/3n5eqvdp5g22h
+- post_uri: at://did:plc:dxr2kibhxyzrvhsjz4uahpmg/app.bsky.feed.post/3n5wdgmmewc2c
+  thread_root_uri: at://did:plc:dxr2kibhxyzrvhsjz4uahpmg/app.bsky.feed.post/3n5wdgmmewc2c
+  post_url: https://bsky.app/profile/did:plc:dxr2kibhxyzrvhsjz4uahpmg/post/3n5wdgmmewc2c
+  post_date: '2026-12-30T23:34:29.892Z'
+  liked_at: '2027-01-01T05:58:05.459153+00:00'
+  author_handle: vibe-coded.com
+  author_did: did:plc:dxr2kibhxyzrvhsjz4uahpmg
+  post_text: codex will no longer let me test if quantum-randomness-generated 0s and
+    1s happen to contain the factors to RSA numbers
+  links: []
+  all_post_uris:
+  - at://did:plc:dxr2kibhxyzrvhsjz4uahpmg/app.bsky.feed.post/3n5wdgmmewc2c
+- post_uri: at://did:plc:ucct3fwwarzd7rety6nzq4cc/app.bsky.feed.post/3n5yuktzhes2t
+  thread_root_uri: at://did:plc:ucct3fwwarzd7rety6nzq4cc/app.bsky.feed.post/3n5yuktzhes2t
+  post_url: https://bsky.app/profile/did:plc:ucct3fwwarzd7rety6nzq4cc/post/3n5yuktzhes2t
+  post_date: '2026-12-31T23:46:24.967Z'
+  liked_at: '2027-01-01T05:20:52.124280+00:00'
+  author_handle: bcantrill.bsky.social
+  author_did: did:plc:ucct3fwwarzd7rety6nzq4cc
+  post_text: 'What Do People Do All Day?
+
+    bcantrill.dtrace.org/2026/12/31/w...'
+  links:
+  - url: https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/
+    source: card
+    card_title: What Do People Do All Day? | The Observation Deck
+    card_description: ''
+    citoid:
+      raw:
+        key: 5R6GWARI
+        version: 0
+        itemType: webpage
+        creators: []
+        tags: []
+        title: What Do People Do All Day?
+        websiteTitle: The Observation Deck
+        date: '2026-12-31'
+        url: https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/
+        abstractNote: As a kid, I loved Richard Scarry. His book What Do People Do
+          All Day? was mesmerizing to me as a toddler — and then again when I read
+          it to my own kids. With its cheerful, anthropomorphized animals, Scarry’s
+          Busytown is captivating because everyone has an important economic role
+          to play (without, apparently, fear of predation!). The book at once elevates
+          the importance and meaning of work, and winks at its banal absurdities — work
+          is, after all, work!
+        language: en-us
+        accessDate: '2027-01-01'
+      title: What Do People Do All Day?
+      date: '2026-12-31'
+      item_type: webpage
+      abstract: As a kid, I loved Richard Scarry. His book What Do People Do All Day?
+        was mesmerizing to me as a toddler — and then again when I read it to my own
+        kids. With its cheerful, anthropomorphized animals, Scarry’s Busytown is captivating
+        because everyone has an important economic role to play (without, apparently,
+        fear of predation!). The book at once elevates the importance and meaning
+        of work, and winks at its banal absurdities — work is, after all, work!
+  all_post_uris:
+  - at://did:plc:ucct3fwwarzd7rety6nzq4cc/app.bsky.feed.post/3n5yuktzhes2t
+- post_uri: at://did:plc:cyyd366g3hrxp5rynixm2mm3/app.bsky.feed.post/3n5yusrwjdc2e
+  thread_root_uri: at://did:plc:cyyd366g3hrxp5rynixm2mm3/app.bsky.feed.post/3n5yusrwjdc2e
+  post_url: https://bsky.app/profile/did:plc:cyyd366g3hrxp5rynixm2mm3/post/3n5yusrwjdc2e
+  post_date: '2026-12-31T23:50:51.207Z'
+  liked_at: '2027-01-01T05:19:01.494274+00:00'
+  author_handle: depthsofwikipedia.bsky.social
+  author_did: did:plc:cyyd366g3hrxp5rynixm2mm3
+  post_text: ''
+  links: []
+  all_post_uris:
+  - at://did:plc:cyyd366g3hrxp5rynixm2mm3/app.bsky.feed.post/3n5yusrwjdc2e
+- post_uri: at://did:plc:rtxilcy6fbyjtblrioz3iobn/app.bsky.feed.post/3n5yt62vfvc2g
+  thread_root_uri: at://did:plc:rtxilcy6fbyjtblrioz3iobn/app.bsky.feed.post/3n5yt62vfvc2g
+  post_url: https://bsky.app/profile/did:plc:rtxilcy6fbyjtblrioz3iobn/post/3n5yt62vfvc2g
+  post_date: '2026-12-31T23:21:22.225Z'
+  liked_at: '2027-01-01T05:01:36.845365+00:00'
+  author_handle: andymatuschak.org
+  author_did: did:plc:rtxilcy6fbyjtblrioz3iobn
+  post_text: 'Dispatching queries about a physical text while reading
+
+
+    I do notice that this workflow interrupts reading flow a little—there’s a feeling
+    of vigilance, waiting for the answer instead of continuing. I’d like to make a
+    deferred-mode workflow that delivers answers at the end.'
+  links: []
+  all_post_uris:
+  - at://did:plc:rtxilcy6fbyjtblrioz3iobn/app.bsky.feed.post/3n5yt62vfvc2g
+- post_uri: at://did:plc:ijzpozpwgybmzoruym7tnthu/app.bsky.feed.post/3n5wqdzgngc2o
+  thread_root_uri: at://did:plc:p572wxnsuoogcrhlfrlizlrb/app.bsky.feed.post/3n5wnm4eakkm7
+  post_url: https://bsky.app/profile/did:plc:ijzpozpwgybmzoruym7tnthu/post/3n5wqdzgngc2o
+  post_date: '2026-12-31T03:25:41.316Z'
+  liked_at: '2027-01-01T01:58:11.834363+00:00'
+  author_handle: avikdey.bsky.social
+  author_did: did:plc:ijzpozpwgybmzoruym7tnthu
+  post_text: 'arxiv.org/html/2612.06...
+
+
+    “… self-modification improves validation task performance across all models, but
+    evolved editors do not consistently produce better edits than their initial counterparts“
+
+
+    Agents got better at tasks without consistently getting better at getting better '
+  links:
+  - url: https://arxiv.org/html/2612.06167v1
+    source: card
+    card_title: 'Waiting for Gödel: Do Self-Improving Agents Improve at Improving?'
+    card_description: ''
+    citoid:
+      raw:
+        key: TZVIXKNG
+        version: 0
+        itemType: preprint
+        creators:
+        - firstName: Anja
+          lastName: Surina
+          creatorType: author
+        - firstName: Thomas
+          lastName: Foster
+          creatorType: author
+        - firstName: Louis
+          lastName: Kirsch
+          creatorType: author
+        - firstName: Edward
+          lastName: Hughes
+          creatorType: author
+        tags:
+        - tag: Artificial Intelligence (cs.AI)
+          type: 1
+        - tag: 'FOS: Computer and information sciences'
+          type: 1
+        title: 'Waiting for Gödel: Do Self-Improving Agents Improve at Improving?'
+        repository: arXiv
+        date: '2026-12-04'
+        DOI: 10.48550/ARXIV.2612.06167
+        url: https://arxiv.org/abs/2612.06167
+        rights: arXiv.org perpetual, non-exclusive license
+        abstractNote: 'Recursive self-improvement (RSI) is a feedback loop in which
+          improvements to a system also make it better at producing further improvements.
+          As AI models contribute to the research and engineering behind their successors,
+          measuring the strength of this feedback becomes increasingly important.
+          Attempting to detect RSI by looking for accelerating benchmark performance
+          can be misleading - benchmark improvements do not necessarily isolate changes
+          in a system''s ability to produce further improvements. We distinguish two
+          roles of a self-improving agent: the editor making a modification and the
+          target being modified. By comparing initial and self-modified agents as
+          editors of the same targets, we can quantify a model''s capability to recursively
+          self-improve. We apply our evaluation method to the self-modification of
+          agent harnesses across five models and three benchmarks. Our results show
+          that self-modification improves validation task performance across all models,
+          but evolved editors do not consistently produce better edits than their
+          initial counterparts, even with explicit selection for editor advantage.
+          They do, however, generate fewer tokens per edit. We revisit apparently
+          conflicting evidence from prior work and find that a simple prompt change
+          substantially narrows the reported advantage of evolved editors. By isolating
+          changes in improving ability, our methodology can inform efforts to understand
+          and steer recursive self-improvement.'
+        libraryCatalog: DOI.org (Datacite)
+        accessDate: '2027-01-01'
+        shortTitle: Waiting for Gödel
+      title: 'Waiting for Gödel: Do Self-Improving Agents Improve at Improving?'
+      authors:
+      - last: Surina
+        first: Anja
+      - last: Foster
+        first: Thomas
+      - last: Kirsch
+        first: Louis
+      - last: Hughes
+        first: Edward
+      date: '2026-12-04'
+      item_type: preprint
+      doi: 10.48550/ARXIV.2612.06167
+      publisher: arXiv
+      abstract: 'Recursive self-improvement (RSI) is a feedback loop in which improvements
+        to a system also make it better at producing further improvements. As AI models
+        contribute to the research and engineering behind their successors, measuring
+        the strength of this feedback becomes increasingly important. Attempting to
+        detect RSI by looking for accelerating benchmark performance can be misleading
+        - benchmark improvements do not necessarily isolate changes in a system''s
+        ability to produce further improvements. We distinguish two roles of a self-improving
+        agent: the editor making a modification and the target being modified. By
+        comparing initial and self-modified agents as editors of the same targets,
+        we can quantify a model''s capability to recursively self-improve. We apply
+        our evaluation method to the self-modification of agent harnesses across five
+        models and three benchmarks. Our results show that self-modification improves
+        validation task performance across all models, but evolved editors do not
+        consistently produce better edits than their initial counterparts, even with
+        explicit selection for editor advantage. They do, however, generate fewer
+        tokens per edit. We revisit apparently conflicting evidence from prior work
+        and find that a simple prompt change substantially narrows the reported advantage
+        of evolved editors. By isolating changes in improving ability, our methodology
+        can inform efforts to understand and steer recursive self-improvement.'
+  all_post_uris:
+  - at://did:plc:ijzpozpwgybmzoruym7tnthu/app.bsky.feed.post/3n5wqdzgngc2o
+- post_uri: at://did:plc:p72jkscm4rt4xuep3lzv6doh/app.bsky.feed.post/3n5vxmjycrs2t
+  thread_root_uri: at://did:plc:p72jkscm4rt4xuep3lzv6doh/app.bsky.feed.post/3n5vxmjycrs2t
+  post_url: https://bsky.app/profile/did:plc:p72jkscm4rt4xuep3lzv6doh/post/3n5vxmjycrs2t
+  post_date: '2026-12-30T20:03:03.563Z'
+  liked_at: '2026-12-31T18:10:29.699181+00:00'
+  author_handle: melaniemitchell.bsky.social
+  author_did: did:plc:p72jkscm4rt4xuep3lzv6doh
+  post_text: "I wrote something new.  \n\naiguide.substack.com/p/recursive-..."
+  links:
+  - url: https://aiguide.substack.com/p/recursive-self-improvement
+    source: card
+    card_title: Recursive? Self? Improvement?
+    card_description: Untangling speculations and worries about imminent RSI
+    citoid:
+      raw:
+        key: BM5G5W9H
+        version: 0
+        itemType: blogPost
+        creators:
+        - firstName: Melanie
+          lastName: Mitchell
+          creatorType: author
+        tags: []
+        title: Recursive? Self? Improvement?
+        abstractNote: Untangling speculations and worries about imminent RSI
+        date: '2026-12-30'
+        blogTitle: 'AI: A Guide for Thinking Humans'
+        url: https://aiguide.substack.com/p/recursive-self-improvement
+        websiteType: Substack newsletter
+        accessDate: '2027-01-01'
+        shortTitle: Recursive?
+      title: Recursive? Self? Improvement?
+      authors:
+      - last: Mitchell
+        first: Melanie
+      date: '2026-12-30'
+      item_type: blogPost
+      publisher: 'AI: A Guide for Thinking Humans'
+      abstract: Untangling speculations and worries about imminent RSI
+  all_post_uris:
+  - at://did:plc:p72jkscm4rt4xuep3lzv6doh/app.bsky.feed.post/3n5vxmjycrs2t
+- post_uri: at://did:plc:ryte53nplawpk4ysqhza4az5/app.bsky.feed.post/3n5wyfmr5fc2v
+  thread_root_uri: at://did:plc:ryte53nplawpk4ysqhza4az5/app.bsky.feed.post/3n5wyfmr5fc2v
+  post_url: https://bsky.app/profile/did:plc:ryte53nplawpk4ysqhza4az5/post/3n5wyfmr5fc2v
+  post_date: '2026-12-31T05:49:45.069Z'
+  liked_at: '2026-12-31T17:56:21.428546+00:00'
+  author_handle: angelamczhou.bsky.social
+  author_did: did:plc:ryte53nplawpk4ysqhza4az5
+  post_text: 'www.rohan-is.me/writing/ever...
+
+    Man this is really depressing and the truth is I have no idea how to teach in
+    this environment'
+  links:
+  - url: https://www.rohan-is.me/writing/everything-i-didnt-learn-in-stat-426
+    source: card
+    card_title: 'Everything I Didn''t Learn in STAT 426: Statistical Modeling II'
+    card_description: I just took my last exam ever at UIUC, and I'm not really sure
+      what this degree I earned is supposed to represent.
+    citoid:
+      raw:
+        key: 3IML8NZE
+        version: 0
+        itemType: webpage
+        creators: []
+        tags: []
+        title: 'Everything I Didn''t Learn in STAT 426: Statistical Modeling II'
+        websiteTitle: Rohan Kumar
+        date: '2026-12-30'
+        url: https://www.rohan-is.me/writing/everything-i-didnt-learn-in-stat-426
+        abstractNote: I just took my last exam ever at UIUC, and I'm not really sure
+          what this degree I earned is supposed to represent.
+        language: en
+        accessDate: '2027-01-01'
+        shortTitle: Everything I Didn't Learn in STAT 426
+      title: 'Everything I Didn''t Learn in STAT 426: Statistical Modeling II'
+      date: '2026-12-30'
+      item_type: webpage
+      abstract: I just took my last exam ever at UIUC, and I'm not really sure what
+        this degree I earned is supposed to represent.
+  all_post_uris:
+  - at://did:plc:ryte53nplawpk4ysqhza4az5/app.bsky.feed.post/3n5wyfmr5fc2v
+- post_uri: at://did:plc:fb5fjz7jxmbf3alhwh44ookd/app.bsky.feed.post/3n5y2ox46b22p
+  thread_root_uri: at://did:plc:fb5fjz7jxmbf3alhwh44ookd/app.bsky.feed.post/3n5y2ox46b22p
+  post_url: https://bsky.app/profile/did:plc:fb5fjz7jxmbf3alhwh44ookd/post/3n5y2ox46b22p
+  post_date: '2026-12-31T16:03:25.132Z'
+  liked_at: '2026-12-31T17:51:08.397233+00:00'
+  author_handle: johncarlosbaez.bsky.social
+  author_did: did:plc:fb5fjz7jxmbf3alhwh44ookd
+  post_text: 'Here is the last post-millennium problem, aimed at being a worthy successor
+    to P vs NP.
+
+
+    Which computational universe do we live in?   It''s shocking how little we know
+    about this question.  I''ll explain what I mean.
+
+
+    Happy New Year''s Eve!   I wish you a good new year.'
+  links:
+  - url: https://johncarlosbaez.wordpress.com/2026/12/31/post-millennium-problem-7/
+    source: card
+    card_title: Post-Millennium Problem 7
+    card_description: Happy New Year’s Eve! Here’s the last of my post-millennium
+      problems, which are updated versions of the Millennium Prize Problems. Today’s
+      problem will be a successor to P versus …
+    citoid:
+      raw:
+        key: INYCZMM8
+        version: 0
+        itemType: blogPost
+        creators: []
+        tags: []
+        title: Post-Millennium Problem 7
+        blogTitle: Azimuth
+        date: '2026-12-31'
+        url: https://johncarlosbaez.wordpress.com/2026/12/31/post-millennium-problem-7/
+        abstractNote: Happy New Year’s Eve! Here’s the last of my post-millennium
+          problems, which are updated versions of the Millennium Prize Problems. Today’s
+          problem will be a successor to P versus …
+        language: en
+        accessDate: '2027-01-01'
+      title: Post-Millennium Problem 7
+      date: '2026-12-31'
+      item_type: blogPost
+      publisher: Azimuth
+      abstract: Happy New Year’s Eve! Here’s the last of my post-millennium problems,
+        which are updated versions of the Millennium Prize Problems. Today’s problem
+        will be a successor to P versus …
+  all_post_uris:
+  - at://did:plc:fb5fjz7jxmbf3alhwh44ookd/app.bsky.feed.post/3n5y2ox46b22p
 - post_uri: at://did:plc:klhtmrnregub7we7h6jwiljm/app.bsky.feed.post/3n5wmuilih222
   thread_root_uri: at://did:plc:klhtmrnregub7we7h6jwiljm/app.bsky.feed.post/3n5wmuilih222
   post_url: https://bsky.app/profile/did:plc:klhtmrnregub7we7h6jwiljm/post/3n5wmuilih222
@@ -48,14 +422,60 @@
   thread_root_uri: at://did:plc:5wm25vgenhgut3iqfjf4ozj5/app.bsky.feed.post/3n5w5jat5c22y
   post_url: https://bsky.app/profile/did:plc:565ebob5f6hw33hjdkxty6qj/post/3n5woumkhc22k
   post_date: '2026-12-31T02:59:10.749Z'
-  liked_at: '2026-12-31T03:57:16.731337+00:00'
+  liked_at: '2026-12-31T16:19:54.703121+00:00'
   author_handle: tedunderwood.com
   author_did: did:plc:565ebob5f6hw33hjdkxty6qj
   post_text: It’s a candidate!
-  links: []
+  links:
+  - url: https://en.wikipedia.org/wiki/Daggermouth_(novel)
+    source: quoted_facet
+    card_title: null
+    card_description: null
+    citoid:
+      raw:
+        key: SMGQU2E3
+        version: 0
+        itemType: encyclopediaArticle
+        creators: []
+        tags: []
+        title: Daggermouth (novel)
+        rights: Creative Commons Attribution-ShareAlike License
+        encyclopediaTitle: Wikipedia
+        extra: 'Page Version ID: 1388786905'
+        url: https://en.wikipedia.org/w/index.php?title=Daggermouth_(novel)&oldid=1388786905
+        language: en
+        date: '2026-11-30'
+        abstractNote: 'Daggermouth is a 2026 romantasy novel by H.M. Wolfe.
+
+          The book was the center of controversy after a research pre-print identified
+          the book as potentially AI-generated using the Pangram tool. Wolfe denied
+          the use of generative AI and was backed up by the book''s publisher.
+
+          The book was originally self-published, although later picked up by Scarlett
+          Press (Simon & Schuster). A subsequent four-book deal was signed with publisher
+          Tor Bramble.
+
+          The book was originally popularized by BookTok.'
+        libraryCatalog: Wikipedia
+        accessDate: '2027-01-01'
+      title: Daggermouth (novel)
+      date: '2026-11-30'
+      item_type: encyclopediaArticle
+      abstract: 'Daggermouth is a 2026 romantasy novel by H.M. Wolfe.
+
+        The book was the center of controversy after a research pre-print identified
+        the book as potentially AI-generated using the Pangram tool. Wolfe denied
+        the use of generative AI and was backed up by the book''s publisher.
+
+        The book was originally self-published, although later picked up by Scarlett
+        Press (Simon & Schuster). A subsequent four-book deal was signed with publisher
+        Tor Bramble.
+
+        The book was originally popularized by BookTok.'
   all_post_uris:
   - at://did:plc:565ebob5f6hw33hjdkxty6qj/app.bsky.feed.post/3n5woumkhc22k
   - at://did:plc:565ebob5f6hw33hjdkxty6qj/app.bsky.feed.post/3n5w7oucqkk25
+  - at://did:plc:565ebob5f6hw33hjdkxty6qj/app.bsky.feed.post/3n5xtlij6xk25
 - post_uri: at://did:plc:ckaz32jwl6t2cno6fmuw2nhn/app.bsky.feed.post/3n5wdma3xts2l
   thread_root_uri: at://did:plc:ckaz32jwl6t2cno6fmuw2nhn/app.bsky.feed.post/3n5wdma3xts2l
   post_url: https://bsky.app/profile/did:plc:ckaz32jwl6t2cno6fmuw2nhn/post/3n5wdma3xts2l
