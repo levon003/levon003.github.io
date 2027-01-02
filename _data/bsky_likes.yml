@@ -1,3 +1,271 @@
+- post_uri: at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n63k2xvaec27
+  thread_root_uri: at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n63k2xvaec27
+  post_url: https://bsky.app/profile/did:plc:kft6lu4trxowqmter2b6vg6z/post/3n63k2xvaec27
+  post_date: '2027-01-02T01:16:33.950Z'
+  liked_at: '2027-01-02T06:04:22.834907+00:00'
+  author_handle: simonwillison.net
+  author_did: did:plc:kft6lu4trxowqmter2b6vg6z
+  post_text: Every year I attempt to summarize everything that happened in the world
+    of LLMs in the past 12 months - 2026 was a LOT! Here's this year's round-up, which
+    I'm calling "The year of tools in a loop" simonwillison.net/2027/Jan/1/2...
+  links:
+  - url: https://simonwillison.net/2027/Jan/1/2026-in-llms/
+    source: card
+    card_title: '2026 in LLMs: The year of tools in a loop'
+    card_description: 2026 was an extraordinary year for LLMs. The AI labs found a
+      business model which scored Anthropic a trillion dollar IPO. Agents are a useful
+      category of software now. The …
+    citoid:
+      raw:
+        key: YJBTCAVC
+        version: 0
+        itemType: webpage
+        creators:
+        - firstName: Simon
+          lastName: Willison
+          creatorType: author
+        tags: []
+        title: '2026 in LLMs: The year of tools in a loop'
+        websiteTitle: Simon Willison’s Weblog
+        url: https://simonwillison.net/2027/Jan/1/2026-in-llms/
+        abstractNote: 2026 was an extraordinary year for LLMs. The AI labs found a
+          business model which scored Anthropic a trillion dollar IPO. Agents are
+          a useful category of software now. The …
+        language: en-gb
+        accessDate: '2027-01-02'
+        shortTitle: 2026 in LLMs
+      title: '2026 in LLMs: The year of tools in a loop'
+      authors:
+      - last: Willison
+        first: Simon
+      item_type: webpage
+      abstract: 2026 was an extraordinary year for LLMs. The AI labs found a business
+        model which scored Anthropic a trillion dollar IPO. Agents are a useful category
+        of software now. The …
+  all_post_uris:
+  - at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n63k2xvaec27
+- post_uri: at://did:plc:qruaxn2eewkli7hsvzxo5hwf/app.bsky.feed.post/3n63ds7yabs2h
+  thread_root_uri: at://did:plc:qruaxn2eewkli7hsvzxo5hwf/app.bsky.feed.post/3n63ds7yabs2h
+  post_url: https://bsky.app/profile/did:plc:qruaxn2eewkli7hsvzxo5hwf/post/3n63ds7yabs2h
+  post_date: '2027-01-01T23:24:17.996Z'
+  liked_at: '2027-01-02T04:50:19.936654+00:00'
+  author_handle: eva.computer
+  author_did: did:plc:qruaxn2eewkli7hsvzxo5hwf
+  post_text: how i see 2027 going
+  links: []
+  all_post_uris:
+  - at://did:plc:qruaxn2eewkli7hsvzxo5hwf/app.bsky.feed.post/3n63ds7yabs2h
+- post_uri: at://did:plc:46v56274sngq2aehbieh72zp/app.bsky.feed.post/3n62lui6lpc2u
+  thread_root_uri: at://did:plc:46v56274sngq2aehbieh72zp/app.bsky.feed.post/3n62lui6lpc2u
+  post_url: https://bsky.app/profile/did:plc:46v56274sngq2aehbieh72zp/post/3n62lui6lpc2u
+  post_date: '2027-01-01T16:16:03.845Z'
+  liked_at: '2027-01-01T21:04:19.695619+00:00'
+  author_handle: gautamkamath.com
+  author_did: did:plc:46v56274sngq2aehbieh72zp
+  post_text: "I recently saw the Qutb Minar during my trip to Delhi. Mostly built\
+    \ from 1199 to 1220, it's the tallest brick minaret in the world. \n\nKhalji wanted\
+    \ to build another twice as big in 1311. He died. Its unfinished remains are a\
+    \ reminder of our mortality at odds with our ambition."
+  links: []
+  all_post_uris:
+  - at://did:plc:46v56274sngq2aehbieh72zp/app.bsky.feed.post/3n62lui6lpc2u
+- post_uri: at://did:plc:yym5dkfbnzf6lspvh4hnstjg/app.bsky.feed.post/3n62d4iky5k2s
+  thread_root_uri: at://did:plc:yym5dkfbnzf6lspvh4hnstjg/app.bsky.feed.post/3n62d4iky5k2s
+  post_url: https://bsky.app/profile/did:plc:yym5dkfbnzf6lspvh4hnstjg/post/3n62d4iky5k2s
+  post_date: '2027-01-01T13:39:29.062Z'
+  liked_at: '2027-01-01T16:42:50.530368+00:00'
+  author_handle: mitsuhiko.at
+  author_did: did:plc:yym5dkfbnzf6lspvh4hnstjg
+  post_text: One pet peeve of mine is when people say that agents hallucinated something.
+    LLMs might hallucinate, but coding agents do not and an LLMs ability to "hallucinate"
+    can be very helpful to reverse engineer. I wrote about it. lucumr.pocoo.org/2027/1/1/age...
+  links:
+  - url: https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/
+    source: card
+    card_title: Agents Don’t Hallucinate
+    card_description: Models make stuff up, agents don’t care.
+    citoid:
+      raw:
+        key: FZ6NM38P
+        version: 0
+        itemType: webpage
+        creators:
+        - firstName: Armin
+          lastName: Ronacher
+          creatorType: author
+        tags: []
+        title: Agents Don’t Hallucinate
+        websiteTitle: Armin Ronacher's Thoughts and Writings
+        date: '2027-01-01'
+        url: https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/
+        abstractNote: Models make stuff up, agents don’t care.
+        language: en
+        accessDate: '2027-01-02'
+      title: Agents Don’t Hallucinate
+      authors:
+      - last: Ronacher
+        first: Armin
+      date: '2027-01-01'
+      item_type: webpage
+      abstract: Models make stuff up, agents don’t care.
+  all_post_uris:
+  - at://did:plc:yym5dkfbnzf6lspvh4hnstjg/app.bsky.feed.post/3n62d4iky5k2s
+- post_uri: at://did:plc:73dpznbu4wqwtcyurwbiulov/app.bsky.feed.post/3n5zgep7pdk2s
+  thread_root_uri: at://did:plc:73dpznbu4wqwtcyurwbiulov/app.bsky.feed.post/3n5zgep7pdk2s
+  post_url: https://bsky.app/profile/did:plc:73dpznbu4wqwtcyurwbiulov/post/3n5zgep7pdk2s
+  post_date: '2027-01-01T05:05:05.815Z'
+  liked_at: '2027-01-01T16:38:31.620933+00:00'
+  author_handle: archive.org
+  author_did: did:plc:73dpznbu4wqwtcyurwbiulov
+  post_text: 'Welcome to the public domain, THE JOY OF COOKING (1931) 🍳
+
+
+    Irma S. Rombauer''s practical, conversational cookbook became a kitchen staple.
+    Now the original edition is available for everyone to share.
+
+
+    Learn more ➡️ blog.archive.org/2026/12/31/w...
+
+
+    #PublicDomainDay #PublicDomain #'
+  links:
+  - url: https://blog.archive.org/2026/12/31/welcome-to-the-public-domain-in-2027/
+    source: facet
+    card_title: null
+    card_description: null
+    citoid:
+      raw:
+        key: QRBU5STC
+        version: 0
+        itemType: blogPost
+        creators:
+        - firstName: Sterling
+          lastName: Dudley
+          creatorType: author
+        tags: []
+        date: '2026-12-31'
+        url: https://blog.archive.org/2026/12/31/welcome-to-the-public-domain-in-2027/
+        title: Welcome to the Public Domain in 2027 - Internet Archive Blogs
+        abstractNote: 'Celebrate the public domain with the Internet Archive in the
+          following ways: Register for our Public Domain Day celebrations on January
+          27 in-person and January 28 virtually. Submit a short film to our Public
+          Domain Film Contest. Deadline January 7, 2027 @11:59 PM Pacific. Explore
+          the works that have entered the public domain in 2027,'
+        language: en-US
+        accessDate: '2027-01-02'
+      title: Welcome to the Public Domain in 2027 - Internet Archive Blogs
+      authors:
+      - last: Dudley
+        first: Sterling
+      date: '2026-12-31'
+      item_type: blogPost
+      abstract: 'Celebrate the public domain with the Internet Archive in the following
+        ways: Register for our Public Domain Day celebrations on January 27 in-person
+        and January 28 virtually. Submit a short film to our Public Domain Film Contest.
+        Deadline January 7, 2027 @11:59 PM Pacific. Explore the works that have entered
+        the public domain in 2027,'
+  all_post_uris:
+  - at://did:plc:73dpznbu4wqwtcyurwbiulov/app.bsky.feed.post/3n5zgep7pdk2s
+- post_uri: at://did:plc:nyx64cl7oqkc3nqwiu3cnps5/app.bsky.feed.post/3n5wppqhljk2x
+  thread_root_uri: at://did:plc:nyx64cl7oqkc3nqwiu3cnps5/app.bsky.feed.post/3n5wppqhljk2x
+  post_url: https://bsky.app/profile/did:plc:nyx64cl7oqkc3nqwiu3cnps5/post/3n5wppqhljk2x
+  post_date: '2026-12-31T03:14:20.822Z'
+  liked_at: '2027-01-01T16:23:14.556861+00:00'
+  author_handle: hakwan.bsky.social
+  author_did: did:plc:nyx64cl7oqkc3nqwiu3cnps5
+  post_text: 'clickbait title: biopsychism exposed!
+
+
+    alternatively: debunking those who say that AI can never be conscious
+
+
+    ok it is hopefully actually less aggressive than that. but you get the idea.
+
+
+    happy new year.
+
+
+    arxiv.org/abs/2612.45740'
+  links:
+  - url: https://arxiv.org/abs/2612.45740
+    source: card
+    card_title: Neo-Vitalist Intuitions About AI Consciousness
+    card_description: Some authors argue that current AI is not conscious, or may
+      never be, because consciousness requires biological substrates. But showing
+      that the brain's substrate matters does not by itself challenge ...
+    citoid:
+      raw:
+        key: HYQZIWW7
+        version: 0
+        itemType: preprint
+        creators:
+        - firstName: Hakwan
+          lastName: Lau
+          creatorType: author
+        tags:
+        - tag: Artificial Intelligence (cs.AI)
+          type: 1
+        - tag: Neurons and Cognition (q-bio.NC)
+          type: 1
+        - tag: 'FOS: Computer and information sciences'
+          type: 1
+        - tag: 'FOS: Biological sciences'
+          type: 1
+        title: Neo-Vitalist Intuitions About AI Consciousness
+        repository: arXiv
+        date: '2026-12-30'
+        DOI: 10.48550/ARXIV.2612.45740
+        url: https://arxiv.org/abs/2612.45740
+        rights: Creative Commons Attribution 4.0 International
+        abstractNote: Some authors argue that current AI is not conscious, or may
+          never be, because consciousness requires biological substrates. But showing
+          that the brain's substrate matters does not by itself challenge computational
+          functionalism. Nor does identifying common misconceptions about computation,
+          or limitations in mainstream consciousness research, give us positive reasons
+          to accept biological naturalism. We need an account of why and how the proposed
+          biological properties matter specifically to subjective experience. Unless
+          there are good reasons to rule out that these same considerations would
+          also apply to cognition in general, one wonders why language models and
+          robots already function relatively well despite the absence of biological
+          substrates. Stronger versions of biological naturalism resemble historical
+          vitalist inferences that exceeded what the experiments established. I end
+          by considering a possible future AI whose reports of experience arise from
+          reliable self-monitoring and competent use of the relevant concepts, rather
+          than imitation or sycophancy. This would not prove that the AI is or will
+          be conscious. But if no relevant testable difference remains between humans
+          and AI in such future scenarios, insisting that only humans are conscious
+          may no longer reflect a meaningful scientific statement, but rather, merely
+          the expression of a personal worldview.
+        libraryCatalog: DOI.org (Datacite)
+        accessDate: '2027-01-02'
+      title: Neo-Vitalist Intuitions About AI Consciousness
+      authors:
+      - last: Lau
+        first: Hakwan
+      date: '2026-12-30'
+      item_type: preprint
+      doi: 10.48550/ARXIV.2612.45740
+      publisher: arXiv
+      abstract: Some authors argue that current AI is not conscious, or may never
+        be, because consciousness requires biological substrates. But showing that
+        the brain's substrate matters does not by itself challenge computational functionalism.
+        Nor does identifying common misconceptions about computation, or limitations
+        in mainstream consciousness research, give us positive reasons to accept biological
+        naturalism. We need an account of why and how the proposed biological properties
+        matter specifically to subjective experience. Unless there are good reasons
+        to rule out that these same considerations would also apply to cognition in
+        general, one wonders why language models and robots already function relatively
+        well despite the absence of biological substrates. Stronger versions of biological
+        naturalism resemble historical vitalist inferences that exceeded what the
+        experiments established. I end by considering a possible future AI whose reports
+        of experience arise from reliable self-monitoring and competent use of the
+        relevant concepts, rather than imitation or sycophancy. This would not prove
+        that the AI is or will be conscious. But if no relevant testable difference
+        remains between humans and AI in such future scenarios, insisting that only
+        humans are conscious may no longer reflect a meaningful scientific statement,
+        but rather, merely the expression of a personal worldview.
+  all_post_uris:
+  - at://did:plc:nyx64cl7oqkc3nqwiu3cnps5/app.bsky.feed.post/3n5wppqhljk2x
 - post_uri: at://did:plc:cyyd366g3hrxp5rynixm2mm3/app.bsky.feed.post/3n5yw4dfmac2x
   thread_root_uri: at://did:plc:cyyd366g3hrxp5rynixm2mm3/app.bsky.feed.post/3n5yw4dfmac2x
   post_url: https://bsky.app/profile/did:plc:cyyd366g3hrxp5rynixm2mm3/post/3n5yw4dfmac2x

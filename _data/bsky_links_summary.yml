@@ -1,16 +1,16 @@
-entries_with_links: 2798
-total_links: 3416
+entries_with_links: 2802
+total_links: 3420
 unique_domains: 1113
 top_domains:
 - domain: arxiv.org
-  count: 263
+  count: 264
 - domain: substack.com
   count: 201
 - domain: github.com
   count: 112
-- domain: github.io
-  count: 84
 - domain: simonwillison.net
+  count: 85
+- domain: github.io
   count: 84
 - domain: huggingface.co
   count: 61
@@ -28,7 +28,7 @@ top_accounts:
   count: 88
 - handle: simonwillison.net
   did: did:plc:kft6lu4trxowqmter2b6vg6z
-  count: 75
+  count: 76
 - handle: emollick.bsky.social
   did: did:plc:flxq4uyjfotciovpw3x3fxnu
   count: 43
